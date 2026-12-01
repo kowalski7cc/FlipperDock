@@ -31,6 +31,17 @@ Web Serial, Web Bluetooth, and WebUSB prompts require a user gesture and a suppo
 - Sub-GHz raw pulse plotting and IRDB remote browsing, editing, saving, and transmission.
 - Official firmware catalog installation from server or local `.tgz`, plus the official Flipper application catalog.
 
+The Apps page supports catalog search, categories, sorting, and installed-app
+management. Load the catalog once to grant its optional network permission;
+subsequent visits load it automatically. Connect a Flipper with an SD card to
+install apps, open them in Remote Control, uninstall them, or update compatible
+catalog apps individually or with **Update all**. Uninstall keeps app data.
+Only apps with an installation manifest (`.fim`) are listed; apps copied
+to the SD card without a manifest are not shown. Updates require known
+firmware target and API metadata; unavailable compatibility information is
+reported rather than treated as up to date. Update all continues after an
+individual failure and reports the results.
+
 Firmware checks run automatically only after update-server permission has
 already been granted; otherwise use **Check for updates** to grant it. Stable
 is selected by default. RC and Development are available under **Advanced

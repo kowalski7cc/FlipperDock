@@ -1,5 +1,4 @@
 import { cacheBytes, clearCache, listCachedFiles } from "./data/cache"
-import { getCatalogApps, installCatalogApp } from "./features/catalog"
 import {
   extractBundleForInspection,
   compatibleFirmwareVersions,
@@ -31,6 +30,7 @@ import { FlipperBridge } from "./ui/bridge"
 import { ConsoleView } from "./ui/console"
 import { RemoteView } from "./ui/remote"
 import { OverviewScreen } from "./ui/overview-screen"
+import { AppsView } from "./ui/apps"
 
 const bridge = new FlipperBridge()
 let connection: ConnectionState = { status: "disconnected" }
@@ -40,6 +40,7 @@ let infraredSignals: InfraredSignal[] = []
 const initializedViews = new Set<string>()
 let consoleView: ConsoleView | undefined
 let remoteView: RemoteView | undefined
+let appsView: AppsView | undefined
 let currentView = "dashboard"
 let navigationRevision = 0
 let connectionRevision = 0
@@ -77,6 +78,20 @@ function showToast(message: string, kind: "info" | "error" = "info"): void {
   setTimeout(() => toast.remove(), 5_000)
 }
 
+function showLoadingToast(message: string): { update(message: string): void; close(): void } {
+  const toast = document.createElement("div")
+  toast.className = "toast toast--loading"
+  toast.setAttribute("role", "status")
+  const spinner = document.createElement("span")
+  spinner.className = "spinner"
+  spinner.setAttribute("aria-hidden", "true")
+  const text = document.createElement("span")
+  text.textContent = message
+  toast.append(spinner, text)
+  byId("toast-region").append(toast)
+  return { update: (next) => { text.textContent = next }, close: () => toast.remove() }
+}
+
 function log(message: string): void {
   const item = document.createElement("li")
   item.textContent = `${new Date().toLocaleTimeString()} — ${message}`
@@ -108,6 +123,7 @@ function updateConnection(next: ConnectionState): void {
   if (next.status !== "connected") firmwareAwaitingReboot = false
   consoleView?.connectionChanged(next)
   remoteView?.connectionChanged(next)
+  appsView?.connectionChanged(next)
   overviewScreen.connectionChanged(next)
   const element = byId("connection-status")
   element.dataset.state = next.status
@@ -223,6 +239,9 @@ function setupNavigation(): void {
       if (currentView === "remote" && view !== "remote") {
         await remoteView?.hide()
       }
+      if (currentView === "apps" && view !== "apps") {
+        appsView?.hide()
+      }
       if (revision !== navigationRevision) return
       currentView = view
       document.querySelectorAll<HTMLButtonElement>(".nav-item").forEach((nav) => {
@@ -240,6 +259,7 @@ function setupNavigation(): void {
       if (view === "console") void consoleView?.show()
       else if (view === "remote") void remoteView?.show()
       else {
+        if (view === "apps") void appsView?.show()
         if (view === "dashboard" && !firmwareBusy) void overviewScreen.show().catch(() => undefined)
         byId("content").focus()
       }
@@ -728,42 +748,11 @@ async function loadInfraredLibrary(): Promise<void> {
 }
 
 async function setupAppsView(): Promise<void> {
-  byId("view-apps").innerHTML = `
-    <div class="section-heading"><div><p class="eyebrow">Flipper Application Catalog</p><h1>Install apps</h1></div>
-    <button id="apps-refresh" class="button button--primary">Refresh catalog</button></div>
-    <div id="apps-list" class="grid-cards"><p class="card">Load the official catalog to browse compatible apps.</p></div>`
-  button("apps-refresh").addEventListener("click", () => void refreshCatalog())
-}
-
-async function refreshCatalog(): Promise<void> {
-  const apps = await safe(() => getCatalogApps(bridge), "Unable to load the app catalog")
-  if (!apps) return
-  const list = byId("apps-list")
-  list.replaceChildren()
-  for (const app of apps) {
-    const card = document.createElement("article")
-    card.className = "card"
-    const description = document.createElement("p")
-    description.textContent = app.shortDescription ?? ""
-    const title = document.createElement("h2")
-    title.textContent = app.name
-    const install = document.createElement("button")
-    install.className = "button button--primary"
-    install.textContent = "Install"
-    install.addEventListener("click", async () => {
-      const device = requireConnection()
-      install.disabled = true
-      try {
-        await bridge.withDeviceActivity(() => installCatalogApp(bridge, app, device))
-        showToast(`${app.name} installed`)
-        log(`Installed catalog app ${app.name}`)
-      } finally {
-        install.disabled = false
-      }
-    })
-    card.append(title, description, install)
-    list.append(card)
-  }
+  appsView = new AppsView(bridge, byId("view-apps"), (message, error) => {
+    showToast(message, error ? "error" : "info")
+    log(message)
+  }, () => document.querySelector<HTMLButtonElement>("[data-view='remote']")?.click(), showLoadingToast)
+  appsView.connectionChanged(connection)
 }
 
 function renderFirmware(): void {

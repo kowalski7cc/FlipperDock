@@ -55,7 +55,17 @@ release:
     update transitions, stream retry, and multiple tabs. Confirm an update is
     blocked while another tab owns a live stream, and an unsuccessful update
     restores the Overview preview.
-11. Catalog application install/update on matching target/API and rejection on
-    incompatible target/API.
+11. Apps: check first-use permission grant/denial, previously granted automatic
+    loading, offline/retry, search, categories, sorting, pagination, responsive
+    layouts, and disconnected browsing. Install a compatible catalog app on
+    matching target/API and reject incompatible builds. Check category paths and
+    manifests against Flipper Lab. List existing Lab-installed apps (manifest-only; apps without a `.fim` are
+    intentionally hidden) and check the loading spinner progress; open each and verify
+    Remote Control streams its screen. Uninstall and verify app data
+    remains. Check individual updates and Update all with multiple eligible
+    apps, one failed update, missing metadata, and no available updates. Unplug
+    during a transfer and verify any recovery errors are visible and original
+    files or recoverable backups remain. Repeat on USB and Bluetooth; verify
+    reconnect, device switching, missing SD card, and multiple tabs.
 
 Record Chrome/ChromeOS, Flipper firmware, transport, and results for each item.
