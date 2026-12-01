@@ -89,3 +89,21 @@ test("overview screen navigation is available only while connected", async () =>
   assert.match(controller, /button\("overview-screen-button"\)\.disabled = next\.status !== "connected"/)
   assert.match(controller, /button\("overview-screen-button"\)\.addEventListener\("click", \(\) => \{\s*if \(connection\.status === "connected"\)/)
 })
+
+test("activity remains available outside the overview with its clear control", async () => {
+  const [shell, controller, styles] = await Promise.all([
+    readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/app-controller.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../styles/app.css", import.meta.url), "utf8")
+  ])
+  const overview = shell.match(/function OverviewView[\s\S]*?(?=function FilesView)/)?.[0] ?? ""
+  const activityDialog = shell.match(/<dialog id="activity-dialog"[\s\S]*?<\/dialog>/)?.[0] ?? ""
+  assert.doesNotMatch(overview, /id="activity-log"/)
+  assert.equal((shell.match(/id="activity-log"/g) ?? []).length, 1)
+  assert.match(activityDialog, /id="activity-log"/)
+  assert.match(activityDialog, /id="clear-log-button"/)
+  assert.match(shell, /id="activity-button"[\s\S]*?id="settings-button"/)
+  assert.match(controller, /button\("activity-button"\)[\s\S]*?byId<HTMLDialogElement>\("activity-dialog"\)\.showModal\(\)/)
+  assert.match(controller, /button\("clear-log-button"\)[\s\S]*?byId\("activity-log"\)\.replaceChildren\(\)/)
+  assert.match(styles, /@media \(max-width: 900px\)[\s\S]*?\.sidebar \{[^}]*flex-direction: row/)
+})

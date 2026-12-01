@@ -833,6 +833,9 @@ button("alert-button").addEventListener("click", () =>
   }, "Unable to play alert")
 )
 button("mount-button").addEventListener("click", () => void mountFiles())
+button("activity-button").addEventListener("click", () => {
+  byId<HTMLDialogElement>("activity-dialog").showModal()
+})
 button("clear-log-button").addEventListener("click", () => byId("activity-log").replaceChildren())
 button("overview-screen-button").addEventListener("click", () => {
   if (connection.status === "connected") {

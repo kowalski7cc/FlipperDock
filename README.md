@@ -30,6 +30,7 @@ Mount results and errors appear as notifications.
 - USB serial and Bluetooth discovery, device properties, battery/storage details, and a locate alert.
 - Overview includes a live screen preview that opens Remote Control, a device
   information dialog, and firmware update controls.
+- The sidebar's Activity dialog shows the current session's activity and errors.
 - Settings for automatic reconnection of authorized USB and Bluetooth devices,
   background reconnect, and automatic ChromeOS Files mounting (all enabled by
   default for new settings).

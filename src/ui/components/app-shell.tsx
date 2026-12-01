@@ -109,13 +109,6 @@ function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
           <pre id="firmware-output" className="firmware-output" aria-live="polite" />
         </section>
       </div>
-      <section className="card activity-card">
-        <div className="section-heading flex items-center justify-between gap-3">
-          <h2>Activity</h2>
-          <button id="clear-log-button" className="button button--small" type="button">Clear</button>
-        </div>
-        <ol id="activity-log" className="activity-log" />
-      </section>
     </section>
   )
 }
@@ -340,7 +333,10 @@ export function AppShell(): React.JSX.Element {
               </button>
             )
           })}
-          <button id="settings-button" className="nav-item settings-button" type="button">Settings</button>
+          <div className="sidebar-actions">
+            <button id="activity-button" className="nav-item" type="button">Activity</button>
+            <button id="settings-button" className="nav-item" type="button">Settings</button>
+          </div>
         </nav>
         <main id="content" className="content min-w-0" tabIndex={-1}>
           <PageContent activeView={activeView} />
@@ -361,6 +357,16 @@ export function AppShell(): React.JSX.Element {
           <form method="dialog"><button className="button button--small" type="submit">Close</button></form>
         </div>
         <div id="device-details-content" />
+      </dialog>
+      <dialog id="activity-dialog" aria-labelledby="activity-title">
+        <div className="section-heading flex items-center justify-between gap-3">
+          <h2 id="activity-title">Activity</h2>
+          <div className="flex items-center gap-2">
+            <button id="clear-log-button" className="button button--small" type="button">Clear</button>
+            <form method="dialog"><button className="button button--small" type="submit">Close</button></form>
+          </div>
+        </div>
+        <ol id="activity-log" className="activity-log" />
       </dialog>
       <dialog id="settings-dialog" aria-labelledby="settings-title">
         <div className="section-heading">

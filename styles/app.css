@@ -53,11 +53,11 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .status-dot { width: 9px; height: 9px; border-radius: 50%; background: #8a8580; box-shadow: 0 0 0 4px rgba(255,255,255,.06); }
 .connection-status[data-state="connected"] .status-dot { background: #56d795; }
 .connection-actions { display: flex; gap: 8px; }
-.sidebar { position: sticky; top: 72px; align-self: start; height: calc(100vh - 72px); padding: 22px 12px; border-right: 1px solid var(--line); background: var(--sidebar); }
+.sidebar { position: sticky; top: 72px; align-self: start; height: calc(100vh - 72px); padding: 22px 12px; overflow-y: auto; border-right: 1px solid var(--line); background: var(--sidebar); }
 .nav-item { width: 100%; margin: 2px 0; padding: 11px 14px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); text-align: left; }
 .nav-item:hover { color: var(--ink); background: var(--hover); }
 .nav-item.active { color: #fff; background: #2b2927; font-weight: 650; }
-.settings-button { margin-top: auto; }
+.sidebar-actions { margin-top: auto; }
 .content { min-width: 0; padding: 32px clamp(20px, 5vw, 70px) 70px; }
 .popup-toolbar { min-height: 72px; }
 .popup { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
@@ -257,6 +257,10 @@ dialog progress { width: 100%; margin: 14px 0 20px; accent-color: var(--orange);
 #device-details-dialog:modal { position: fixed; inset: 0; display: flex; flex-direction: column; max-height: calc(100dvh - 32px); margin: auto; animation: device-details-open 200ms ease-out; }
 #device-details-dialog .section-heading { flex: none; }
 #device-details-title { font-size: 20px; font-weight: 650; line-height: 1.3; }
+#activity-dialog:modal { position: fixed; inset: 0; display: flex; flex-direction: column; max-height: calc(100dvh - 32px); margin: auto; animation: device-details-open 200ms ease-out; }
+#activity-dialog .section-heading { flex: none; }
+#activity-title { font-size: 20px; font-weight: 650; line-height: 1.3; }
+#activity-dialog .activity-log { min-height: 0; max-height: 65vh; }
 #settings-dialog:modal { position: fixed; inset: 0; max-height: calc(100dvh - 32px); margin: auto; overflow: auto; animation: device-details-open 200ms ease-out; }
 #settings-title { font-size: 20px; font-weight: 650; line-height: 1.3; }
 .settings-options { display: grid; gap: 12px; margin-top: 24px; }
@@ -273,9 +277,9 @@ dialog progress { width: 100%; margin: 14px 0 20px; accent-color: var(--orange);
   .topbar { grid-column: 1; }
   .brand { min-width: 0; }
   .brand div span, .connection-status .status-label { display: none; }
-  .sidebar { position: static; display: flex; width: 100%; height: auto; overflow-x: auto; padding: 8px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .sidebar { position: static; display: flex; flex-direction: row; width: 100%; height: auto; overflow-x: auto; padding: 8px; border-right: 0; border-bottom: 1px solid var(--line); }
   .nav-item { width: auto; white-space: nowrap; }
-  .settings-button { margin-top: 2px; margin-left: auto; }
+  .sidebar-actions { display: flex; flex: none; gap: 4px; margin-top: 0; margin-left: auto; }
   .content { padding: 20px; }
   .hero { grid-template-columns: 1fr; }
   .device-card { display: none; }
@@ -322,6 +326,7 @@ dialog progress { width: 100%; margin: 14px 0 20px; accent-color: var(--orange);
   .spinner { animation: none; }
   .overview-screen-button::before { transition-duration: 0s; }
   #device-details-dialog:modal { animation: none; }
+  #activity-dialog:modal { animation: none; }
   #settings-dialog:modal { animation: none; }
 }
 .file-name-button { padding: 2px 4px; border: 0; border-radius: 4px; color: inherit; background: transparent; text-align: left; }
