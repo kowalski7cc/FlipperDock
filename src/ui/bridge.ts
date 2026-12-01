@@ -3,7 +3,9 @@ import { withDeviceActivity } from "../shared/device-activity"
 import {
   isFlipperEvent,
   type FlipperResponse,
-  type FlipperRequest
+  type FlipperRequest,
+  type ConnectionState,
+  type TransportKind
 } from "../shared/types"
 
 export class FlipperBridge {
@@ -43,6 +45,13 @@ export class FlipperBridge {
   onEvent(listener: (event: string, detail: unknown) => void): () => void {
     this.eventListeners.add(listener)
     return () => this.eventListeners.delete(listener)
+  }
+
+  async connect(transport: TransportKind): Promise<ConnectionState> {
+    const pause = this.call("connection.pauseAutoReconnect")
+    const pairing = transport === "serial" ? this.pairSerial() : this.pairBluetooth()
+    const [, selectedDevice] = await Promise.all([pause, pairing])
+    return this.call<ConnectionState>("connection.connect", { transport, selectedDevice })
   }
 
   withDeviceActivity<T>(action: () => Promise<T>): Promise<T> {

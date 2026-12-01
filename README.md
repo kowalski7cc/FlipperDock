@@ -15,6 +15,13 @@ Load the repository folder as an unpacked extension from `chrome://extensions`.
 
 Web Serial, Web Bluetooth, and WebUSB prompts require a user gesture and a supported Chromium-based browser. ChromeOS storage mounting uses the `fileSystemProvider` extension API.
 
+Right-click the FlipperDock toolbar icon to open Remote Control or Console in a
+separate window. Repeating an action focuses its existing window. On ChromeOS,
+the same menu can mount the connected Flipper in Files, preferring the SD card
+and falling back to internal storage. The popup toolbar can connect or
+disconnect a device; all windows use the same shared connection.
+Mount results and errors appear as notifications.
+
 ## Features
 
 - USB serial and Bluetooth discovery, device properties, battery/storage details, and a locate alert.
@@ -65,6 +72,9 @@ Host permissions for update, app-catalog, IRDB, and MFKey endpoints are requeste
   Flipper command. While the console is open, RPC features, including mounted
   Files access, are temporarily unavailable. Leave the console to restore RPC;
   stop any active screen stream before entering it.
+  The Console window follows the same rules: close active Overview or Remote
+  screens in other windows before opening it. If entry fails, close and reopen
+  the Console window after resolving the conflict.
 - Web Bluetooth uses Flipper's serial GATT service and is gated by browser/device availability.
 - The official Bluetooth serial service is bound to RPC and does not expose the
   interactive CLI. Use USB for the console.

@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test --ext .ts",
     "test": "tsx --test test/*.test.ts",
-    "package": "npm run build:prod && rm -f flipperdock.zip && zip -qr flipperdock.zip manifest.json _locales dist icons styles app.html offscreen.html PRIVACY.md LICENSE THIRD_PARTY_NOTICES.md"
+    "package": "npm run build:prod && rm -f flipperdock.zip && zip -qr flipperdock.zip manifest.json _locales dist icons styles app.html popup.html offscreen.html PRIVACY.md LICENSE THIRD_PARTY_NOTICES.md"
   },
   "dependencies": {
     "@xterm/addon-fit": "^0.10.0",

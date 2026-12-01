@@ -67,5 +67,17 @@ release:
     during a transfer and verify any recovery errors are visible and original
     files or recoverable backups remain. Repeat on USB and Bluetooth; verify
     reconnect, device switching, missing SD card, and multiple tabs.
+12. Toolbar right-click menu: verify left-click still opens the app; the Remote
+    and Console actions open distinct windows and repeated clicks focus the
+    existing window, including after service-worker suspension. Verify
+    popup toolbar USB/Bluetooth pairing, disconnect, cancel auto-reconnect,
+    manual selection, connection changes, live resizing in wide, narrow and
+    small windows, both screen orientations, console fitting, fullscreen,
+    visible keyboard focus and controls,
+    screen/CLI ownership release on close, and visible USB-only and live-screen
+    conflicts. On ChromeOS, mount `/ext` or fall back to `/int`, verify Files
+    access and notifications, and check disconnected, unavailable storage,
+    duplicate mount, and disconnect cases. Verify the mount entry is absent on
+    non-ChromeOS.
 
 Record Chrome/ChromeOS, Flipper firmware, transport, and results for each item.

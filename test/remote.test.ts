@@ -4,7 +4,76 @@ import { decodeScreenFrame } from "../src/ui/screen-frame"
 import { RemoteInput } from "../src/ui/remote-input"
 import { RemoteFullscreen, type RemoteFullscreenHost } from "../src/ui/remote-fullscreen"
 import { OverviewScreen } from "../src/ui/overview-screen"
+import { RemoteView } from "../src/ui/remote"
 import type { FlipperBridge } from "../src/ui/bridge"
+
+test("remote clears its waiting status after a frame but still reports errors", async () => {
+  const originals = new Map(
+    ["chrome", "document", "window", "navigator"].map((key) =>
+      [key, Object.getOwnPropertyDescriptor(globalThis, key)] as const)
+  )
+  class Element extends EventTarget {
+    innerHTML = ""
+    textContent = ""
+    hidden = false
+    disabled = false
+    tabIndex = 0
+    setAttribute(): void {}
+    focus(): void {}
+  }
+  const elements = new Map<string, Element>()
+  for (const selector of [
+    "#remote-canvas", "#remote-status", "#remote-screenshot", "#remote-unlock",
+    ".remote-stage", "#remote-fullscreen", "#remote-fullscreen-notice", "#remote-retry"
+  ]) elements.set(selector, new Element())
+  Object.assign(elements.get("#remote-canvas")!, {
+    width: 128,
+    height: 64,
+    getContext: () => ({
+      createImageData: (width: number, height: number) => ({ data: new Uint8ClampedArray(width * height * 4) }),
+      putImageData: () => undefined,
+      clearRect: () => undefined
+    })
+  })
+  const container = Object.assign(new Element(), {
+    querySelector: (selector: string) => elements.get(selector),
+    querySelectorAll: () => []
+  })
+  let emit: (event: string, detail: unknown) => void = () => {}
+  const bridge = {
+    onEvent: (listener: typeof emit) => { emit = listener },
+    call: async () => undefined
+  } as unknown as FlipperBridge
+  const port = {
+    onMessage: { addListener: (listener: (value: unknown) => void) => queueMicrotask(() => listener({ ready: true })) },
+    onDisconnect: { addListener: () => undefined },
+    disconnect: () => undefined
+  }
+  Object.defineProperties(globalThis, {
+    chrome: { configurable: true, value: { runtime: { connect: () => port } } },
+    document: { configurable: true, value: new EventTarget() },
+    window: { configurable: true, value: new EventTarget() },
+    navigator: { configurable: true, value: {} }
+  })
+  try {
+    const view = new RemoteView(bridge, container as unknown as HTMLElement, true)
+    await view.show()
+    view.connectionChanged({ status: "connected" })
+    await new Promise((resolve) => setTimeout(resolve, 0))
+    assert.match(elements.get("#remote-status")!.textContent, /Waiting for the first screen frame/)
+    emit("screen-frame", { data: Array<number>(1024).fill(0), orientation: "HORIZONTAL" })
+    assert.equal(elements.get("#remote-status")!.textContent, "")
+    emit("screen-error", "Stream failed")
+    assert.match(elements.get("#remote-status")!.textContent, /Stream failed/)
+    assert.equal(elements.get("#remote-retry")!.hidden, false)
+    await view.hide()
+  } finally {
+    for (const [key, original] of originals) {
+      if (original) Object.defineProperty(globalThis, key, original)
+      else Reflect.deleteProperty(globalThis, key)
+    }
+  }
+})
 
 test("overview releases a pending stream start before navigation completes", async () => {
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")

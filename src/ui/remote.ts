@@ -34,17 +34,17 @@ export class RemoteView {
   private firstFrameTimer?: ReturnType<typeof setTimeout>
   private restart = false
 
-  constructor(private readonly bridge: FlipperBridge, private readonly container: HTMLElement) {
+  constructor(private readonly bridge: FlipperBridge, private readonly container: HTMLElement, private readonly compact = false) {
     container.innerHTML = `
-      <div class="section-heading"><div><p class="eyebrow">Live device control</p><h1>Remote Control</h1></div></div>
-      <div class="remote-stage" tabindex="-1">
+      ${this.compact ? "" : '<div class="section-heading"><div><p class="eyebrow">Live device control</p><h1>Remote Control</h1></div></div>'}
+      <div class="remote-stage" tabindex="${this.compact ? "0" : "-1"}" role="group" aria-label="Remote Control keyboard input">
         <div class="remote-topline">
           <p id="remote-status" role="status" aria-live="polite"></p>
           <button id="remote-fullscreen" class="button" aria-pressed="false">Fullscreen</button>
         </div>
         <p id="remote-fullscreen-notice" role="status" aria-live="polite" hidden></p>
         <div class="remote-device">
-          <div class="remote-screen"><canvas id="remote-canvas" width="128" height="64" aria-label="Live Flipper screen"></canvas></div>
+          <div class="remote-screen-area"><div class="remote-screen"><canvas id="remote-canvas" width="128" height="64" aria-label="Live Flipper screen"></canvas></div></div>
           <div class="remote-controls">
             <div class="remote-dpad" role="group" aria-label="Directional controls">
               <button data-key="0" class="remote-up" aria-label="Up"><span></span></button>
@@ -154,7 +154,7 @@ export class RemoteView {
     this.fullscreen.show()
     this.attempted = false
     this.container.tabIndex = -1
-    this.container.focus()
+    if (!this.compact) this.container.focus()
     return this.schedule()
   }
 
@@ -248,7 +248,7 @@ export class RemoteView {
       this.active = true
       this.setControls(true)
       this.unlock.disabled = false
-      this.setStatus(this.hasFrame ? "Live" : "Waiting for the first screen frame…")
+      this.setStatus(this.hasFrame ? "" : "Waiting for the first screen frame…")
       if (!this.hasFrame) {
         this.firstFrameTimer = setTimeout(() => {
           this.fail(new Error("No screen frame received. Retry the stream or check the Flipper connection."))
@@ -277,7 +277,7 @@ export class RemoteView {
       if (this.firstFrameTimer) clearTimeout(this.firstFrameTimer)
       this.firstFrameTimer = undefined
       this.screenshot.disabled = false
-      if (this.active) this.setStatus("Live")
+      if (this.active) this.setStatus("")
     } catch (error) {
       this.fail(error)
     }

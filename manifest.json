@@ -11,6 +11,7 @@
     "storage",
     "unlimitedStorage",
     "fileSystemProvider",
+    "contextMenus",
     "notifications"
   ],
   "optional_host_permissions": [

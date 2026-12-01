@@ -4,6 +4,7 @@ module.exports = {
   entry: {
     background: "./src/background.ts",
     app: "./src/app.ts",
+    popup: "./src/popup.ts",
     offscreen: "./src/offscreen.ts",
     mfkey: "./src/workers/mfkey.js"
   },

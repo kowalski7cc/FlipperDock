@@ -24,10 +24,9 @@ export class ConsoleView {
   private transitions: Promise<void> = Promise.resolve()
   private writes: Promise<void> = Promise.resolve()
 
-  constructor(private readonly bridge: FlipperBridge, container: HTMLElement) {
+  constructor(private readonly bridge: FlipperBridge, container: HTMLElement, compact = false) {
     container.innerHTML = `
-      <p class="eyebrow">Device console</p><h1>CLI console</h1>
-      <p>Commands are sent directly to the Flipper. Try <code>help</code> or <code>storage list /ext</code>.</p>
+      ${compact ? "" : '<p class="eyebrow">Device console</p><h1>CLI console</h1><p>Commands are sent directly to the Flipper. Try <code>help</code> or <code>storage list /ext</code>.</p>'}
       <p id="console-status" role="status" aria-live="polite"></p>
       <div id="terminal" class="console-terminal" aria-label="Flipper CLI terminal"></div>
       <div class="toolbar console-toolbar"><button id="console-copy" class="button">Copy output</button><button id="console-fullscreen" class="button" aria-pressed="false">Fullscreen</button></div>

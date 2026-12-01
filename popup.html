@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FlipperDock</title>
+  <link rel="stylesheet" href="dist/xterm.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body class="popup">
+  <header class="topbar popup-toolbar">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">F</span>
+      <div><strong>FlipperDock</strong><span>Chrome companion</span></div>
+    </div>
+    <div id="popup-connection" class="connection-status" data-state="disconnected" role="status" aria-live="polite">
+      <span class="status-dot"></span><span class="status-label">Checking connection…</span>
+    </div>
+    <div class="connection-actions">
+      <select id="popup-transport" aria-label="Connection transport" disabled>
+        <option value="serial">USB</option>
+        <option value="bluetooth">Bluetooth</option>
+      </select>
+      <button id="popup-manual-connect" class="button" hidden>Choose device</button>
+      <button id="popup-connect" class="button button--primary" disabled>Connect</button>
+    </div>
+  </header>
+  <main class="popup-content">
+    <p id="popup-message" role="status" aria-live="polite" hidden></p>
+    <section id="popup-view"></section>
+  </main>
+  <script type="module" src="dist/popup.js"></script>
+</body>
+</html>

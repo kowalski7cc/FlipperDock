@@ -9,6 +9,7 @@ import {
 } from "./features/firmware"
 import { errorMessage } from "./shared/errors"
 import { AUTO_RECONNECT_KEY } from "./shared/settings"
+import { preferredStorageRoot } from "./shared/storage-root"
 import type {
   ConnectionState,
   DeviceInfo,
@@ -214,13 +215,7 @@ async function connect(manual = false): Promise<void> {
       "info"
     )
   }
-  const pause = bridge.call("connection.pauseAutoReconnect")
-  const pairing =
-    transport === "serial"
-      ? bridge.pairSerial()
-      : bridge.pairBluetooth()
-  const [, selectedDevice] = await Promise.all([pause, pairing])
-  const state = await bridge.call<ConnectionState>("connection.connect", { transport, selectedDevice })
+  const state = await bridge.connect(transport)
   log(`Connected to ${state.device?.name ?? "Flipper Zero"}`)
 }
 
@@ -444,12 +439,7 @@ async function showCachedFiles(): Promise<void> {
 
 async function mountFiles(): Promise<void> {
   const device = requireConnection()
-  const root = device.storage?.some((storage) => storage.path === "/ext")
-    ? "/ext"
-    : device.storage?.some((storage) => storage.path === "/int")
-      ? "/int"
-      : undefined
-  if (!root) throw new Error("No mountable Flipper storage root is available")
+  const root = preferredStorageRoot(device)
   const result = await safe(
     () => bridge.call<{ displayName: string }>("provider.mount", { root }),
     "Unable to mount Flipper storage"

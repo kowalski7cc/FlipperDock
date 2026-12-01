@@ -7,6 +7,7 @@ import {
   type FlipperResponse
 } from "./shared/types"
 import { FlipperProvider } from "./provider"
+import { handleMenuClick, notifyMenu, registerMenu } from "./menu"
 
 const OFFSCREEN_URL = "offscreen.html"
 let offscreenPromise: Promise<void> | undefined
@@ -103,9 +104,28 @@ chrome.action.onClicked.addListener(() => {
 })
 
 chrome.runtime.onInstalled.addListener((details) => {
+  void registerMenu().catch((error: unknown) => {
+    console.error("Unable to register extension menu", error)
+    void notifyMenu(`Unable to register extension menu: ${errorMessage(error)}`).catch((notificationError: unknown) =>
+      console.error("Unable to show FlipperDock notification", notificationError)
+    )
+  })
   if (details.reason === "install") {
     void chrome.tabs.create({ url: chrome.runtime.getURL("app.html") })
   }
+})
+
+chrome.contextMenus.onClicked.addListener((info) => {
+  handleMenuClick(info.menuItemId, async (method, params = {}) => {
+    if (method.startsWith("provider.")) {
+      return queueProvider(() => provider.commandForApp(method, params))
+    }
+    const response = await invokeOffscreen({
+      channel: "flipper", target: "offscreen", id: crypto.randomUUID(), method, params
+    })
+    if (response.error) throw new Error(response.error)
+    return response.result
+  })
 })
 
 chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {

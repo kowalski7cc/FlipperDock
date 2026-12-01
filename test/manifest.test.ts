@@ -9,6 +9,7 @@ test("MV3 manifest exposes the required provider and offscreen runtime", async (
   assert.equal(manifest.manifest_version, 3)
   assert.ok(manifest.permissions.includes("fileSystemProvider"))
   assert.ok(manifest.permissions.includes("offscreen"))
+  assert.ok(manifest.permissions.includes("contextMenus"))
   assert.equal(manifest.background.service_worker, "dist/background.js")
   assert.equal(manifest.file_system_provider_capabilities.configurable, true)
   assert.ok(

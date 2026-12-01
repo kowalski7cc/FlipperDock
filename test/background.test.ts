@@ -49,6 +49,7 @@ test("concurrent requests wait for the offscreen host to finish starting", async
           return preferenceReads++ === 0 ? preference : {}
         } }
       },
+      contextMenus: { onClicked: listener },
       action: { onClicked: listener }
     }
   })
