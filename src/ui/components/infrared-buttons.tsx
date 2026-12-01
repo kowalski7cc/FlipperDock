@@ -23,7 +23,7 @@ export function InfraredButtons({ signals, editing, disabled, busy = false, onSe
   return (
     <div className="infrared-buttons">
       {signals.map((signal, index) => editing ? (
-        <div className="infrared-edit-row" key={index}>
+        <div className="infrared-edit-row motion-list-item" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} key={index}>
           <label className="sr-only" htmlFor={`ir-name-${index}`}>Button {index + 1} name</label>
           <input id={`ir-name-${index}`} disabled={busy} value={signal.name} onChange={(event) => onChange(signals.map((item, i) => i === index ? { ...item, name: event.target.value } : item))} />
           <button className="button button--small" type="button" aria-label={`Move ${signal.name} up`} disabled={busy || index === 0} onClick={() => move(index, -1)}>↑</button>
@@ -31,7 +31,7 @@ export function InfraredButtons({ signals, editing, disabled, busy = false, onSe
           <button className="button button--small" type="button" disabled={busy} aria-label={`Delete ${signal.name}`} onClick={() => onChange(signals.filter((_, i) => i !== index))}>Delete</button>
         </div>
       ) : (
-        <button className="infrared-send" type="button" key={index} disabled={disabled} onClick={() => onSend(signal, index)}>{signal.name}</button>
+        <button className="infrared-send motion-list-item" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} type="button" key={index} disabled={disabled} onClick={() => onSend(signal, index)}>{signal.name}</button>
       ))}
     </div>
   )

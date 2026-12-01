@@ -40,8 +40,8 @@ export function FileRows({
 }): React.JSX.Element {
   return (
     <>
-      {files.map((file) => (
-        <tr className="file-row" key={file.path}>
+      {files.map((file, index) => (
+        <tr className="file-row motion-list-item" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} key={file.path}>
           <td>
             {file.type === "directory"
               ? <button className="file-name-button" type="button" onClick={() => onOpen(file)} aria-label={`Open folder ${file.name}`}>📁 {file.name}</button>

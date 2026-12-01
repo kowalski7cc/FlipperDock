@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react"
+import dolphinWait from "../assets/dolphin-wait.png"
 import { INFRARED_ORIGIN, infraredCatalogFile, infraredCatalogList, saveInfrared, sendInfrared, type InfraredCatalogItem } from "../features/infrared"
 import { errorMessage } from "../shared/errors"
 import type { ConnectionState } from "../shared/types"
@@ -141,11 +142,11 @@ export function InfraredScreen({ bridge, connection, download }: {
               <p className="infrared-breadcrumb">{levels.map((level) => level.title.replaceAll("_", " ")).join(" / ")}</p>
               <label className="stack-label">Search this list<input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Filter names" /></label>
               {loading ? <p role="status">Loading…</p> : catalogError ? <div role="alert"><p>{catalogError}</p><button className="button" type="button" onClick={() => void loadLevel(levels)}>Retry</button></div> :
-                <div className="infrared-list">{filtered.length ? filtered.map((item) => <button className="infrared-list-item" key={item.id} type="button" disabled={busy} onClick={() => void selectItem(item)}>{item.name.replaceAll("_", " ")} <span aria-hidden="true">›</span></button>) : <p>No matching entries.</p>}</div>}
+                <div className="infrared-list">{filtered.length ? filtered.map((item, index) => <button className="infrared-list-item motion-list-item" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} key={item.id} type="button" disabled={busy} onClick={() => void selectItem(item)}>{item.name.replaceAll("_", " ")} <span aria-hidden="true">›</span></button>) : <p>No matching entries.</p>}</div>}
             </>}
         </section>
         <section className="card infrared-remote" aria-labelledby="infrared-remote-title">
-          {!document ? <><h2 id="infrared-remote-title">Your remote</h2><p>Choose a library remote or open an .ir file to see its buttons.</p></> :
+          {!document ? <><h2 id="infrared-remote-title">Your remote</h2><img className="dolphin-illustration" src={dolphinWait} alt="" width={59} height={54} /><p>Choose a library remote or open an .ir file to see its buttons.</p></> :
             <>
               <div className="infrared-remote-heading"><div><h2 id="infrared-remote-title">{name}</h2><p>{document.signals.length} buttons{dirty ? " · Unsaved changes" : ""}</p></div>
                 <button className="button" type="button" onClick={() => setEditing(!editing)} disabled={busy || loading}>{editing ? "Done editing" : "Edit buttons"}</button></div>

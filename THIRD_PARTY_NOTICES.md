@@ -13,6 +13,12 @@ The Flipper Dock icon set is sourced from the supplied Flipper Lab asset set.
 The Flipper trademark and official artwork remain the property of their
 respective owners.
 
+## Flipper firmware Dolphin artwork
+
+`src/assets/dolphin-wait.png` is `DolphinWait_59x54.png` from the
+[Flipper Zero firmware](https://github.com/flipperdevices/flipperzero-firmware),
+distributed under the GNU General Public License, version 3. See `LICENSE`.
+
 ## Flipper Android app device artwork
 
 The white, black, and transparent device illustrations and default screen

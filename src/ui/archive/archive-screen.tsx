@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react"
+import dolphinWait from "../../assets/dolphin-wait.png"
 import type { KeyType } from "../../features/keys/key-types"
 import { keyStore, setFavorite, type KeyRecord } from "../../features/keys/store"
 import type { ConnectionState } from "../../shared/types"
@@ -220,7 +221,9 @@ function EmptyState({ filter, query, hasAny, connected, syncing, onSync, onClear
   return (
     <div className="ar-rise grid place-items-center rounded-3xl border border-dashed border-[var(--line)] px-6 py-16 text-center">
       <div className="flex max-w-sm flex-col items-center gap-3">
-        <span className="grid size-16 place-items-center rounded-2xl bg-[var(--sidebar)] text-[var(--muted)]">{searching ? <Icons.search size={28} /> : <Icons.chip size={28} />}</span>
+        {searching || hasAny
+          ? <span className="grid size-16 place-items-center rounded-2xl bg-[var(--sidebar)] text-[var(--muted)]">{searching ? <Icons.search size={28} /> : <Icons.chip size={28} />}</span>
+          : <img className="dolphin-illustration" src={dolphinWait} alt="" width={59} height={54} />}
         <h2 className="!m-0 text-lg font-semibold">{title}</h2>
         <p className="!m-0 text-sm text-[var(--muted)]">{text}</p>
         {searching || filter !== "all" ? <button type="button" className="button mt-2" onClick={onClear}>Clear filters</button> : null}

@@ -95,7 +95,7 @@ export function AppsScreen({
       </div>
       {mode === "catalog" && permission && (
         <div className="apps-categories flex flex-wrap gap-2" role="group" aria-label="App categories">
-          {[{ id: "", name: "All apps" }, ...categories].map((item) => {
+          {[{ id: "", name: "All apps" }, ...categories].map((item, index) => {
             const id = item.id
             const color = "color" in item && item.color && /^[\da-f]{6}$/i.test(item.color)
               ? `#${item.color}`
@@ -104,9 +104,9 @@ export function AppsScreen({
               <button
                 type="button"
                 key={id}
-                className="apps-chip"
+                className="apps-chip motion-list-item"
                 aria-pressed={category === id}
-                style={color ? { backgroundColor: color } : undefined}
+                style={{ "--motion-index": Math.min(index, 6), ...(color ? { backgroundColor: color } : {}) } as React.CSSProperties}
                 onClick={() => onCategoryChange(id)}
               >
                 {item.name}
@@ -118,13 +118,13 @@ export function AppsScreen({
       <p className="apps-status" role="status" aria-live="polite">{status}</p>
       {mode === "catalog" ? (
         <div className="apps-list apps-grid grid gap-4">
-          {apps.map((app) => {
+          {apps.map((app, index) => {
             const alreadyInstalled = installed.find((item) => item.id === app.id)
             const actionLabel = alreadyInstalled
               ? hasUpdate(alreadyInstalled) ? "Update" : "Open"
               : "Install"
             return (
-              <article className="card apps-card flex min-w-0 flex-col items-start gap-2" key={app.id}>
+              <article className="card apps-card motion-list-item flex min-w-0 flex-col items-start gap-2" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} key={app.id}>
                 {app.screenshots[0] && <img className="apps-screenshot" src={app.screenshots[0]} alt="" loading="lazy" />}
                 <h2>{app.name}</h2>
                 <p className="apps-meta">{categoryName(app.categoryId)}</p>
@@ -148,14 +148,14 @@ export function AppsScreen({
         </div>
       ) : (
         <div className="apps-list apps-installed grid gap-2">
-          {filteredInstalled.map((app) => {
+          {filteredInstalled.map((app, index) => {
             const icon = app.icon && /^[A-Za-z0-9+/=]+$/.test(app.icon)
               ? `data:image/png;base64,${app.icon}`
               : app.catalog?.iconUri
             return (
-              <article className="card apps-row flex items-center gap-4" key={`${app.id}-${app.path}`}>
+              <article className="card apps-row motion-list-item flex items-center gap-4" style={{ "--motion-index": Math.min(index, 6) } as React.CSSProperties} key={`${app.id}-${app.path}`}>
                 {icon
-                  ? <img className="apps-icon" src={icon} alt="" loading="lazy" />
+                  ? <span className="apps-icon"><img className="apps-icon-image" src={icon} alt="" loading="lazy" /></span>
                   : <div className="apps-icon apps-icon-placeholder" aria-hidden="true">◈</div>}
                 <div className="apps-row-details min-w-0 flex-1">
                   <h2>{app.name}</h2>
