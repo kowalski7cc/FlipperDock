@@ -1,4 +1,5 @@
 import { errorMessage } from "./shared/errors"
+import { message } from "./shared/i18n"
 import { withDeviceActivity } from "./shared/device-activity"
 import type { FlipperFile } from "./shared/types"
 import {
@@ -198,28 +199,28 @@ export class FlipperProvider {
   ): Promise<unknown> {
     if (method !== "provider.mount") return undefined
     if (!this.available) {
-      throw new Error("ChromeOS Files mounting is unavailable on this platform")
+      throw new Error(message("providerMountUnavailable"))
     }
     return this.mount(params.root === "/int" ? "/int" : "/ext")
   }
 
   async mount(root: "/ext" | "/int"): Promise<MountRecord> {
     if (!this.available) {
-      throw new Error("ChromeOS Files mounting is unavailable on this platform")
+      throw new Error(message("providerMountUnavailable"))
     }
     const state = (await this.invoke("connection.state")) as {
       status: string
       device?: { name?: string }
     }
     if (state.status !== "connected") {
-      throw new Error("Connect a Flipper before mounting storage")
+      throw new Error(message("providerConnectBeforeMount"))
     }
     const suffix = state.device?.name?.replace(/[^a-zA-Z0-9]+/g, "-").toLowerCase() ?? "zero"
     const id = `flipper-${suffix}-${root.slice(1)}`
     const record = {
       id,
       root,
-      displayName: `Flipper ${state.device?.name ?? "Flipper Zero"}`
+      displayName: message("providerMountName", state.device?.name ?? "Flipper Zero")
     }
     this.mounts.set(id, record)
     const active = await chrome.fileSystemProvider.getAll()

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
 import test from "node:test"
 import { FlipperBridge } from "../src/ui/bridge"
 import { setupPopupConnection } from "../src/ui/popup-connection"
@@ -17,6 +18,23 @@ class Element extends EventTarget {
 
 test("popup toolbar tracks shared state and manages connection actions", async () => {
   const originalWindow = Object.getOwnPropertyDescriptor(globalThis, "window")
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  const messages = JSON.parse(readFileSync(new URL("../_locales/en/messages.json", import.meta.url), "utf8")) as Record<string, {
+    message: string
+    placeholders?: Record<string, { content: string }>
+  }>
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: { i18n: { getMessage: (key: string, substitutions?: string | string[]) => {
+      const entry = messages[key]
+      if (!entry) return ""
+      const values = typeof substitutions === "string" ? [substitutions] : substitutions ?? []
+      return entry.message.replace(/\$([A-Z_]+)\$/g, (_, name: string) => {
+        const content = entry.placeholders?.[name.toLowerCase()]?.content ?? ""
+        return content.replace(/\$(\d)/g, (_placeholder, index: string) => values[Number(index) - 1] ?? "")
+      })
+    } } }
+  })
   Object.defineProperty(globalThis, "window", { configurable: true, value: new EventTarget() })
   const status = new Element()
   const label = new Element()
@@ -88,6 +106,8 @@ test("popup toolbar tracks shared state and manages connection actions", async (
   } finally {
     if (originalWindow) Object.defineProperty(globalThis, "window", originalWindow)
     else Reflect.deleteProperty(globalThis, "window")
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
   }
 })
 

@@ -1,4 +1,5 @@
 import { TransportError } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { FlipperTransport } from "./transport"
 
 const SERVICE = "8fe5b3d5-2e7f-4a98-2a48-7acc60fe0000"
@@ -30,7 +31,7 @@ export class BluetoothTransport implements FlipperTransport {
 
   static async requestDevice(): Promise<void> {
     if (!BluetoothTransport.supported()) {
-      throw new TransportError("Web Bluetooth is unavailable in this browser")
+      throw new TransportError(message("bridgeBluetoothUnavailable"))
     }
     await navigator.bluetooth.requestDevice({
       filters: [{ namePrefix: "Flipper" }, { services: [SERVICE] }],
@@ -40,7 +41,7 @@ export class BluetoothTransport implements FlipperTransport {
 
   async open(): Promise<void> {
     if (!BluetoothTransport.supported()) {
-      throw new TransportError("Web Bluetooth is unavailable in this browser")
+      throw new TransportError(message("bridgeBluetoothUnavailable"))
     }
     const devices = await navigator.bluetooth.getDevices()
     const device = this.selectedDeviceId
@@ -48,7 +49,7 @@ export class BluetoothTransport implements FlipperTransport {
       : devices[0]
     if (!device?.gatt) {
       throw new TransportError(
-        "No authorized Flipper Bluetooth device. Pair Bluetooth from Connect first."
+        message("bluetoothNoAuthorizedDevice")
       )
     }
     let server: BluetoothRemoteGATTServer
@@ -56,7 +57,7 @@ export class BluetoothTransport implements FlipperTransport {
       server = await device.gatt.connect()
     } catch (error) {
       throw new TransportError(
-        `ChromeOS did not establish a secure bond with ${device.name ?? "this Flipper"}. Web Bluetooth cannot enter the Flipper passkey itself. Open ChromeOS Bluetooth settings, forget this Flipper if needed, start pairing from the Flipper, confirm the displayed PIN in ChromeOS settings, then reconnect here.`,
+        message("bluetoothBondFailed", device.name ?? message("bluetoothDefaultDevice")),
         error
       )
     }
@@ -67,7 +68,7 @@ export class BluetoothTransport implements FlipperTransport {
       service = await server.getPrimaryService(SERVICE)
     } catch (error) {
       throw new TransportError(
-        "The paired device does not expose the Flipper serial service. Remove the bond in ChromeOS and pair again with a Flipper Zero.",
+        message("bluetoothServiceUnavailable"),
         error
       )
     }
@@ -106,7 +107,7 @@ export class BluetoothTransport implements FlipperTransport {
   }
 
   async write(data: Uint8Array): Promise<void> {
-    if (!this.tx) throw new TransportError("Bluetooth device is not connected")
+    if (!this.tx) throw new TransportError(message("bluetoothNotConnected"))
     const mtuPayload = 244
     try {
       for (let offset = 0; offset < data.length; offset += mtuPayload) {
@@ -118,7 +119,7 @@ export class BluetoothTransport implements FlipperTransport {
         this.remainingBuffer = Math.max(0, this.remainingBuffer - chunk.length)
       }
     } catch (error) {
-      throw new TransportError("Bluetooth write failed", error)
+      throw new TransportError(message("bluetoothWriteFailed"), error)
     }
   }
 

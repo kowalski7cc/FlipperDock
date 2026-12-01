@@ -3,7 +3,7 @@ import tseslint from "typescript-eslint"
 
 export default tseslint.config(
   {
-    ignores: ["src/generated/**"]
+    ignores: ["src/generated/**", "src/workers/mfkey-runtime.mjs"]
   },
   eslint.configs.recommended,
   ...tseslint.configs.recommended,

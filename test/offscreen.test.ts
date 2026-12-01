@@ -1,13 +1,15 @@
 import assert from "node:assert/strict"
 import test from "node:test"
+import { getEnglishMessage } from "./i18n-mock"
 
-test("offscreen host starts with only the runtime API available", async (t) => {
+test("offscreen host starts with only runtime and localization APIs available", async (t) => {
   let onMessage: Parameters<typeof chrome.runtime.onMessage.addListener>[0] | undefined
   let heartbeats = 0
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
     value: {
+      i18n: { getMessage: getEnglishMessage },
       runtime: {
         onConnect: { addListener: () => undefined },
         onMessage: {

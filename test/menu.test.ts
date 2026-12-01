@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import { readFileSync } from "node:fs"
 import test from "node:test"
 import { handleMenuClick, mountFromMenu, openViewWindow, registerMenu } from "../src/menu"
 import type { DeviceInfo, StorageRoot } from "../src/shared/types"
@@ -7,11 +8,15 @@ const root = (path: "/ext" | "/int"): StorageRoot => ({
   path, label: path, available: true, total: 100, free: 50
 })
 const device = (storage: StorageRoot[]): DeviceInfo => ({ name: "Test", transport: "serial", storage })
+const messages = JSON.parse(readFileSync(new URL("../_locales/en/messages.json", import.meta.url), "utf8")) as Record<string, {
+  message: string
+  placeholders?: Record<string, { content: string }>
+}>
 
 test("menu registration, popup focus, and mount feedback", async () => {
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
   let platform = "linux"
-  const entries: Array<{ id: string; contexts: string[] }> = []
+  const entries: Array<{ id: string; title: string; contexts: string[] }> = []
   const windows: Array<{ id: number; state: string; tabs: Array<{ url: string }> }> = []
   const updates: Array<{ id: number; focused: boolean; state?: string }> = []
   const notifications: string[] = []
@@ -20,6 +25,14 @@ test("menu registration, popup focus, and mount feedback", async () => {
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
     value: {
+      i18n: {
+        getMessage: (key: string, substitution?: string) => {
+          const entry = messages[key]
+          if (!entry) return ""
+          return entry.message.replace(/\$([A-Z_]+)\$/g, (_, name: string) =>
+            entry.placeholders?.[name.toLowerCase()]?.content === "$1" ? substitution ?? "" : "")
+        }
+      },
       runtime: {
         getPlatformInfo: async () => ({ os: platform }),
         getURL: (path: string) => `chrome-extension://test/${path}`,
@@ -34,7 +47,7 @@ test("menu registration, popup focus, and mount feedback", async () => {
       } },
       contextMenus: {
         removeAll: async () => { entries.length = 0 },
-        create: (entry: { id: string; contexts: string[] }, callback: () => void) => {
+        create: (entry: { id: string; title: string; contexts: string[] }, callback: () => void) => {
           entries.push(entry)
           callback()
         }
@@ -60,6 +73,7 @@ test("menu registration, popup focus, and mount feedback", async () => {
   try {
     await registerMenu()
     assert.deepEqual(entries.map((entry) => entry.id), ["remote", "console"])
+    assert.deepEqual(entries.map((entry) => entry.title), ["Open Remote Control in window", "Open Console in window"])
     assert.ok(entries.every((entry) => entry.contexts.join() === "action"))
     platform = "cros"
     await registerMenu()

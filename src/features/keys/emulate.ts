@@ -1,4 +1,5 @@
 import { errorMessage } from "../../shared/errors"
+import { message as i18nText } from "../../shared/i18n"
 import type { DeviceInfo } from "../../shared/types"
 import type { ArchiveBridge } from "./sync"
 import { devicePath, keyTypeInfo, stripExtension, type KeyType } from "./key-types"
@@ -18,9 +19,9 @@ const wait = (ms: number): Promise<void> => new Promise((resolve) => setTimeout(
 function classify(error: unknown, type: KeyType): EmulateError {
   if (error instanceof EmulateError) return error
   const message = errorMessage(error)
-  if (/ERROR_APP_SYSTEM_LOCKED/.test(message)) return new EmulateError("locked", "Another app is running on the Flipper. Close it and try again.")
+  if (/ERROR_APP_SYSTEM_LOCKED/.test(message)) return new EmulateError("locked", i18nText("archiveAnotherAppRunning"))
   if (type === "subghz" && /forbidden|region|frequency|ERROR_APP_CANT_START/i.test(message)) {
-    return new EmulateError("forbidden-frequency", "This frequency can't be transmitted in your Flipper's region.")
+    return new EmulateError("forbidden-frequency", i18nText("archiveFrequencyForbidden"))
   }
   return new EmulateError("failed", message)
 }
@@ -135,7 +136,7 @@ export interface RemoteSession {
 /** Opens an infrared remote in the Infrared app so individual buttons can be pressed. */
 export async function openRemote(bridge: ArchiveBridge, device: DeviceInfo | undefined, record: KeyRecord, onDevice: boolean): Promise<RemoteSession> {
   const supports = rpc(device)
-  if (!device?.protobufVersion) throw new EmulateError("unsupported", "Cannot determine the Flipper RPC version")
+  if (!device?.protobufVersion) throw new EmulateError("unsupported", i18nText("infraredUnknownRpcVersion"))
   const target = await prepareTarget(bridge, record, onDevice)
   let started = false
   try {

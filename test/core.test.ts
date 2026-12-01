@@ -1,5 +1,16 @@
 import assert from "node:assert/strict"
-import test from "node:test"
+import test, { afterEach, beforeEach } from "node:test"
+import { getEnglishMessage } from "./i18n-mock"
+
+let originalChrome: PropertyDescriptor | undefined
+beforeEach(() => {
+  originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  Object.defineProperty(globalThis, "chrome", { configurable: true, value: { i18n: { getMessage: getEnglishMessage } } })
+})
+afterEach(() => {
+  if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+  else Reflect.deleteProperty(globalThis, "chrome")
+})
 import {
   DeviceApi,
   flattenProperties,

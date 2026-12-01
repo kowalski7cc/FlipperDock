@@ -2,21 +2,21 @@ import type { SVGProps } from "react"
 import type { KeyType } from "../../features/keys/key-types"
 
 export interface TypeMeta {
-  label: string
+  labelKey: string
   /** Pastel tab colour, same palette as the Android app */
   color: string
   /** Darker shade used for text/icons on light surfaces */
   deep: string
-  verb: string
-  activeVerb: string
+  verbKey: string
+  activeVerbKey: string
 }
 
 export const TYPE_META: Record<KeyType, TypeMeta> = {
-  subghz: { label: "Sub-GHz", color: "#A8F0C0", deep: "#136c3b", verb: "Send", activeVerb: "Sending" },
-  nfc: { label: "NFC", color: "#9CCBFF", deep: "#14518f", verb: "Emulate", activeVerb: "Emulating" },
-  rfid: { label: "RFID 125", color: "#FFF09A", deep: "#7a6700", verb: "Emulate", activeVerb: "Emulating" },
-  infrared: { label: "Infrared", color: "#FF9A94", deep: "#a3231b", verb: "Open remote", activeVerb: "Remote open" },
-  ibutton: { label: "iButton", color: "#DDB8A4", deep: "#7a4b32", verb: "Emulate", activeVerb: "Emulating" }
+  subghz: { labelKey: "archiveTypeSubghz", color: "#A8F0C0", deep: "#136c3b", verbKey: "archiveSend", activeVerbKey: "archiveSending" },
+  nfc: { labelKey: "archiveTypeNfc", color: "#9CCBFF", deep: "#14518f", verbKey: "archiveEmulate", activeVerbKey: "archiveEmulating" },
+  rfid: { labelKey: "archiveTypeRfid", color: "#FFF09A", deep: "#7a6700", verbKey: "archiveEmulate", activeVerbKey: "archiveEmulating" },
+  infrared: { labelKey: "archiveTypeInfrared", color: "#FF9A94", deep: "#a3231b", verbKey: "archiveOpenRemote", activeVerbKey: "archiveRemoteOpen" },
+  ibutton: { labelKey: "archiveTypeIbutton", color: "#DDB8A4", deep: "#7a4b32", verbKey: "archiveEmulate", activeVerbKey: "archiveEmulating" }
 }
 
 export const TYPE_ORDER: KeyType[] = ["subghz", "nfc", "rfid", "infrared", "ibutton"]

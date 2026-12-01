@@ -7,6 +7,7 @@ import { FlipperBridge } from "../src/ui/bridge"
 import { parseInfraredFile, serializeInfraredFile } from "../src/tools/infrared"
 import { parseMfkeyLog, parseNfcText, validateNfcDump } from "../src/tools/nfc"
 import { parsePulseFile } from "../src/tools/pulse"
+import { getEnglishMessage, withEnglishMessages } from "./i18n-mock"
 
 test("host permissions are requested only when access is not already granted", async () => {
   const chromeDescriptor = Object.getOwnPropertyDescriptor(globalThis, "chrome")
@@ -17,6 +18,7 @@ test("host permissions are requested only when access is not already granted", a
     configurable: true,
     value: {
       runtime: { onMessage: { addListener: () => undefined } },
+      i18n: { getMessage: getEnglishMessage },
       permissions: {
         contains: async () => granted,
         request: async () => {
@@ -61,22 +63,22 @@ test("firmware channels select only explicitly requested compatible releases", (
   assert.deepEqual(compatibleFirmwareVersions(channels, "release-candidate", "f7"), [])
   assert.deepEqual(compatibleFirmwareVersions(channels, "release", undefined), [])
   assert.deepEqual(compatibleFirmwareVersions(channels, "other", "f7"), [])
-  assert.equal(firmwareStatus("1.9.0", "1.10.0"), "An update is available.")
-  assert.equal(firmwareStatus("1.10.0", "1.10.0"), "Your firmware is up to date.")
-  assert.equal(firmwareStatus("1.10.0-rc1", "1.10.0"), "Firmware version cannot be compared.")
+  assert.equal(firmwareStatus("1.9.0", "1.10.0"), "updateAvailable")
+  assert.equal(firmwareStatus("1.10.0", "1.10.0"), "upToDate")
+  assert.equal(firmwareStatus("1.10.0-rc1", "1.10.0"), "unknown")
 })
 
 test("firmware status recognizes release version tags while keeping unknown builds uncertain", () => {
   assert.equal(firmwareChannelStatus({ version: "1.5.1", branch: "1.5.1" }, "1.5.1", "release"),
-    "Your firmware is up to date.")
+    "upToDate")
   assert.equal(firmwareChannelStatus({ version: "1.5.1", branch: "v1.5.1" }, "1.5.2", "release"),
-    "An update is available.")
+    "updateAvailable")
   assert.equal(firmwareChannelStatus({ version: "1.5.1", branch: "dev" }, "1.5.1", "release"),
-    "Firmware version cannot be compared.")
+    "unknown")
   assert.equal(firmwareChannelStatus({ version: "1.5.1", branch: "1.5.1" }, "1.5.1", "development"),
-    "Firmware version cannot be compared.")
+    "unknown")
   assert.equal(firmwareChannelStatus({ version: "1.5.1" }, "1.5.1", "release"),
-    "Firmware version cannot be compared.")
+    "unknown")
 })
 
 test("automatic firmware checks never request permission or fetch without a grant", async () => {
@@ -87,7 +89,7 @@ test("automatic firmware checks never request permission or fetch without a gran
   let granted = false
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
-    value: { permissions: { contains: async () => granted } }
+    value: { permissions: { contains: async () => granted }, i18n: { getMessage: getEnglishMessage } }
   })
   globalThis.fetch = async () => {
     fetches++
@@ -124,6 +126,12 @@ test("parses Flipper mfkey logs into mfkey arguments", () => {
     "BB",
     "CC"
   ])
+  const realistic = parseMfkeyLog(
+    "Sector 0 key A cuid 2a234f80 nt0 240bd022 nr0 ad2e1687 ar0 57e6f7e4 nt1 18a4bd3e nr1 accc1a23 ar1 6f10e401"
+  )
+  assert.deepEqual(realistic[0]?.args, [
+    "2a234f80", "240bd022", "ad2e1687", "57e6f7e4", "18a4bd3e", "accc1a23", "6f10e401"
+  ])
 })
 
 test("validates essential NFC text dump fields", () => {
@@ -131,7 +139,14 @@ test("validates essential NFC text dump fields", () => {
     "Filetype: Flipper NFC device\nVersion: 4\nDevice type: MIFARE Classic\nUID: 12 34 56 78\nBlock 0: AA BB CC DD\n"
   assert.deepEqual(validateNfcDump(dump), [])
   assert.deepEqual(parseNfcText(dump).get("UID"), ["12 34 56 78"])
-  assert.match(validateNfcDump("Filetype: invalid\n").join(" "), /Filetype/)
+  withEnglishMessages(() => {
+    assert.match(validateNfcDump("Filetype: invalid\n").join(" "), /Localized filetype/)
+    assert.deepEqual(validateNfcDump("Filetype: invalid\nBlock 2: ZZ"), [
+      "Localized filetype",
+      "The dump has no UID.",
+      "Block 2 contains invalid hex."
+    ])
+  }, { nfcInvalidFiletype: "Localized filetype" })
 })
 
 test("parses and serializes infrared buttons", () => {
@@ -150,10 +165,12 @@ test("parses signed Sub-GHz pulse durations", () => {
   assert.equal(capture.count, 4)
   assert.equal(capture.frequency, 433920000)
   assert.deepEqual(capture.raw.at(-1), { time: 1220, duration: -120 })
-  assert.throws(() => parsePulseFile("Filetype: empty"), /RAW_Data/)
+  withEnglishMessages(() => assert.throws(() => parsePulseFile("Filetype: empty"), /RAW_Data/))
 })
 
 test("rejects firmware archives with path traversal", async () => {
+  const chromeDescriptor = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  Object.defineProperty(globalThis, "chrome", { configurable: true, value: { i18n: { getMessage: getEnglishMessage } } })
   const tar = new Uint8Array(1024)
   new TextEncoder().encodeInto("../evil.sh", tar.subarray(0, 100))
   new TextEncoder().encodeInto("00000000000", tar.subarray(124, 136))
@@ -163,5 +180,10 @@ test("rejects firmware archives with path traversal", async () => {
     gzip.byteOffset,
     gzip.byteOffset + gzip.byteLength
   ) as ArrayBuffer
-  await assert.rejects(() => unpackGzipTar(compressed), /Unsafe path/)
+  try {
+    await assert.rejects(() => unpackGzipTar(compressed), /Unsafe path/)
+  } finally {
+    if (chromeDescriptor) Object.defineProperty(globalThis, "chrome", chromeDescriptor)
+    else Reflect.deleteProperty(globalThis, "chrome")
+  }
 })

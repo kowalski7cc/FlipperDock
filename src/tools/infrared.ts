@@ -1,3 +1,5 @@
+import { message } from "../shared/i18n"
+
 export interface InfraredSignal {
   name: string
   type: string
@@ -26,9 +28,10 @@ export function parseInfraredFile(text: string): InfraredSignal[] {
       if (key === "data") data = value.split(/\s+/).map(Number).filter(Number.isFinite)
       else fields.set(key, value)
     }
-    if (!fields.has("name")) continue
+    const name = fields.get("name")
+    if (name === undefined) continue
     signals.push({
-      name: fields.get("name") ?? "Unnamed",
+      name,
       type: fields.get("type") ?? "",
       protocol: fields.get("protocol") ?? "",
       address: fields.get("address") ?? "",
@@ -65,13 +68,13 @@ export interface InfraredDocument {
 export function parseInfraredDocument(text: string): InfraredDocument {
   const normalized = text.replace(/\r\n/g, "\n")
   if (!/^Filetype:\s*IR signals file\s*$/im.test(normalized) || !/^Version:\s*1\s*$/im.test(normalized)) {
-    throw new Error("Not a supported Flipper infrared file")
+    throw new Error(message("infraredUnsupportedFile"))
   }
   const first = normalized.search(/^name:/im)
-  if (first < 0) throw new Error("This infrared file has no buttons")
+  if (first < 0) throw new Error(message("infraredNoButtons"))
   const signals = parseInfraredFile(normalized)
   if (!signals.length || signals.some((signal) => !signal.name.trim() || !["raw", "parsed"].includes(signal.type.toLowerCase()))) {
-    throw new Error("This infrared file contains an invalid button")
+    throw new Error(message("infraredInvalidButton"))
   }
   return { header: normalized.slice(0, first), signals }
 }

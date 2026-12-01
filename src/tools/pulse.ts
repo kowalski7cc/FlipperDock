@@ -1,3 +1,5 @@
+import { message } from "../shared/i18n"
+
 export interface PulseSample {
   time: number
   duration: number
@@ -23,7 +25,7 @@ export function parsePulseFile(text: string): PulseCapture {
     }
   }
   if (!rawDurations.length) {
-    throw new Error("No RAW_Data samples were found in this file")
+    throw new Error(message("pulseNoRawData"))
   }
   let time = 0
   const raw = rawDurations.map((duration) => {
@@ -39,7 +41,7 @@ export function drawPulsePlot(
   capture: PulseCapture
 ): void {
   const context = canvas.getContext("2d")
-  if (!context) throw new Error("Canvas is not supported")
+  if (!context) throw new Error(message("pulseCanvasUnsupported"))
   const width = Math.max(600, canvas.clientWidth)
   const height = Math.max(260, canvas.clientHeight)
   canvas.width = width

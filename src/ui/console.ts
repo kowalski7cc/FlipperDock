@@ -1,6 +1,7 @@
 import { FitAddon } from "@xterm/addon-fit"
 import { Terminal } from "@xterm/xterm"
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { ConnectionState } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 
@@ -60,7 +61,7 @@ export class ConsoleView {
     })
     document.addEventListener("fullscreenchange", () => {
       const on = document.fullscreenElement === element
-      fullscreen.textContent = on ? "Exit fullscreen" : "Fullscreen"
+      fullscreen.textContent = message(on ? "screenExitFullscreen" : "screenFullscreen")
       fullscreen.setAttribute("aria-pressed", String(on))
       if (this.visible) {
         this.fit.fit()
@@ -77,7 +78,7 @@ export class ConsoleView {
     new ResizeObserver(() => {
       if (this.visible) this.fit.fit()
     }).observe(element)
-    this.setStatus("Connect a Flipper over USB to use the console.")
+    this.setStatus(message("consoleConnectUsb"))
   }
 
   show(): Promise<void> {
@@ -127,12 +128,12 @@ export class ConsoleView {
     }
     if (!this.visible) return
     if (!this.connected) {
-      this.setStatus("Connect a Flipper over USB to use the console.")
+      this.setStatus(message("consoleConnectUsb"))
       return
     }
     if (this.owner || this.attempted) return
     this.attempted = true
-    this.setStatus("Waiting for active operations and opening the console…")
+    this.setStatus(message("consoleOpening"))
     await this.bridge.call("connection.state")
     if (!this.visible || !this.connected) return
     const owner = crypto.randomUUID()
@@ -147,7 +148,7 @@ export class ConsoleView {
         })
         port.onDisconnect.addListener(() => {
           disconnected = true
-          const error = new Error("Console connection closed")
+          const error = new Error(message("consoleConnectionClosed"))
           if (this.port === port) {
             this.active = false
             this.owner = undefined
@@ -158,9 +159,9 @@ export class ConsoleView {
         })
       })
       await this.bridge.call("console.enter", { owner })
-      if (disconnected) throw new Error("Console connection closed")
+      if (disconnected) throw new Error(message("consoleConnectionClosed"))
       this.active = true
-      this.setStatus("CLI active. Other Flipper operations are unavailable until you leave this page.")
+      this.setStatus(message("consoleActive"))
       if (this.visible && this.connected) {
         this.fit.fit()
         this.terminal.focus()

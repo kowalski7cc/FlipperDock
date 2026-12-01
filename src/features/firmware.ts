@@ -1,4 +1,5 @@
 import type { DeviceInfo } from "../shared/types"
+import { message } from "../shared/i18n"
 import type { FlipperBridge } from "../ui/bridge"
 import { UPDATE_FRAME_BASE64 } from "./update-frame"
 import { sha256, unpackGzipTar, type ArchiveEntry } from "./archive"
@@ -41,45 +42,47 @@ export async function getFirmwareChannels(
 ): Promise<FirmwareChannel[]> {
   if (requestPermission) await bridge.requireHostPermission("https://update.flipperzero.one/*")
   else if (!await chrome.permissions.contains({ origins: ["https://update.flipperzero.one/*"] })) {
-    throw new Error("Permission to access the firmware server is required")
+    throw new Error(message("firmwareServerPermissionRequired"))
   }
   const response = await fetch(
     "https://update.flipperzero.one/firmware/directory.json",
     { cache: "no-store" }
   )
-  if (!response.ok) throw new Error(`Firmware directory returned ${response.status}`)
+  if (!response.ok) throw new Error(message("firmwareDirectoryStatus", String(response.status)))
   const data = (await response.json()) as { channels: FirmwareChannel[] }
   return data.channels
 }
 
-export function firmwareStatus(installed: string | undefined, selected: string | undefined): string {
-  if (!installed || !selected) return "Firmware version cannot be compared."
+export type FirmwareStatus = "unknown" | "updateAvailable" | "newer" | "upToDate"
+
+export function firmwareStatus(installed: string | undefined, selected: string | undefined): FirmwareStatus {
+  if (!installed || !selected) return "unknown"
   const parse = (version: string): number[] | undefined => {
     const match = /^v?(\d+)\.(\d+)\.(\d+)$/.exec(version)
     return match ? match.slice(1).map(Number) : undefined
   }
   const current = parse(installed)
   const latest = parse(selected)
-  if (!current || !latest) return "Firmware version cannot be compared."
+  if (!current || !latest) return "unknown"
   for (let i = 0; i < 3; i++) {
-    if (current[i]! < latest[i]!) return "An update is available."
-    if (current[i]! > latest[i]!) return "Installed firmware is newer than the selected release."
+    if (current[i]! < latest[i]!) return "updateAvailable"
+    if (current[i]! > latest[i]!) return "newer"
   }
-  return "Your firmware is up to date."
+  return "upToDate"
 }
 
 export function firmwareChannelStatus(
   firmware: DeviceInfo["firmware"],
   selected: string | undefined,
   channel: string
-): string {
+): FirmwareStatus {
   const { version, branch } = firmware ?? {}
   const releaseBranch = branch === "release" || Boolean(
     version && branch && version.replace(/^v/, "") === branch.replace(/^v/, "")
   )
   return channel === "release" && releaseBranch
     ? firmwareStatus(version, selected)
-    : "Firmware version cannot be compared."
+    : "unknown"
 }
 
 export async function installFirmware(
@@ -96,7 +99,7 @@ export async function installFirmware(
   if (expectedSha) {
     const actual = await sha256(new Uint8Array(archive))
     if (actual.toLowerCase() !== expectedSha.toLowerCase()) {
-      throw new Error("Firmware archive checksum mismatch")
+      throw new Error(message("firmwareChecksumMismatch"))
     }
   }
   const entries = await unpackGzipTar(archive)
@@ -125,11 +128,11 @@ async function stageAndStart(
   onProgress?: (completed: number, total: number, label: string) => void
 ): Promise<void> {
   const target = device.firmware?.target
-  if (!target) throw new Error("The Flipper target is unknown")
+  if (!target) throw new Error(message("firmwareDeviceTargetUnknown"))
   const root = entries.find((entry) =>
     /\/?update\.fuf$|\/?update\.json$/.test(entry.path)
   )
-  if (!root) throw new Error("The firmware archive has no update manifest")
+  if (!root) throw new Error(message("firmwareNoManifest"))
   const updateDir = `/ext/.tmp/flipperdock-update`
   await bridge.call("storage.mkdir", { path: "/ext/.tmp" }).catch(() => undefined)
   await bridge.call("storage.delete", { path: updateDir, recursive: true }).catch(() => undefined)
@@ -152,16 +155,16 @@ async function stageAndStart(
   const result = await bridge.call<string>("system.update", {
     manifest: `${updateDir}/${manifestName}`
   })
-  if (result !== "OK") throw new Error(`Flipper rejected the update: ${result}`)
+  if (result !== "OK") throw new Error(message("firmwareRejected", result))
   await bridge.call("system.reboot", { mode: "UPDATE" }).catch(() => undefined)
 }
 
 async function fetchUpdateArchive(url: string): Promise<ArrayBuffer> {
   if (!await chrome.permissions.contains({ origins: ["https://update.flipperzero.one/*"] })) {
-    throw new Error("Permission to access the firmware server is required")
+    throw new Error(message("firmwareServerPermissionRequired"))
   }
   const response = await fetch(url)
-  if (!response.ok) throw new Error(`Firmware download returned ${response.status}`)
+  if (!response.ok) throw new Error(message("firmwareDownloadStatus", String(response.status)))
   return response.arrayBuffer()
 }
 

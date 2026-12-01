@@ -1,4 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from "idb"
+import { message } from "../../shared/i18n"
 import { baseName, classifyPath, type KeyType } from "./key-types"
 
 export interface KeyRecord {
@@ -39,7 +40,7 @@ export interface KeyStore {
 
 export function newRecord(id: string, content: string, extras: Record<string, string> = {}): KeyRecord {
   const info = classifyPath(id)
-  if (!info) throw new Error(`Not an archive path: ${id}`)
+  if (!info) throw new Error(message("archiveInvalidPath", id))
   return {
     id,
     type: info.info.type,
@@ -178,14 +179,14 @@ export async function restore(store: KeyStore, id: string): Promise<void> {
 /** Renaming moves the record under a new id; the old path is removed from the device on the next sync. */
 export async function renameKey(store: KeyStore, id: string, name: string): Promise<string> {
   const record = await store.get(id)
-  if (!record) throw new Error("Key not found")
+  if (!record) throw new Error(message("archiveKeyNotFound"))
   const clean = name.trim().replace(/[\\/:*?"<>|]/g, "")
-  if (!clean) throw new Error("Name can't be empty")
+  if (!clean) throw new Error(message("archiveNameEmpty"))
   const dir = id.slice(0, id.lastIndexOf("/") + 1)
   const extension = id.slice(id.lastIndexOf(".") + 1)
   const nextId = `${dir}${clean}.${extension}`
   if (nextId === id) return id
-  if (await store.get(nextId)) throw new Error(`A key named "${clean}" already exists`)
+  if (await store.get(nextId)) throw new Error(message("archiveNameExists", clean))
   await store.put({ ...record, id: nextId, name: clean, modified: true, updatedAt: Date.now() })
   await store.put({ ...record, deleted: true, purge: true, favorite: false, updatedAt: Date.now() })
   return nextId

@@ -16,6 +16,24 @@ keeping the Manifest V3 worker, offscreen document, and popup entry names stable
 Load the repository folder as an unpacked extension from `chrome://extensions`
 after building, or create the distributable archive with `npm run package`.
 
+### Localization
+
+Extension-authored interface text, accessibility labels, notifications and
+user-facing errors use Chrome's `_locales/en/messages.json` catalog. English
+is the only included locale. To add a translation, create
+`_locales/<locale>/messages.json` using Chrome's locale names, translate the
+messages, and set `documentLanguage` to the translation's BCP 47 language
+tag and `documentDirection` to `ltr` or `rtl`. Chrome falls back to English
+for missing translations; a missing key in the default catalog is an error.
+Keep named placeholders and their positional definitions intact, but reorder
+them as needed. Review the singular and plural variants for each language;
+languages requiring additional plural forms need corresponding selection
+logic. Test translated layouts and accessibility, particularly for RTL.
+
+Device and catalog content, filenames, commands, protocol identifiers, and
+developer diagnostics are not translated. See
+[CHROME_WEB_STORE.md](CHROME_WEB_STORE.md) for release prerequisites.
+
 Web Serial, Web Bluetooth, and WebUSB prompts require a user gesture and a supported Chromium-based browser. ChromeOS storage mounting uses the `fileSystemProvider` extension API.
 
 Right-click the FlipperDock toolbar icon to open Remote Control or Console in a
@@ -66,9 +84,9 @@ is selected by default. RC and Development are available under **Advanced
 options**, and are never selected automatically when Stable is unavailable.
 Local archives remain available without update-server access.
 
-GitHub API, raw GitHub, app-catalog, and firmware-update hosts are required
-permissions; if Chrome withholds access, the related feature requests it when
-used. The infrared catalog uses `infrared.flipperzero.one`; access depends on the extension's host permissions.
+GitHub API, app-catalog, firmware-update, infrared-catalog, and Flipper CDN
+hosts are declared as required permissions; raw GitHub access is optional.
+If Chrome withholds access, relevant features request it when used.
 Hardware operations require a physical Flipper Zero and cannot be simulated by
 the unit tests.
 
@@ -118,4 +136,4 @@ the unit tests.
 
 ## Privacy
 
-FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Network permissions cover the GitHub API, raw GitHub, official Flipper catalog, infrared catalog, firmware-update, and CDN hosts as specified in the extension manifest.
+FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Network permissions cover the GitHub API, raw GitHub, official Flipper catalog, infrared catalog, firmware-update, and CDN hosts as specified in the extension manifest. See [PRIVACY.md](PRIVACY.md) for details.

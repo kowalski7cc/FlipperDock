@@ -1,4 +1,5 @@
 import { errorMessage } from "./shared/errors"
+import { message as i18nText } from "./shared/i18n"
 import {
   AUTO_MOUNT_KEY, AUTO_RECONNECT_KEY, BACKGROUND_RECONNECT_KEY, LAST_TRANSPORT_KEY,
   RECONNECT_PAUSED_KEY, REMEMBERED_BLUETOOTH_KEY
@@ -54,7 +55,7 @@ async function invokeOffscreen(
     target: "offscreen"
   }) as FlipperResponse | undefined
   if (!response) {
-    throw new Error("The Flipper offscreen host did not respond. Reload the extension and reopen FlipperDock.")
+    throw new Error(i18nText("backgroundOffscreenNoResponse"))
   }
   return response
 }
@@ -173,7 +174,7 @@ chrome.runtime.onInstalled.addListener((details) => {
   refreshReconnect()
   void registerMenu().catch((error: unknown) => {
     console.error("Unable to register extension menu", error)
-    void notifyMenu(`Unable to register extension menu: ${errorMessage(error)}`).catch((notificationError: unknown) =>
+    void notifyMenu(i18nText("backgroundMenuRegistrationFailed", errorMessage(error))).catch((notificationError: unknown) =>
       console.error("Unable to show FlipperDock notification", notificationError)
     )
   })
@@ -231,7 +232,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
         if (revision !== connectionRevision || current.status !== "connected" || !current.device) return
         await provider.commandForApp("provider.mount", { root: preferredStorageRoot(current.device) })
       }).catch((error: unknown) => {
-        const message = `Unable to automatically mount Flipper storage: ${errorMessage(error)}`
+        const message = i18nText("backgroundAutoMountFailed", errorMessage(error))
         console.error(message, error)
         void notifyMenu(message).catch((notificationError: unknown) => console.error("Unable to show mount notification", notificationError))
       })
@@ -268,14 +269,14 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       const response = await invokeOffscreen(message)
       if (response.error) return response
       await queuePreference(async () => {
-        if (revision !== manualConnectionRevision) throw new Error("Connection cancelled")
+        if (revision !== manualConnectionRevision) throw new Error(i18nText("hostConnectionCancelled"))
         const kind = message.params?.transport as TransportKind
         const stored = await chrome.storage.local.get(REMEMBERED_BLUETOOTH_KEY)
         const existing: unknown = stored[REMEMBERED_BLUETOOTH_KEY]
         const ids = Array.isArray(existing) ? existing.filter((id): id is string => typeof id === "string") : []
         const selected = message.params?.selectedDevice
         if (kind === "bluetooth" && typeof selected === "string" && !ids.includes(selected)) ids.push(selected)
-        if (revision !== manualConnectionRevision) throw new Error("Connection cancelled")
+        if (revision !== manualConnectionRevision) throw new Error(i18nText("hostConnectionCancelled"))
         await chrome.storage.local.set({
           [RECONNECT_PAUSED_KEY]: false, [LAST_TRANSPORT_KEY]: kind, [REMEMBERED_BLUETOOTH_KEY]: ids
         })

@@ -5,6 +5,7 @@ import {
   uninstallApp, updateAppsSequentially, type CatalogApp, type CatalogCategory, type InstalledApp
 } from "../features/catalog"
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { ConnectionState, DeviceInfo } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 import { AppsScreen } from "./components/apps-screen"
@@ -63,7 +64,7 @@ export class AppsView {
       }
       this.render()
     } catch (error) {
-      this.catalogError = `Unable to check catalog permission: ${errorMessage(error)}`
+      this.catalogError = message("appsPermissionCheckFailed", errorMessage(error))
       this.render()
     }
   }
@@ -189,7 +190,7 @@ export class AppsView {
       }
     } catch (error) {
       if (revision !== this.revision || request !== this.installedRevision) return
-      this.installedError = `Update check unavailable: ${errorMessage(error)}`
+      this.installedError = message("appsUpdateCheckUnavailable", errorMessage(error))
     }
     this.render()
   }
@@ -201,19 +202,19 @@ export class AppsView {
     this.installedLoading = true
     this.installedError = ""
     this.render()
-    const toast = this.loadingToast("Loading installed apps…")
+    const toast = this.loadingToast(message("appsLoadingInstalled"))
     try {
       const installed = await this.bridge.withDeviceActivity(() => getInstalledApps(this.guardedBridge(revision), (done, total) => {
-        toast.update(`Loading installed apps… ${done} / ${total}`)
+        toast.update(message("appsLoadingInstalledProgress", [String(done), String(total)]))
       }))
-      toast.update("Checking for updates…")
+      toast.update(message("firmwareChecking"))
       if (revision !== this.revision || request !== this.installedRevision) return
       this.installed = installed
       this.installedLoaded = true
       await this.enrichInstalled(revision, request)
     } catch (error) {
       if (revision !== this.revision || request !== this.installedRevision) return
-      this.installedError = `Unable to read installed apps: ${errorMessage(error)}`
+      this.installedError = message("appsReadInstalledFailed", errorMessage(error))
     } finally {
       toast.close()
       if (revision === this.revision && request === this.installedRevision) {
@@ -224,7 +225,7 @@ export class AppsView {
   }
 
   private device(): DeviceInfo {
-    if (this.connection.status !== "connected" || !this.connection.device) throw new Error("Connect a Flipper Zero first")
+    if (this.connection.status !== "connected" || !this.connection.device) throw new Error(message("connectFlipperFirst"))
     return this.connection.device
   }
 
@@ -232,7 +233,7 @@ export class AppsView {
     return {
       call: <T,>(method: string, params?: Record<string, unknown>) => {
         if (revision !== this.revision || this.connection.status !== "connected") {
-          throw new Error("Device connection changed")
+          throw new Error(message("appsDeviceChanged"))
         }
         return this.bridge.call<T>(method, params)
       }
@@ -245,7 +246,8 @@ export class AppsView {
   }
 
   private async run<T>(
-    label: string,
+    operation: "install" | "update" | "uninstall",
+    name: string,
     action: (bridge: Pick<FlipperBridge, "call">) => Promise<T>,
     apply: (result: T) => void
   ): Promise<void> {
@@ -254,21 +256,26 @@ export class AppsView {
     const revision = this.revision
     this.installedRevision++
     const guarded = this.guardedBridge(revision)
-    this.status = label
+    const labels = {
+      install: ["appsInstalling", "appsInstallComplete", "appsInstallCompleteRefresh", "appsInstallFailed"],
+      update: ["appsUpdating", "appsUpdateComplete", "appsUpdateCompleteRefresh", "appsUpdateFailed"],
+      uninstall: ["appsUninstalling", "appsUninstallComplete", "appsUninstallCompleteRefresh", "appsUninstallFailed"]
+    } as const
+    const selected = labels[operation]
+    this.status = message(selected[0], name)
     this.render()
     try {
       const result = await this.bridge.withDeviceActivity(() => action(guarded))
-      if (revision !== this.revision) throw new Error("Device connection changed")
+      if (revision !== this.revision) throw new Error(message("appsDeviceChanged"))
       apply(result)
-      this.status = `${label} complete`
+      this.status = message(selected[this.installedLoaded ? 1 : 2], name)
       if (!this.installedLoaded) {
-        this.installedError = "Refresh installed apps to reconcile the list."
-        this.status += ". Refresh installed apps to reconcile the list."
+        this.installedError = message("appsRefreshReconcile")
       }
       this.notify(this.status)
     } catch (error) {
-      this.status = `${label} failed: ${errorMessage(error)}. Refresh installed apps to reconcile the list.`
-      if (revision === this.revision) this.installedError = "Installed apps may have changed. Refresh to reconcile the list."
+      this.status = message(selected[3], [name, errorMessage(error)])
+      if (revision === this.revision) this.installedError = message("appsMayHaveChanged")
       this.notify(this.status, true)
     } finally {
       this.busy = false
@@ -277,10 +284,10 @@ export class AppsView {
   }
 
   private async install(app: CatalogApp, installed?: InstalledApp): Promise<void> {
-    await this.run(`${installed ? "Updating" : "Installing"} ${app.name}`, async (bridge) => {
+    await this.run(installed ? "update" : "install", app.name, async (bridge) => {
       const device = this.device()
       const category = this.categories.find((entry) => entry.id === app.categoryId)
-      if (!category) throw new Error("App category is unavailable")
+      if (!category) throw new Error(message("appsCategoryUnavailable"))
       return installCatalogApp(bridge, app, category, device, installed)
     }, (result) => this.replaceInstalled(result))
   }
@@ -304,13 +311,13 @@ export class AppsView {
           async (app) => {
             const catalog = app.catalog!
             const category = this.categories.find((entry) => entry.id === catalog.categoryId)
-            if (!category) throw new Error("App category is unavailable")
+            if (!category) throw new Error(message("appsCategoryUnavailable"))
             const installed = await installCatalogApp(bridge, catalog, category, device, app)
-            if (revision !== this.revision) throw new Error("Device connection changed")
+            if (revision !== this.revision) throw new Error(message("appsDeviceChanged"))
             this.replaceInstalled(installed)
           },
           (app, index) => {
-            this.status = `Updating ${index + 1} of ${apps.length}: ${app.name}`
+            this.status = message("appsUpdatingProgress", [String(index + 1), String(apps.length), app.name])
             this.render()
           },
           () => revision === this.revision
@@ -322,9 +329,13 @@ export class AppsView {
       failures.push(errorMessage(error))
     } finally {
       this.busy = false
-      this.status = `Updated ${updated} of ${apps.length} apps${failures.length ? `. Failed: ${failures.join("; ")}. Refresh installed apps to reconcile the list.` : "."}`
+      this.status = message(
+        failures.length ? (apps.length === 1 ? "appsUpdatedOneFailures" : "appsUpdatedManyFailures")
+          : (apps.length === 1 ? "appsUpdatedOne" : "appsUpdatedMany"),
+        failures.length ? [String(updated), String(apps.length), failures.join("; ")] : [String(updated), String(apps.length)]
+      )
       if (failures.length && revision === this.revision) {
-        this.installedError = "Installed apps may have changed. Refresh to reconcile the list."
+        this.installedError = message("appsMayHaveChanged")
       }
       this.notify(this.status, failures.length > 0)
       this.render()
@@ -332,14 +343,14 @@ export class AppsView {
   }
 
   private categoryName(id?: string): string {
-    return this.categories.find((category) => category.id === id)?.name ?? "Unknown category"
+    return this.categories.find((category) => category.id === id)?.name ?? message("appsUnknownCategory")
   }
 
   private render(): void {
     const viewStatus = this.mode === "catalog"
-      ? this.catalogError || (this.catalogLoading ? "Loading catalog…" : !this.permission ? "Load the official catalog to browse apps." : "")
-      : this.connection.status !== "connected" ? "Connect a Flipper Zero to view installed apps."
-        : this.installedError || (this.installedLoading ? "Loading installed apps…" : !this.permission ? "Load the catalog to check for updates." : "")
+      ? this.catalogError || (this.catalogLoading ? message("appsLoadingCatalog") : !this.permission ? message("appsLoadCatalogPrompt") : "")
+      : this.connection.status !== "connected" ? message("appsConnectToView")
+        : this.installedError || (this.installedLoading ? message("appsLoadingInstalled") : !this.permission ? message("appsLoadForUpdates") : "")
     this.reactRoot.render(
       <AppsScreen
         mode={this.mode}
@@ -393,8 +404,8 @@ export class AppsView {
         onInstall={(app, installed) => void this.install(app, installed)}
         onOpen={(app) => void this.open(app)}
         onUninstall={(app) => {
-          if (window.confirm(`Uninstall ${app.name}? App data will be kept.`)) {
-            void this.run(`Uninstalling ${app.name}`, (bridge) => uninstallApp(bridge, app), () => {
+          if (window.confirm(message("appsConfirmUninstall", app.name))) {
+            void this.run("uninstall", app.name, (bridge) => uninstallApp(bridge, app), () => {
               this.installed = this.installed.filter((item) => item.path !== app.path)
             })
           }
@@ -415,7 +426,7 @@ export class AppsView {
       await this.bridge.withDeviceActivity(() => bridge.call("app.start", { name: app.path }))
       this.openRemote()
     } catch (error) {
-      this.status = `Unable to open ${app.name}: ${errorMessage(error)}`
+      this.status = message("appsOpenFailed", [app.name, errorMessage(error)])
       this.notify(this.status, true)
     } finally {
       this.busy = false

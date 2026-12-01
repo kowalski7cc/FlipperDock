@@ -1,4 +1,5 @@
 import { errorMessage, FlipperError } from "../shared/errors"
+import { message } from "../shared/i18n"
 import { REMEMBERED_BLUETOOTH_KEY } from "../shared/settings"
 import { withDeviceActivity } from "../shared/device-activity"
 import {
@@ -37,7 +38,7 @@ export class FlipperBridge {
       | FlipperResponse<T>
       | undefined
     if (!response) {
-      throw new FlipperError("The Flipper connection host did not respond", "NO_RESPONSE")
+      throw new FlipperError(message("bridgeNoResponse"), "NO_RESPONSE")
     }
     if (response.error) throw new FlipperError(response.error)
     return response.result as T
@@ -100,7 +101,7 @@ export class FlipperBridge {
     const granted = await chrome.permissions.request({ origins: [origin] })
     if (!granted) {
       throw new FlipperError(
-        `Access to ${origin} is required for this operation`,
+        message("bridgePermissionRequired", origin),
         "PERMISSION_DENIED"
       )
     }
@@ -108,7 +109,7 @@ export class FlipperBridge {
 
   async pairSerial(): Promise<number> {
     if (!("serial" in navigator)) {
-      throw new FlipperError("Web Serial is unavailable in this browser", "UNSUPPORTED")
+      throw new FlipperError(message("bridgeSerialUnavailable"), "UNSUPPORTED")
     }
     try {
       const selected = await navigator.serial.requestPort({
@@ -119,11 +120,11 @@ export class FlipperBridge {
         return info.usbVendorId === 0x0483 && info.usbProductId === 0x5740
       })
       const index = ports.indexOf(selected)
-      if (index < 0) throw new Error("Selected serial port was not retained by Chrome")
+      if (index < 0) throw new Error(message("bridgeSerialNotRetained"))
       return index
     } catch (error) {
       throw new FlipperError(
-        `Serial pairing cancelled or failed: ${errorMessage(error)}`,
+        message("bridgeSerialPairingFailed", errorMessage(error)),
         "PAIRING_FAILED",
         error
       )
@@ -133,13 +134,13 @@ export class FlipperBridge {
   async pairBluetooth(): Promise<string> {
     if (!("bluetooth" in navigator)) {
       throw new FlipperError(
-        "Web Bluetooth is unavailable in this browser",
+        message("bridgeBluetoothUnavailable"),
         "UNSUPPORTED"
       )
     }
     showBluetoothPairingMessage(
       "Flipper Zero",
-      "Select your Flipper in the chooser. Keep it awake and confirm the same numeric code on ChromeOS and the Flipper."
+      message("bridgeBluetoothChoose")
     )
     const selected = await navigator.bluetooth.requestDevice({
       filters: [
@@ -153,11 +154,11 @@ export class FlipperBridge {
       ]
     })
     if (!selected.gatt) {
-      throw new FlipperError("ChromeOS did not expose a GATT server for this device")
+      throw new FlipperError(message("bridgeNoGatt"))
     }
     showBluetoothPairingMessage(
       selected.name ?? "Flipper Zero",
-      "Connecting. Confirm the numeric code shown by ChromeOS and the Flipper."
+      message("bridgeBluetoothConnecting")
     )
     const server = await selected.gatt.connect()
     try {
@@ -171,7 +172,7 @@ export class FlipperBridge {
       await protectedCharacteristic.readValue()
     } catch (error) {
       throw new FlipperError(
-        `ChromeOS could not complete secure pairing with ${selected.name ?? "the Flipper"}. Keep the Flipper awake and confirm the numeric code when the ChromeOS prompt appears.`,
+        message("bridgeBluetoothBondFailed", selected.name ?? message("bridgeDefaultFlipper")),
         "BLUETOOTH_BOND_FAILED",
         error
       )
@@ -180,7 +181,7 @@ export class FlipperBridge {
     }
     showBluetoothPairingMessage(
       selected.name ?? "Flipper Zero",
-      "Pairing complete. Connecting to the Flipper RPC service."
+      message("bridgeBluetoothPaired")
     )
     return selected.id
   }

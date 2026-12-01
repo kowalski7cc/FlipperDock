@@ -7,9 +7,11 @@ import {
   firmwareChannelStatus,
   getFirmwareChannels,
   installFirmware,
-  type FirmwareChannel
+  type FirmwareChannel,
+  type FirmwareStatus
 } from "./features/firmware"
 import { errorMessage } from "./shared/errors"
+import { message as i18nText } from "./shared/i18n"
 import { AUTO_MOUNT_KEY, AUTO_RECONNECT_KEY, BACKGROUND_RECONNECT_KEY } from "./shared/settings"
 import { preferredStorageRoot } from "./shared/storage-root"
 import type {
@@ -98,13 +100,13 @@ function showLoadingToast(message: string): { update(message: string): void; clo
 
 function log(message: string): void {
   const item = document.createElement("li")
-  item.textContent = `${new Date().toLocaleTimeString()} — ${message}`
+  item.textContent = i18nText("activityEntry", [new Date().toLocaleTimeString(), message])
   byId("activity-log").prepend(item)
 }
 
 function requireConnection(): DeviceInfo {
   if (connection.status !== "connected" || !connection.device) {
-    throw new Error("Connect a Flipper Zero first")
+    throw new Error(i18nText("connectFlipperFirst"))
   }
   return connection.device
 }
@@ -115,7 +117,7 @@ async function safe<T>(action: () => Promise<T>, fallback: string): Promise<T | 
   } catch (error) {
     const message = errorMessage(error)
     showToast(message || fallback, "error")
-    log(`Error: ${message || fallback}`)
+    log(i18nText("activityError", message || fallback))
     return undefined
   }
 }
@@ -136,14 +138,14 @@ function updateConnection(next: ConnectionState): void {
   element.dataset.state = next.status
   const label =
     next.status === "connected"
-      ? `${next.device?.name ?? "Flipper Zero"} · ${next.transport === "bluetooth" ? "Bluetooth" : "USB"}`
-      : next.message ?? (next.status === "connecting" ? "Connecting…" : "Disconnected")
+      ? i18nText("connectedDeviceTransport", [next.device?.name ?? "Flipper Zero", next.transport === "bluetooth" ? "Bluetooth" : "USB"])
+      : next.message ?? i18nText(next.status === "connecting" ? "connecting" : "disconnected")
   element.querySelector(".status-label")!.textContent = label
   element.setAttribute("aria-label", label)
   element.title = label
   button("connect-button").textContent =
-    next.status === "connected" ? "Disconnect"
-      : next.status === "connecting" && !next.reconnecting ? "Cancel" : "Connect"
+    i18nText(next.status === "connected" ? "disconnect"
+      : next.status === "connecting" && !next.reconnecting ? "cancel" : "connect")
   button("manual-connect-button").hidden =
     next.status !== "connecting" || !next.reconnecting
   button("alert-button").disabled = next.status !== "connected"
@@ -172,7 +174,7 @@ function clearDevice(): void {
   if (dialog.open) dialog.close()
   detailsRoot?.render(null)
   byId("device-summary").textContent =
-    "Connect a Flipper Zero over USB or Bluetooth to begin."
+    i18nText("ui_connect_a_flipper_zero_over_usb_or__37fb40a0")
   currentPath = "/ext"
   currentFiles = []
   renderFiles([])
@@ -183,27 +185,27 @@ function clearDevice(): void {
 function renderDevice(device: DeviceInfo): void {
   const firmware = device.firmware?.version
     ? `${device.firmware.version}${device.firmware.branch && device.firmware.branch !== device.firmware.version ? ` (${device.firmware.branch})` : ""}`
-    : "Unknown"
+    : i18nText("deviceUnknown")
   const storage = device.storage?.find((root) => root.path === "/ext")
   document.querySelector("[data-info='firmware']")!.textContent = firmware
   document.querySelector("[data-info='build-date']")!.textContent =
-    device.firmware?.buildDate ?? "Unknown"
+    device.firmware?.buildDate ?? i18nText("deviceUnknown")
   document.querySelector("[data-info='hardware']")!.textContent =
-    [device.hardware?.["hardware_ver"], device.hardware?.["hardware_target"] && `F${device.hardware["hardware_target"]}`, device.hardware?.["hardware_body"] && `B${device.hardware["hardware_body"]}`, device.hardware?.["hardware_connect"] && `C${device.hardware["hardware_connect"]}`].filter(Boolean).join("") || device.firmware?.target || "Unknown"
+    [device.hardware?.["hardware_ver"], device.hardware?.["hardware_target"] && `F${device.hardware["hardware_target"]}`, device.hardware?.["hardware_body"] && `B${device.hardware["hardware_body"]}`, device.hardware?.["hardware_connect"] && `C${device.hardware["hardware_connect"]}`].filter(Boolean).join("") || device.firmware?.target || i18nText("deviceUnknown")
   const radio = ["radio_stack_major", "radio_stack_minor", "radio_stack_sub"].map((key) => device.hardware?.[key])
   document.querySelector("[data-info='radio']")!.textContent =
-    radio.every((value) => value !== undefined) ? radio.join(".") : "Unknown"
+    radio.every((value) => value !== undefined) ? radio.join(".") : i18nText("deviceUnknown")
   const battery = device.power?.["battery_level"] ?? device.power?.["charge_level"]
   document.querySelector("[data-info='battery']")!.textContent =
-    battery === undefined ? "Unknown" : /^\d+$/.test(battery) ? `${battery}%` : battery
+    battery === undefined ? i18nText("deviceUnknown") : /^\d+$/.test(battery) ? `${battery}%` : battery
   document.querySelector("[data-info='storage']")!.textContent = storage
-    ? `${formatBytes(storage.total - storage.free)} used / ${formatBytes(storage.total)}`
-    : "Unavailable"
+    ? i18nText("deviceStorageUsed", [formatBytes(storage.total - storage.free), formatBytes(storage.total)])
+    : i18nText("deviceUnavailable")
   byId("dashboard-title").textContent = device.name
   const color = device.hardware?.["hardware_color"]
   byId("overview-illustration").dataset.color =
     color === "1" ? "black" : color === "3" ? "transparent" : "white"
-  byId("device-summary").textContent = `is connected through ${device.transport === "bluetooth" ? "Bluetooth" : "USB"}.`
+  byId("device-summary").textContent = i18nText("deviceConnectedThrough", device.transport === "bluetooth" ? "Bluetooth" : "USB")
   const roots = device.storage?.map((root) => root.path) ?? []
   button("mount-button").disabled = roots.length === 0
   if (!roots.some((root) => currentPath === root || currentPath.startsWith(`${root}/`))) {
@@ -219,7 +221,7 @@ async function connect(manual = false): Promise<void> {
   }
   const transport = byId<HTMLSelectElement>("transport-select").value as TransportKind
   const state = await bridge.connect(transport, manual)
-  log(`Connected to ${state.device?.name ?? "Flipper Zero"}`)
+  log(i18nText("activityConnected", state.device?.name ?? "Flipper Zero"))
 }
 
 function setupNavigation(): void {
@@ -302,7 +304,7 @@ async function refreshFiles(): Promise<void> {
   pathInput.value = currentPath
   const list = await safe(
     () => bridge.call<FlipperFile[]>("storage.list", { path: currentPath }),
-    "Unable to list storage"
+    i18nText("filesListFailed")
   )
   if (!list) return
   currentFiles = list
@@ -338,11 +340,11 @@ async function fileAction(file: FlipperFile, action: string): Promise<void> {
       saveDownload(blob, file.name)
     }
   } else if (action === "delete") {
-    if (!confirm(`Delete ${file.name}?`)) return
+    if (!confirm(i18nText("filesConfirmDelete", file.name))) return
     await bridge.call("storage.delete", { path: file.path, recursive: file.type === "directory" })
     await refreshFiles()
   } else if (action === "rename") {
-    const name = prompt("New name", file.name)?.trim()
+    const name = prompt(i18nText("filesNewName"), file.name)?.trim()
     if (!name) return
     const parent = file.path.slice(0, file.path.lastIndexOf("/")) || "/"
     await bridge.call("storage.rename", {
@@ -359,7 +361,7 @@ async function downloadFile(path: string): Promise<Uint8Array | undefined> {
   requireConnection()
   const response = await safe(
     () => bridge.call<number[]>("storage.read", { path }),
-    `Unable to read ${path}`
+    i18nText("filesReadFailed", path)
   )
   if (!response) return undefined
   const data = Uint8Array.from(response)
@@ -381,7 +383,7 @@ async function uploadFiles(files: FileList | null): Promise<void> {
     }
     await refreshFiles()
   })
-  showToast(`Uploaded ${files.length} file(s)`)
+  showToast(i18nText(files.length === 1 ? "filesUploadedOne" : "filesUploadedMany", String(files.length)))
 }
 
 async function syncCurrentFolder(): Promise<void> {
@@ -394,17 +396,17 @@ async function syncCurrentFolder(): Promise<void> {
     }
     return count
   })
-  showToast(`Synchronized ${completed} file(s) into browser storage`)
+  showToast(i18nText(completed === 1 ? "filesSynchronizedOne" : "filesSynchronizedMany", String(completed)))
 }
 
 async function showCachedFiles(): Promise<void> {
   const cached = await listCachedFiles()
   const lines = cached.length
     ? cached.map((file) => `${file.path} (${formatBytes(file.size)}, ${file.hash.slice(0, 10)})`).join("\n")
-    : "No files are cached."
-  if (confirm(`${lines}\n\nClear the browser cache?`)) {
+    : i18nText("filesCacheEmpty")
+  if (confirm(i18nText("filesConfirmClearCache", lines))) {
     await clearCache()
-    showToast("Browser cache cleared")
+    showToast(i18nText("filesCacheCleared"))
   }
 }
 
@@ -413,9 +415,9 @@ async function mountFiles(): Promise<void> {
   const root = preferredStorageRoot(device)
   const result = await safe(
     () => bridge.call<{ displayName: string }>("provider.mount", { root }),
-    "Unable to mount Flipper storage"
+    i18nText("filesMountFailed")
   )
-  if (result) showToast(`Mounted ${result.displayName} in ChromeOS Files`)
+  if (result) showToast(i18nText("menuMounted", result.displayName))
 }
 
 async function runRemoteFile(file: FlipperFile): Promise<void> {
@@ -427,11 +429,11 @@ async function runRemoteFile(file: FlipperFile): Promise<void> {
     ibutton: "iButton"
   }
   const app = applications[extension]
-  if (!app) throw new Error(`No remote application is available for .${extension}`)
+  if (!app) throw new Error(i18nText("filesNoRemoteApp", extension))
   await bridge.call("app.start", { name: app, args: "RPC" })
   await new Promise((resolve) => setTimeout(resolve, 250))
   await bridge.call("app.load", { path: file.path })
-  showToast(`Loaded ${file.name} in ${app}. Use the remote-control view to interact.`)
+  showToast(i18nText("filesLoadedInRemoteApp", [file.name, app]))
 }
 
 async function setupConsoleView(): Promise<void> {
@@ -450,8 +452,8 @@ async function setupNfcView(): Promise<void> {
   const loadLog = (text: string) => {
     entries = parseMfkeyLog(text)
     byId("nfc-status").textContent = entries.length
-      ? `${entries.length} nonce capture(s) ready.`
-      : "No valid cuid/nonce records found."
+      ? i18nText(entries.length === 1 ? "nfcCapturesOne" : "nfcCapturesMany", String(entries.length))
+      : i18nText("nfcNoCaptures")
   }
   button("nfc-load-log").addEventListener("click", async () => {
     requireConnection()
@@ -465,21 +467,20 @@ async function setupNfcView(): Promise<void> {
     if (file) loadLog(await file.text())
   })
   button("nfc-crack").addEventListener("click", async () => {
-    if (!entries.length) throw new Error("Load a nonce log first")
-    await bridge.requireHostPermission("https://cdn.flipper.net/*")
+    if (!entries.length) throw new Error(i18nText("nfcLoadLogFirst"))
     const keys = new Set<string>()
     for (const [index, entry] of entries.entries()) {
-      byId("nfc-status").textContent = `Cracking ${index + 1}/${entries.length}…`
+      byId("nfc-status").textContent = i18nText("nfcCracking", [String(index + 1), String(entries.length)])
       try {
         const key = await crackMfkey(entry.args)
         if (/^[0-9a-fA-F]{12}$/.test(key)) keys.add(key)
       } catch (error) {
-        log(`MFKey: ${errorMessage(error)}`)
+        log(i18nText("activityMfkeyError", errorMessage(error)))
       }
     }
     byId("nfc-status").textContent = keys.size
-      ? `Recovered ${keys.size} key(s):\n${Array.from(keys).join("\n")}`
-      : "No keys were recovered."
+      ? i18nText(keys.size === 1 ? "nfcRecoveredOne" : "nfcRecoveredMany", [String(keys.size), Array.from(keys).join("\n")])
+      : i18nText("nfcNoneRecovered")
     if (keys.size) {
       const path = "/ext/nfc/assets/mf_classic_dict_user.nfc"
       const existing = await safe(
@@ -496,7 +497,7 @@ async function setupNfcView(): Promise<void> {
         path,
         data: Array.from(new TextEncoder().encode(Array.from(dictionary).join("\n")))
       })
-      showToast("Recovered keys added to the Flipper user dictionary")
+      showToast(i18nText("nfcDictionaryUpdated"))
     }
   })
   byId<HTMLInputElement>("nfc-dump-file").addEventListener("change", async (event) => {
@@ -513,7 +514,7 @@ async function setupNfcView(): Promise<void> {
   })
   button("nfc-validate").addEventListener("click", () => {
     const errors = validateNfcDump(byId<HTMLTextAreaElement>("nfc-editor").value)
-    showToast(errors.length ? errors.join(" ") : "NFC dump is valid", errors.length ? "error" : "info")
+    showToast(errors.length ? errors.join(" ") : i18nText("nfcDumpValid"), errors.length ? "error" : "info")
   })
   button("nfc-save").addEventListener("click", async () => {
     const errors = validateNfcDump(byId<HTMLTextAreaElement>("nfc-editor").value)
@@ -525,7 +526,7 @@ async function setupNfcView(): Promise<void> {
         new TextEncoder().encode(byId<HTMLTextAreaElement>("nfc-editor").value)
       )
     })
-    showToast(`Saved ${name}`)
+    showToast(i18nText("fileSaved", name))
   })
   button("nfc-emulate").addEventListener("click", async () => {
     const path = `/ext/nfc/${dumpName || "edited.nfc"}`
@@ -542,8 +543,10 @@ async function setupPulseView(): Promise<void> {
     if (!file) return
     capture = parsePulseFile(await file.text())
     drawPulsePlot(byId<HTMLCanvasElement>("pulse-canvas"), capture)
-    byId("pulse-meta").textContent =
-      `${capture.count} samples${capture.frequency ? ` · ${capture.frequency} Hz` : ""}`
+    const count = String(capture.count)
+    byId("pulse-meta").textContent = capture.frequency
+      ? i18nText(capture.count === 1 ? "pulseSampleFrequencyOne" : "pulseSampleFrequencyMany", [count, String(capture.frequency)])
+      : i18nText(capture.count === 1 ? "pulseSamplesOne" : "pulseSamplesMany", count)
   })
   button("pulse-fit").addEventListener("click", () => {
     if (capture) drawPulsePlot(byId<HTMLCanvasElement>("pulse-canvas"), capture)
@@ -587,13 +590,13 @@ function renderFirmware(): void {
   for (const version of versions) {
     const option = document.createElement("option")
     option.value = version.version
-    option.textContent = `${version.version} · ${new Date(version.timestamp * 1000).toLocaleDateString()}`
+    option.textContent = i18nText("firmwareVersionDate", [version.version, new Date(version.timestamp * 1000).toLocaleDateString()])
     versionSelect.append(option)
   }
   if (versions.some((version) => version.version === previous)) versionSelect.value = previous
   const selected = versions.find((version) => version.version === versionSelect.value)
-  const channelLabel = channelSelect.selectedOptions[0]?.textContent ?? "Unknown"
-  byId("firmware-selected").textContent = selected ? `${channelLabel} · ${selected.version}` : `${channelLabel} · Unavailable`
+  const channelLabel = channelSelect.selectedOptions[0]?.textContent ?? i18nText("deviceUnknown")
+  byId("firmware-selected").textContent = i18nText("firmwareSelected", [channelLabel, selected?.version ?? i18nText("deviceUnavailable")])
   const local = byId<HTMLInputElement>("firmware-file").files?.[0]
   button("firmware-install").disabled = firmwareBusy || firmwareAwaitingReboot || !device ||
     (!local && (firmwareState !== "ready" || !selected))
@@ -603,17 +606,22 @@ function renderFirmware(): void {
   versionSelect.disabled = firmwareBusy
   byId<HTMLInputElement>("firmware-file").disabled = firmwareBusy
   const comparison = firmwareChannelStatus(device?.firmware, selected?.version, channelSelect.value)
-  button("firmware-install").textContent = local ? "Install from file" :
-    comparison === "Your firmware is up to date."
-      ? "Reinstall firmware" : "Install firmware"
-  byId("firmware-status").textContent = firmwareAwaitingReboot ? "Waiting for Flipper to reboot." :
-    !device ? "Connect a Flipper to install firmware." :
-    firmwareState === "loading" ? "Checking for updates…" :
-      firmwareState === "error" ? `Unable to check for updates: ${firmwareError}` :
-    firmwareState === "idle" ? "Check for firmware updates." :
-      !target ? "Device target is unknown. Remote firmware cannot be selected." :
-        !selected ? "No compatible release is available in this channel." :
-          comparison
+  const statusMessages: Record<FirmwareStatus, string> = {
+    unknown: "firmwareCannotCompare",
+    updateAvailable: "firmwareUpdateAvailable",
+    newer: "firmwareInstalledNewer",
+    upToDate: "firmwareUpToDate"
+  }
+  button("firmware-install").textContent = i18nText(local ? "firmwareInstallFromFile" :
+    comparison === "upToDate" ? "firmwareReinstall" : "ui_install_firmware_981ce8ed")
+  byId("firmware-status").textContent = firmwareAwaitingReboot ? i18nText("firmwareWaitingReboot") :
+    !device ? i18nText("firmwareConnectToInstall") :
+    firmwareState === "loading" ? i18nText("firmwareChecking") :
+      firmwareState === "error" ? i18nText("firmwareCheckFailed", firmwareError) :
+    firmwareState === "idle" ? i18nText("firmwareCheckPrompt") :
+      !target ? i18nText("firmwareTargetUnknown") :
+        !selected ? i18nText("firmwareNoRelease") :
+          i18nText(statusMessages[comparison])
 }
 
 async function loadFirmware(requestPermission: boolean): Promise<void> {
@@ -631,7 +639,7 @@ async function loadFirmware(requestPermission: boolean): Promise<void> {
       firmwareState = "error"
       firmwareError = errorMessage(error)
       renderFirmware()
-      log(`Firmware check failed: ${firmwareError}`)
+      log(i18nText("firmwareCheckLogFailed", firmwareError))
     }
 }
 
@@ -640,7 +648,7 @@ async function autoCheckFirmware(): Promise<void> {
     const granted = await chrome.permissions.contains({ origins: ["https://update.flipperzero.one/*"] })
     if (granted && firmwareState !== "loading") await loadFirmware(false)
   } catch (error) {
-    showToast(`Unable to check firmware permission: ${errorMessage(error)}`, "error")
+    showToast(i18nText("firmwarePermissionCheckFailed", errorMessage(error)), "error")
   }
 }
 
@@ -657,10 +665,10 @@ function setupFirmware(): void {
   button("firmware-refresh").addEventListener("click", () => void loadFirmware(true))
   button("firmware-inspect").addEventListener("click", () => void safe(async () => {
     const local = file.files?.[0]
-    if (!local) throw new Error("Choose a .tgz firmware bundle")
+    if (!local) throw new Error(i18nText("firmwareChooseBundle"))
     const entries = await extractBundleForInspection(local)
     byId("firmware-output").textContent = entries.map((entry) => entry.path).join("\n")
-  }, "Unable to inspect firmware"))
+  }, i18nText("firmwareInspectFailed")))
   button("firmware-install").addEventListener("click", () => void safe(async () => {
     const device = requireConnection()
     const revision = connectionRevision
@@ -670,22 +678,22 @@ function setupFirmware(): void {
     const remote = selected?.files.find((entry) =>
       entry.type === "update_tgz" && entry.target === device.firmware?.target
     )
-    if (!local && !remote) throw new Error("No compatible firmware file is available")
-    if (!confirm("Stop the active Flipper workflow and install this firmware?")) return
+    if (!local && !remote) throw new Error(i18nText("firmwareNoCompatibleFile"))
+    if (!confirm(i18nText("firmwareConfirmInstall"))) return
     firmwareBusy = true
     renderFirmware()
     let started = false
     try {
       await overviewScreen.hide()
       if (connectionRevision !== revision || connection.status !== "connected") {
-        throw new Error("The Flipper connection changed before the update started")
+        throw new Error(i18nText("firmwareConnectionChanged"))
       }
-      byId("firmware-output").textContent = "Staging update…\n"
-      setFirmwareProgress(0, 1, "Preparing update…")
-      await overviewScreen.showPlaceholder(updatingImageUrl, "Updating firmware…").catch(() => undefined)
+      byId("firmware-output").textContent = `${i18nText("firmwareStaging")}\n`
+      setFirmwareProgress(0, 1, i18nText("firmwarePreparing"))
+      await overviewScreen.showPlaceholder(updatingImageUrl, i18nText("firmwareUpdating")).catch(() => undefined)
       await bridge.withFirmwareActivity(() => {
         if (connectionRevision !== revision || connection.status !== "connected") {
-          throw new Error("The Flipper connection changed before the update started")
+          throw new Error(i18nText("firmwareConnectionChanged"))
         }
         return installFirmware(
           bridge,
@@ -694,19 +702,17 @@ function setupFirmware(): void {
           local ? undefined : remote?.sha256,
           (completed, total, label) => {
             setFirmwareProgress(completed, total, label)
-            overviewScreen.setStatus(`Updating firmware… ${completed}/${total}`)
+            overviewScreen.setStatus(i18nText("firmwareUpdatingProgress", [String(completed), String(total)]))
             byId("firmware-output").textContent =
-              `${completed}/${total} ${label}\n` + byId("firmware-output").textContent
+              `${i18nText("firmwareOutputProgress", [String(completed), String(total), label])}\n` + byId("firmware-output").textContent
           }
         )
       })
       started = true
-      setFirmwareProgress(1, 1, "Rebooting into update mode…", true)
+      setFirmwareProgress(1, 1, i18nText("firmwareRebooting"), true)
       firmwareAwaitingReboot = connection.status === "connected" && connectionRevision === revision
       const autoReconnect = byId<HTMLInputElement>("auto-reconnect").checked
-      showToast(autoReconnect
-        ? "Firmware update started. FlipperDock will reconnect after reboot."
-        : "Firmware update started. Reconnect manually after reboot.")
+      showToast(i18nText(autoReconnect ? "firmwareStartedReconnect" : "firmwareStartedManual"))
     } finally {
       firmwareBusy = false
       if (!started) hideFirmwareProgress()
@@ -715,7 +721,7 @@ function setupFirmware(): void {
         void overviewScreen.show().catch(() => undefined)
       }
     }
-  }, "Unable to install firmware"))
+  }, i18nText("firmwareInstallFailed")))
   void autoCheckFirmware()
 }
 
@@ -764,13 +770,13 @@ function formatBytes(value: number): string {
   return `${amount.toFixed(amount >= 10 ? 0 : 1)} ${unit}`
 }
 
-button("connect-button").addEventListener("click", () => void safe(connect, "Connection failed"))
-button("manual-connect-button").addEventListener("click", () => void safe(() => connect(true), "Connection failed"))
+button("connect-button").addEventListener("click", () => void safe(connect, i18nText("connectionFailed")))
+button("manual-connect-button").addEventListener("click", () => void safe(() => connect(true), i18nText("connectionFailed")))
 button("alert-button").addEventListener("click", () =>
   void safe(async () => {
     await bridge.call("device.alert")
-    showToast("Alert played on Flipper")
-  }, "Unable to play alert")
+    showToast(i18nText("alertPlayed"))
+  }, i18nText("alertFailed"))
 )
 button("mount-button").addEventListener("click", () => void mountFiles())
 button("activity-button").addEventListener("click", () => {
@@ -786,17 +792,17 @@ button("device-details-button").addEventListener("click", () => {
   const device = requireConnection()
   const content = byId("device-details-content")
   const sections: DeviceDetailSection[] = [
-    { title: "Flipper Device", values: [["Name", device.name], ["Transport", device.transport]] },
-    { title: "Firmware", values: [] },
-    { title: "Radio Stack", values: [] },
-    { title: "Storage", values: (device.storage ?? []).map((root) =>
-      [root.label, `${formatBytes(root.total - root.free)} used / ${formatBytes(root.total)}`]
+    { title: i18nText("detailsDevice"), values: [[i18nText("ui_name_af2afd8a"), device.name], [i18nText("detailsTransport"), i18nText(device.transport === "serial" ? "detailsSerial" : "detailsBluetooth")]] },
+    { title: i18nText("ui_firmware_331d4e1f"), values: [] },
+    { title: i18nText("detailsRadio"), values: [] },
+    { title: i18nText("detailsStorage"), values: (device.storage ?? []).map((root) =>
+      [root.label, i18nText("deviceStorageUsed", [formatBytes(root.total - root.free), formatBytes(root.total)])]
     ) },
-    { title: "Power", values: Object.entries(device.power ?? {}) },
-    { title: "Other", values: [] }
+    { title: i18nText("detailsPower"), values: Object.entries(device.power ?? {}) },
+    { title: i18nText("detailsOther"), values: [] }
   ]
   if (device.protobufVersion) {
-    sections[1]!.values.push(["Protobuf version", `${device.protobufVersion.major}.${device.protobufVersion.minor}`])
+    sections[1]!.values.push([i18nText("detailsProtobufVersion"), `${device.protobufVersion.major}.${device.protobufVersion.minor}`])
   }
   for (const [key, value] of Object.entries(device.hardware ?? {}).sort(([a], [b]) => a.localeCompare(b))) {
     if (key === "hardware_name" || key === "dev_name") continue
@@ -847,7 +853,7 @@ for (const [key, input] of settingsInputs) {
     const revision = settingRevisions.get(key) ?? 0
     void chrome.storage.local.set({ [key]: checked }).catch((error: unknown) => {
       if ((settingRevisions.get(key) ?? 0) === revision) input.checked = !checked
-      showToast(`Unable to save setting: ${errorMessage(error)}`, "error")
+      showToast(i18nText("settingsSaveFailed", errorMessage(error)), "error")
     })
   })
 }
@@ -861,7 +867,7 @@ void (async () => {
   const revision = connectionRevision
   const state = await bridge.call<ConnectionState>("connection.startAutoReconnect")
   if (revision === connectionRevision) updateConnection(state)
-})().catch((error: unknown) => showToast(`Unable to initialize auto-reconnect: ${errorMessage(error)}`, "error"))
+})().catch((error: unknown) => showToast(i18nText("autoReconnectInitFailed", errorMessage(error)), "error"))
 window.addEventListener("error", (event) => showToast(event.message, "error"))
 window.addEventListener("unhandledrejection", (event) =>
   showToast(errorMessage(event.reason), "error")

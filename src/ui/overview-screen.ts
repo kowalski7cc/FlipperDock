@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { ConnectionState } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 import { decodeScreenFrame } from "./screen-frame"
@@ -32,7 +33,7 @@ export class OverviewScreen {
           this.canvas.width = pixels.width
           this.canvas.height = pixels.height
           const context = this.canvas.getContext("2d")
-          if (!context) throw new Error("Screen canvas is unavailable")
+          if (!context) throw new Error(message("screenCanvasUnavailable"))
           const image = context.createImageData(pixels.width, pixels.height)
           image.data.set(pixels.data)
           context.putImageData(image, 0, 0)
@@ -106,13 +107,13 @@ export class OverviewScreen {
     }
     if (!this.visible) return
     if (!this.connected) {
-      this.status.textContent = "Connect a Flipper to view its screen."
+      this.status.textContent = message("ui_connect_a_flipper_to_view_its_scree_45df81fd")
       this.retryButton.hidden = true
       return
     }
     if (this.owner || this.attempted) return
     this.attempted = true
-    this.status.textContent = "Starting screen stream…"
+    this.status.textContent = message("screenStarting")
     await this.bridge.call("connection.state")
     if (!this.visible || !this.connected) return
     const owner = crypto.randomUUID()
@@ -131,16 +132,16 @@ export class OverviewScreen {
             this.owner = undefined
             this.port = undefined
             this.clear()
-            this.fail(new Error("Screen connection closed"))
+            this.fail(new Error(message("screenConnectionClosed")))
           }
-          reject(new Error("Screen connection closed"))
+          reject(new Error(message("screenConnectionClosed")))
         })
       })
       await this.bridge.call("screen.start", { owner })
-      if (disconnected) throw new Error("Screen connection closed")
+      if (disconnected) throw new Error(message("screenConnectionClosed"))
       if (!this.hasFrame) {
-        this.status.textContent = "Waiting for the first screen frame…"
-        this.timer = setTimeout(() => this.fail(new Error("No screen frame received.")), 10_000)
+        this.status.textContent = message("screenWaitingFirstFrame")
+        this.timer = setTimeout(() => this.fail(new Error(message("screenNoFrame"))), 10_000)
       }
     } catch (error) {
       if (this.port === port) {

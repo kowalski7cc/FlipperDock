@@ -1,8 +1,19 @@
 import assert from "node:assert/strict"
-import test from "node:test"
+import test, { afterEach, beforeEach } from "node:test"
 import { infraredCatalogFile, infraredCatalogList, saveInfrared, sendInfrared } from "../src/features/infrared"
 import { parseInfraredDocument, serializeInfraredDocument } from "../src/tools/infrared"
 import type { FlipperBridge } from "../src/ui/bridge"
+import { getEnglishMessage } from "./i18n-mock"
+
+let originalChrome: PropertyDescriptor | undefined
+beforeEach(() => {
+  originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  Object.defineProperty(globalThis, "chrome", { configurable: true, value: { i18n: { getMessage: getEnglishMessage } } })
+})
+afterEach(() => {
+  if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+  else Reflect.deleteProperty(globalThis, "chrome")
+})
 
 const sample = `Filetype: IR signals file
 Version: 1

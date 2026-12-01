@@ -1,6 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import type { ConnectionState, FlipperRequest } from "../src/shared/types"
+import { getEnglishMessage } from "./i18n-mock"
 
 test("background preferences, remembered Bluetooth and ChromeOS auto-mount follow connection lifecycle", async () => {
   const listener = { addListener: () => undefined }
@@ -36,6 +37,7 @@ test("background preferences, remembered Bluetooth and ChromeOS auto-mount follo
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
     value: {
+      i18n: { getMessage: getEnglishMessage },
       runtime: {
         getContexts: async () => [{ documentUrl: "chrome-extension://test/dist/offscreen.html" }],
         getPlatformInfo: async () => ({ os: "cros" }),

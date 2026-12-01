@@ -1,4 +1,5 @@
 import { errorMessage } from "./shared/errors"
+import { message } from "./shared/i18n"
 import { preferredStorageRoot } from "./shared/storage-root"
 import type { ConnectionState } from "./shared/types"
 
@@ -6,9 +7,9 @@ type View = "remote" | "console"
 type Invoke = (method: string, params?: Record<string, unknown>) => Promise<unknown>
 
 const menuItems = {
-  remote: "Open Remote Control in window",
-  console: "Open Console in window",
-  mount: "Mount Flipper storage in Files"
+  remote: "menuOpenRemote",
+  console: "menuOpenConsole",
+  mount: "menuMountStorage"
 } as const
 
 export async function registerMenu(): Promise<void> {
@@ -17,9 +18,9 @@ export async function registerMenu(): Promise<void> {
   const entries = platform.os === "cros"
     ? Object.entries(menuItems)
     : Object.entries(menuItems).filter(([id]) => id !== "mount")
-  for (const [id, title] of entries) {
+  for (const [id, titleKey] of entries) {
     await new Promise<void>((resolve, reject) => {
-      chrome.contextMenus.create({ id, title, contexts: ["action"] }, () => {
+      chrome.contextMenus.create({ id, title: message(titleKey), contexts: ["action"] }, () => {
         const error = chrome.runtime.lastError
         if (error) reject(new Error(error.message))
         else resolve()
@@ -59,7 +60,7 @@ export function openViewWindow(view: View): Promise<void> {
       width: view === "remote" ? 800 : 850,
       height: view === "remote" ? 720 : 650
     })
-    if (created?.id === undefined) throw new Error("Chrome did not create the window")
+    if (created?.id === undefined) throw new Error(message("menuWindowNotCreated"))
     await chrome.storage.session.set({ [WINDOW_IDS_KEY]: { ...ids, [view]: created.id } })
   })
   windowTransition = operation.catch(() => undefined)
@@ -69,11 +70,11 @@ export function openViewWindow(view: View): Promise<void> {
 export async function mountFromMenu(invoke: Invoke): Promise<string> {
   const state = await invoke("connection.state") as ConnectionState
   if (state.status !== "connected" || !state.device) {
-    throw new Error("Connect a Flipper in FlipperDock before mounting storage")
+    throw new Error(message("menuConnectBeforeMount"))
   }
   const root = preferredStorageRoot(state.device)
   const result = await invoke("provider.mount", { root }) as { displayName: string }
-  return `Mounted ${result.displayName} in ChromeOS Files`
+  return message("menuMounted", result.displayName)
 }
 
 export async function notifyMenu(message: string): Promise<void> {
@@ -95,9 +96,9 @@ export function handleMenuClick(id: string | number, invoke: Invoke): void {
     return
   }
   void action.catch((error: unknown) => {
-    const message = `Unable to ${id === "mount" ? "mount storage" : "open window"}: ${errorMessage(error)}`
-    console.error(message, error)
-    void notifyMenu(message).catch((notificationError: unknown) =>
+    const text = message(id === "mount" ? "menuMountFailed" : "menuOpenWindowFailed", errorMessage(error))
+    console.error(text, error)
+    void notifyMenu(text).catch((notificationError: unknown) =>
       console.error("Unable to show FlipperDock notification", notificationError)
     )
   })

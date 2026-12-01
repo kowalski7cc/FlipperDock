@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 
 export interface RemoteFullscreenHost {
   active(): boolean
@@ -29,7 +30,7 @@ export class RemoteFullscreen {
     await this.transition
     if (this.host.active() && !(await this.exit())) {
       this.visible = true
-      throw new Error("Unable to leave the remote while fullscreen is active.")
+      throw new Error(message("screenCannotLeaveFullscreen"))
     }
   }
 
@@ -55,7 +56,7 @@ export class RemoteFullscreen {
     this.update(true, "")
     if (!this.visible) return
     if (!this.host.lock) {
-      this.update(true, "Escape capture is unavailable. Use Backspace or the Back button.")
+      this.update(true, message("screenEscapeUnavailable"))
       return
     }
     void this.host.lock().then(() => {
@@ -64,10 +65,10 @@ export class RemoteFullscreen {
         return
       }
       this.locked = true
-      this.update(true, "Hold Escape to leave fullscreen; use Backspace for a long Back press.")
+      this.update(true, message("screenEscapeInstructions"))
     }, (error: unknown) => {
       if (generation === this.generation && this.host.active() && this.visible) {
-        this.update(true, `Escape capture failed: ${errorMessage(error)}. Use Backspace or the Back button.`)
+        this.update(true, message("screenEscapeFailed", errorMessage(error)))
       }
     })
   }
@@ -76,7 +77,7 @@ export class RemoteFullscreen {
     try {
       await this.host.enter()
     } catch (error) {
-      this.update(false, `Unable to enter fullscreen: ${errorMessage(error)}`)
+      this.update(false, message("screenEnterFullscreenFailed", errorMessage(error)))
     }
   }
 
@@ -85,7 +86,7 @@ export class RemoteFullscreen {
       await this.host.exit()
       return true
     } catch (error) {
-      this.update(this.host.active(), `Unable to exit fullscreen: ${errorMessage(error)}`)
+      this.update(this.host.active(), message("screenExitFullscreenFailed", errorMessage(error)))
       return false
     }
   }

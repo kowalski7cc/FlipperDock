@@ -1,3 +1,4 @@
+import { message as i18nText } from "../../shared/i18n"
 import { useEffect, useMemo, useState } from "react"
 import { parseInfraredDocument, serializeInfraredDocument, type InfraredSignal } from "../../tools/infrared"
 import { InfraredButtons, signalsInvalid } from "../components/infrared-buttons"
@@ -13,7 +14,7 @@ export function PlainRemote({ content, disabled, onPress, onSave }: {
     try {
       return { document: parseInfraredDocument(content) }
     } catch (reason) {
-      return { error: reason instanceof Error ? reason.message : "Unreadable infrared file" }
+      return { error: reason instanceof Error ? reason.message : i18nText("infraredUnreadable") }
     }
   }, [content])
   const [signals, setSignals] = useState<InfraredSignal[]>([])
@@ -43,15 +44,15 @@ export function PlainRemote({ content, disabled, onPress, onSave }: {
   return (
     <div className="grid gap-3">
       <div className="flex items-center justify-between gap-2 text-sm text-[var(--muted)]">
-        <span>{editing ? "Rename, remove, or reorder buttons." : `${signals.length} button${signals.length === 1 ? "" : "s"}`}</span>
+        <span>{editing ? i18nText("infraredEditHint") : i18nText(signals.length === 1 ? "archiveRemoteButtonsOne" : "archiveRemoteButtonsMany", String(signals.length))}</span>
         <div className="flex gap-2">
           {editing ? (
             <>
-              <button type="button" className="button button--small" disabled={busy} onClick={() => { setSignals(document.signals); setEditing(false) }}>Cancel</button>
-              <button type="button" className="button button--small button--primary" disabled={busy || invalid || !changed} onClick={() => void save()}>Save</button>
+              <button type="button" className="button button--small" disabled={busy} onClick={() => { setSignals(document.signals); setEditing(false) }}>{i18nText("ui_cancel_89d1f439")}</button>
+              <button type="button" className="button button--small button--primary" disabled={busy || invalid || !changed} onClick={() => void save()}>{i18nText("ui_save_a32c7ba1")}</button>
             </>
           ) : (
-            <button type="button" className="button button--small" disabled={busy} onClick={() => setEditing(true)}>Edit buttons</button>
+            <button type="button" className="button button--small" disabled={busy} onClick={() => setEditing(true)}>{i18nText("ui_edit_buttons_f64f9624")}</button>
           )}
         </div>
       </div>
@@ -63,7 +64,7 @@ export function PlainRemote({ content, disabled, onPress, onSave }: {
         onChange={setSignals}
         onSend={(signal, index) => void onPress(signal.name, index).catch(() => undefined)}
       />
-      {editing && invalid ? <p className="infrared-error !m-0 text-sm">A remote needs at least one button with a unique, non-empty name.</p> : null}
+      {editing && invalid ? <p className="infrared-error !m-0 text-sm">{i18nText("ui_a_remote_needs_at_least_one_button__280f0040")}</p> : null}
     </div>
   )
 }

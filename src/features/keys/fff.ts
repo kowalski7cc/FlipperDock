@@ -18,8 +18,11 @@ function first(entries: FffEntries, key: string): string | undefined {
   return entries.find(([name]) => name.toLowerCase() === lower)?.[1]
 }
 
+export type ParsedFieldLabel = "Protocol" | "Frequency" | "Preset" | "Bit" | "Key" | "Duration" |
+  "Key type" | "Data" | "Device type" | "Mifare Classic type" | "UID" | "ATQA" | "SAK" | "Buttons" | "Protocols"
+
 export interface ParsedField {
-  label: string
+  label: ParsedFieldLabel
   value: string
   mono?: boolean
 }
@@ -45,7 +48,7 @@ export interface ParsedKey {
 export function parseKey(type: KeyType, text: string): ParsedKey {
   const entries = parseFff(text)
   const fields: ParsedField[] = []
-  const add = (label: string, value: string | undefined, mono = false): void => {
+  const add = (label: ParsedFieldLabel, value: string | undefined, mono = false): void => {
     if (value) fields.push({ label, value, mono })
   }
   const parsed: ParsedKey = { fields, signals: [] }

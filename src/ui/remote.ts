@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { ConnectionState } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 import { decodeScreenFrame } from "./screen-frame"
@@ -49,7 +50,7 @@ export class RemoteView {
       exit: () => document.exitFullscreen(),
       ...(keyboard ? { lock: () => keyboard.lock(["Escape"]), unlock: () => keyboard.unlock() } : {})
     }, (active, notice) => {
-      fullscreenButton.textContent = active ? "Exit fullscreen" : "Fullscreen"
+      fullscreenButton.textContent = message(active ? "screenExitFullscreen" : "screenFullscreen")
       fullscreenButton.setAttribute("aria-pressed", String(active))
       fullscreenNotice.textContent = notice
       fullscreenNotice.hidden = !notice
@@ -117,7 +118,7 @@ export class RemoteView {
       if (event === "screen-error") this.fail(new Error(String(detail)))
     })
     this.setControls(false)
-    this.setStatus("Connect a Flipper to view its screen.")
+    this.setStatus(message("ui_connect_a_flipper_to_view_its_scree_45df81fd"))
   }
 
   show(): Promise<void> {
@@ -182,12 +183,12 @@ export class RemoteView {
     }
     if (!this.visible) return
     if (!this.connected) {
-      this.setStatus("Connect a Flipper to view its screen.")
+      this.setStatus(message("ui_connect_a_flipper_to_view_its_scree_45df81fd"))
       return
     }
     if (this.owner || this.attempted) return
     this.attempted = true
-    this.setStatus("Starting screen stream…")
+    this.setStatus(message("screenStarting"))
     await this.bridge.call("connection.state")
     if (!this.visible || !this.connected) return
     const owner = crypto.randomUUID()
@@ -202,7 +203,7 @@ export class RemoteView {
         })
         port.onDisconnect.addListener(() => {
           disconnected = true
-          const error = new Error("Remote connection closed")
+          const error = new Error(message("remoteConnectionClosed"))
           if (this.port === port) {
             this.active = false
             this.setControls(false)
@@ -215,14 +216,14 @@ export class RemoteView {
         })
       })
       await this.bridge.call("screen.start", { owner })
-      if (disconnected) throw new Error("Remote connection closed")
+      if (disconnected) throw new Error(message("remoteConnectionClosed"))
       this.active = true
       this.setControls(true)
       this.unlock.disabled = false
-      this.setStatus(this.hasFrame ? "" : "Waiting for the first screen frame…")
+      this.setStatus(this.hasFrame ? "" : message("screenWaitingFirstFrame"))
       if (!this.hasFrame) {
         this.firstFrameTimer = setTimeout(() => {
-          this.fail(new Error("No screen frame received. Retry the stream or check the Flipper connection."))
+          this.fail(new Error(message("remoteNoFrame")))
         }, 10_000)
       }
     } catch (error) {
@@ -240,7 +241,7 @@ export class RemoteView {
       this.canvas.width = pixels.width
       this.canvas.height = pixels.height
       const context = this.canvas.getContext("2d")
-      if (!context) throw new Error("Screen canvas is unavailable")
+      if (!context) throw new Error(message("screenCanvasUnavailable"))
       const image = context.createImageData(pixels.width, pixels.height)
       image.data.set(pixels.data)
       context.putImageData(image, 0, 0)
@@ -264,7 +265,7 @@ export class RemoteView {
     if (!this.hasFrame) return
     this.canvas.toBlob((blob) => {
       if (!blob) {
-        this.fail(new Error("Unable to create screenshot"))
+        this.fail(new Error(message("screenScreenshotFailed")))
         return
       }
       const url = URL.createObjectURL(blob)

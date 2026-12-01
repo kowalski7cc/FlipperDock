@@ -6,6 +6,7 @@ import { AppsScreen } from "../src/ui/components/apps-screen"
 import { FlipperBridge } from "../src/ui/bridge"
 import { RequestCache } from "../src/ui/request-cache"
 import type { ConnectionState } from "../src/shared/types"
+import { getEnglishMessage } from "./i18n-mock"
 
 const connected: ConnectionState = {
   status: "connected",
@@ -62,6 +63,7 @@ function setup() {
     configurable: true,
     value: {
       runtime: { onMessage: { addListener() {} } },
+      i18n: { getMessage: getEnglishMessage },
       permissions: { contains: async () => permission }
     }
   })

@@ -1,4 +1,5 @@
 import { TransportError } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { FlipperTransport } from "./transport"
 
 export const FLIPPER_SERIAL_FILTERS: SerialPortFilter[] = [
@@ -27,14 +28,14 @@ export class SerialTransport implements FlipperTransport {
 
   static async requestPort(): Promise<void> {
     if (!SerialTransport.supported()) {
-      throw new TransportError("Web Serial is unavailable in this browser")
+      throw new TransportError(message("bridgeSerialUnavailable"))
     }
     await navigator.serial.requestPort({ filters: FLIPPER_SERIAL_FILTERS })
   }
 
   async open(): Promise<void> {
     if (!SerialTransport.supported()) {
-      throw new TransportError("Web Serial is unavailable in this browser")
+      throw new TransportError(message("bridgeSerialUnavailable"))
     }
     const ports = (await navigator.serial.getPorts()).filter((port) => {
       const info = port.getInfo()
@@ -44,19 +45,19 @@ export class SerialTransport implements FlipperTransport {
     const port = ports[selectedIndex]
     if (!port) {
       throw new TransportError(
-        "No authorized Flipper serial port. Use Connect to grant access."
+        message("serialNoAuthorizedPort")
       )
     }
 
     try {
       await port.open({ baudRate: 1 })
     } catch (error) {
-      throw new TransportError("Unable to open the Flipper serial port", error)
+      throw new TransportError(message("serialOpenFailed"), error)
     }
     this.port = port
     if (!port.readable || !port.writable) {
       await port.close()
-      throw new TransportError("The serial port has no readable or writable stream")
+      throw new TransportError(message("serialNoStreams"))
     }
     this.reader = port.readable.getReader()
     this.writer = port.writable.getWriter()
@@ -96,11 +97,11 @@ export class SerialTransport implements FlipperTransport {
   }
 
   async write(data: Uint8Array): Promise<void> {
-    if (!this.writer) throw new TransportError("Serial port is not open")
+    if (!this.writer) throw new TransportError(message("serialNotOpen"))
     try {
       await this.writer.write(data)
     } catch (error) {
-      throw new TransportError("Serial write failed", error)
+      throw new TransportError(message("serialWriteFailed"), error)
     }
   }
 

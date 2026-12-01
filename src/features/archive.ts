@@ -1,3 +1,5 @@
+import { message } from "../shared/i18n"
+
 export interface ArchiveEntry {
   path: string
   data: Uint8Array
@@ -5,7 +7,7 @@ export interface ArchiveEntry {
 
 export async function unpackGzipTar(buffer: ArrayBuffer): Promise<ArchiveEntry[]> {
   if (!("DecompressionStream" in globalThis)) {
-    throw new Error("Gzip archives are not supported by this browser")
+    throw new Error(message("archiveGzipUnsupported"))
   }
   const stream = new Blob([buffer]).stream().pipeThrough(
     new DecompressionStream("gzip")
@@ -24,7 +26,7 @@ export async function unpackGzipTar(buffer: ArrayBuffer): Promise<ArchiveEntry[]
     const path = prefix ? `${prefix}/${name}` : name
     const segments = path.split("/")
     if (path.startsWith("/") || path.includes("\\") || segments.includes("..")) {
-      throw new Error(`Unsafe path in firmware archive: ${path}`)
+      throw new Error(message("archiveUnsafeFirmwarePath", path))
     }
     if (type !== "5" && size > 0) {
       entries.push({ path, data: tar.slice(offset, offset + size) })

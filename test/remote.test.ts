@@ -1,11 +1,22 @@
 import assert from "node:assert/strict"
-import test from "node:test"
+import test, { afterEach, beforeEach } from "node:test"
 import { decodeScreenFrame } from "../src/ui/screen-frame"
 import { RemoteInput } from "../src/ui/remote-input"
 import { RemoteFullscreen, type RemoteFullscreenHost } from "../src/ui/remote-fullscreen"
 import { OverviewScreen } from "../src/ui/overview-screen"
 import { RemoteView } from "../src/ui/remote"
 import type { FlipperBridge } from "../src/ui/bridge"
+import { getEnglishMessage } from "./i18n-mock"
+
+let originalChrome: PropertyDescriptor | undefined
+beforeEach(() => {
+  originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  Object.defineProperty(globalThis, "chrome", { configurable: true, value: { i18n: { getMessage: getEnglishMessage } } })
+})
+afterEach(() => {
+  if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+  else Reflect.deleteProperty(globalThis, "chrome")
+})
 
 test("remote clears its waiting status after a frame but still reports errors", async () => {
   const originals = new Map(
@@ -50,7 +61,7 @@ test("remote clears its waiting status after a frame but still reports errors", 
     disconnect: () => undefined
   }
   Object.defineProperties(globalThis, {
-    chrome: { configurable: true, value: { runtime: { connect: () => port } } },
+    chrome: { configurable: true, value: { runtime: { connect: () => port }, i18n: { getMessage: getEnglishMessage } } },
     document: { configurable: true, value: new EventTarget() },
     window: { configurable: true, value: new EventTarget() },
     navigator: { configurable: true, value: {} }
@@ -86,7 +97,7 @@ test("overview releases a pending stream start before navigation completes", asy
   }
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
-    value: { runtime: { connect: () => port } }
+    value: { runtime: { connect: () => port }, i18n: { getMessage: getEnglishMessage } }
   })
   const bridge = {
     onEvent: () => () => undefined,
@@ -120,7 +131,7 @@ test("overview releases a pending stream start before navigation completes", asy
   }
 })
 
-test("overview clears its status after a frame but still reports stream errors", async () => {
+test("overview uses localized status and clears it after a frame while reporting stream errors", async () => {
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
   let emit: (event: string, detail: unknown) => void = () => {}
   const port = {
@@ -130,7 +141,10 @@ test("overview clears its status after a frame but still reports stream errors",
   }
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
-    value: { runtime: { connect: () => port } }
+    value: {
+      runtime: { connect: () => port },
+      i18n: { getMessage: (key: string) => getEnglishMessage(key, undefined, { screenWaitingFirstFrame: "Translated waiting status" }) }
+    }
   })
   const bridge = {
     onEvent: (listener: typeof emit) => { emit = listener },
@@ -151,7 +165,7 @@ test("overview clears its status after a frame but still reports stream errors",
     const preview = new OverviewScreen(bridge, canvas, status, retry)
     preview.connectionChanged({ status: "connected" })
     await preview.show()
-    assert.match(status.textContent!, /Waiting for the first screen frame/)
+    assert.equal(status.textContent, "Translated waiting status")
     emit("screen-frame", { data: Array<number>(1024).fill(0), orientation: "HORIZONTAL" })
     assert.equal(status.textContent, "")
     emit("screen-error", "Stream failed")

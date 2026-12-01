@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { DeviceInfo } from "../shared/types"
 import type { FlipperBridge } from "../ui/bridge"
 
@@ -12,12 +13,12 @@ export interface InfraredCatalogItem {
 
 async function request(path: string): Promise<unknown> {
   const response = await fetch(`${API}${path}`)
-  if (!response.ok) throw new Error(`Infrared catalog returned ${response.status}`)
+  if (!response.ok) throw new Error(message("infraredCatalogStatus", String(response.status)))
   return response.json() as Promise<unknown>
 }
 
 function object(value: unknown): Record<string, unknown> {
-  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Invalid infrared catalog response")
+  if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error(message("infraredCatalogInvalidResponse"))
   return value as Record<string, unknown>
 }
 
@@ -25,18 +26,18 @@ export async function infraredCatalogList(level: "categories" | "brands" | "infr
   const query = level === "brands" ? `?category_id=${parent}` : level === "infrareds" ? `?brand_id=${parent}` : ""
   const response = object(await request(`/${level}${query}`))
   const items = response[level === "infrareds" ? "infrared_files" : level]
-  if (!Array.isArray(items)) throw new Error("Invalid infrared catalog list")
+  if (!Array.isArray(items)) throw new Error(message("infraredCatalogInvalidList"))
   return items.map((value: unknown) => {
     const item = object(value)
     const name = level === "brands" ? item.name : item.folder_name
-    if (typeof item.id !== "number" || typeof name !== "string" || !name.trim()) throw new Error("Invalid infrared catalog entry")
+    if (typeof item.id !== "number" || typeof name !== "string" || !name.trim()) throw new Error(message("infraredCatalogInvalidEntry"))
     return { id: item.id, name }
   })
 }
 
 export async function infraredCatalogFile(id: number): Promise<string> {
   const result = object(await request(`/key?ifr_file_id=${id}`))
-  if (typeof result.content !== "string") throw new Error("Invalid infrared remote content")
+  if (typeof result.content !== "string") throw new Error(message("infraredCatalogInvalidContent"))
   return result.content
 }
 
@@ -70,11 +71,11 @@ export async function saveInfrared(bridge: Bridge, name: string, text: string, c
 
 export async function sendInfrared(bridge: Bridge, device: DeviceInfo, text: string, index: number, name: string): Promise<void> {
   const version = device.protobufVersion
-  if (!version) throw new Error("Cannot determine the Flipper RPC version")
+  if (!version) throw new Error(message("infraredUnknownRpcVersion"))
   const supports = (minor: number) => version.major > 0 || version.minor >= minor
   const path = `/ext/infrared/.flipperdock-${crypto.randomUUID()}.ir`
   await ensureDirectory(bridge)
-  if (await exists(bridge, path)) throw new Error("Temporary infrared file already exists")
+  if (await exists(bridge, path)) throw new Error(message("infraredTemporaryExists"))
   let written = false
   let started = false
   let failure: unknown
@@ -97,10 +98,10 @@ export async function sendInfrared(bridge: Bridge, device: DeviceInfo, text: str
     failure = error
   } finally {
     if (started) {
-      try { await bridge.call("app.exit") } catch (error) { cleanupErrors.push(`Could not close Infrared: ${errorMessage(error)}`) }
+      try { await bridge.call("app.exit") } catch (error) { cleanupErrors.push(message("infraredCloseFailed", errorMessage(error))) }
     }
     if (written) {
-      try { await bridge.call("storage.delete", { path, recursive: false }) } catch (error) { cleanupErrors.push(`Could not remove ${path}: ${errorMessage(error)}`) }
+      try { await bridge.call("storage.delete", { path, recursive: false }) } catch (error) { cleanupErrors.push(message("infraredRemoveFailed", [path, errorMessage(error)])) }
     }
   }
   if (failure || cleanupErrors.length) {

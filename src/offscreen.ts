@@ -1,5 +1,6 @@
 import { ConnectionHost } from "./core/connection-host"
 import { errorMessage } from "./shared/errors"
+import { message as i18nText } from "./shared/i18n"
 import {
   isFlipperRequest,
   type FlipperResponse
@@ -31,7 +32,7 @@ chrome.runtime.onConnect.addListener((port) => {
   if (port.name.startsWith("flipper-firmware:")) {
     const owner = port.name.slice("flipper-firmware:".length)
     if (!owner) {
-      port.postMessage({ error: "Missing firmware activity owner" })
+      port.postMessage({ error: i18nText("offscreenMissingFirmwareOwner") })
       return
     }
     let disconnected = false
@@ -63,7 +64,7 @@ chrome.runtime.onConnect.addListener((port) => {
   if (port.name.startsWith("flipper-activity:")) {
     const owner = port.name.slice("flipper-activity:".length)
     try {
-      if (!owner) throw new Error("Missing activity owner")
+      if (!owner) throw new Error(i18nText("offscreenMissingActivityOwner"))
       host.beginActivity(owner)
       port.onDisconnect.addListener(() => host.endActivity(owner))
       port.postMessage({ ready: true })
@@ -97,7 +98,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
         (preferred !== "serial" && preferred !== "bluetooth") ||
         !Array.isArray(bluetoothIds) || !bluetoothIds.every((id) => typeof id === "string") ||
         typeof background !== "boolean") {
-      sendResponse({ channel: "flipper-response", id: message.id, error: "Invalid reconnect configuration" } satisfies FlipperResponse)
+      sendResponse({ channel: "flipper-response", id: message.id, error: i18nText("offscreenInvalidReconnectConfig") } satisfies FlipperResponse)
       return false
     }
     host.configureReconnect(enabled, paused, preferred, bluetoothIds)
@@ -112,7 +113,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       sendResponse({
         channel: "flipper-response",
         id: message.id,
-        error: "Auto-reconnect setting must be a boolean"
+        error: i18nText("offscreenInvalidReconnectSetting")
       } satisfies FlipperResponse)
       return false
     }
@@ -128,7 +129,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     sendResponse({
       channel: "flipper-response",
       id: message.id,
-      error: "Console tab is no longer available"
+      error: i18nText("offscreenConsoleGone")
     } satisfies FlipperResponse)
     return false
   }
@@ -139,7 +140,7 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
     sendResponse({
       channel: "flipper-response",
       id: message.id,
-      error: "Remote tab is no longer available"
+      error: i18nText("offscreenRemoteGone")
     } satisfies FlipperResponse)
     return false
   }

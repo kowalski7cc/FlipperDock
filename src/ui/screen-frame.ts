@@ -1,3 +1,5 @@
+import { message } from "../shared/i18n"
+
 export interface ScreenPixels {
   width: number
   height: number
@@ -5,11 +7,11 @@ export interface ScreenPixels {
 }
 
 export function decodeScreenFrame(frame: unknown): ScreenPixels {
-  if (!frame || typeof frame !== "object") throw new Error("Invalid screen frame")
+  if (!frame || typeof frame !== "object") throw new Error(message("screenInvalidFrame"))
   const { data, orientation } = frame as { data?: unknown; orientation?: unknown }
   if (!Array.isArray(data) || data.length !== 1024 ||
     !data.every((value) => Number.isInteger(value) && value >= 0 && value <= 255)) {
-    throw new Error("Invalid screen frame data")
+    throw new Error(message("screenInvalidFrameData"))
   }
   const orientations: Record<string, number> = {
     HORIZONTAL: 0,
@@ -21,7 +23,7 @@ export function decodeScreenFrame(frame: unknown): ScreenPixels {
     ? orientation
     : orientations[String(orientation)]
   if (rotation === undefined || !Number.isInteger(rotation) || rotation < 0 || rotation > 3) {
-    throw new Error("Invalid screen orientation")
+    throw new Error(message("screenInvalidOrientation"))
   }
   const width = rotation >= 2 ? 64 : 128
   const height = rotation >= 2 ? 128 : 64

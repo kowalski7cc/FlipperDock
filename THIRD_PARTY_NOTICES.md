@@ -4,10 +4,11 @@ FlipperDock vendors the Flipper protobuf schema files from
 [`flipperzero-protobuf`](https://github.com/flipperdevices/flipperzero-protobuf)
 so browser protocol bindings are generated from the same source as the firmware.
 
-The MFKey worker in `src/workers/mfkey.js` is adapted from
-[`flipper-lab`](https://github.com/flipperdevices/lab.flipper.net). Its WebAssembly
-attack implementation is loaded from the official `cdn.flipper.net` endpoint
-only after the user starts MFKey recovery and grants network permission.
+The MFKey WebAssembly runtime is built from
+[`mfkey32v2`](https://github.com/equipter/mfkey32v2), licensed under GPL-3.0
+or later. Its corresponding source, license, author notices, pinned revision,
+and build instructions are included in `third_party/mfkey/`. The compiled
+WebAssembly is bundled with the extension and does not require the CDN.
 
 The Flipper Dock icon set is sourced from the supplied Flipper Lab asset set.
 The Flipper trademark and official artwork remain the property of their

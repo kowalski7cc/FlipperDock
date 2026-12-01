@@ -1,6 +1,7 @@
 import assert from "node:assert/strict"
 import test from "node:test"
 import type { FlipperRequest } from "../src/shared/types"
+import { getEnglishMessage } from "./i18n-mock"
 
 test("concurrent requests wait for the offscreen host to finish starting", async () => {
   let created = false
@@ -25,6 +26,7 @@ test("concurrent requests wait for the offscreen host to finish starting", async
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
     value: {
+      i18n: { getMessage: getEnglishMessage },
       runtime: {
         getContexts: async () => created ? [{ documentUrl: "chrome-extension://test/dist/offscreen.html" }] : [],
         sendMessage: async (message: FlipperRequest) => {

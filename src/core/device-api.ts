@@ -6,6 +6,7 @@ import type {
   TransferProgress
 } from "../shared/types"
 import { FlipperError } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { RpcClient } from "./rpc-client"
 
 function asArray<T>(value: T | T[] | undefined): T[] {
@@ -115,7 +116,7 @@ export class DeviceApi {
     )
     if (!Object.keys(device).length) {
       throw new FlipperError(
-        "Flipper returned no usable device information",
+        message("deviceInvalidInfo"),
         "INVALID_DEVICE_INFO"
       )
     }
@@ -127,8 +128,8 @@ export class DeviceApi {
       formatProperties(powerPayload, isLegacyProtocol ? "_" : ".")
     )
     const storage = await Promise.all([
-      this.storageRoot("/ext", "SD card"),
-      this.storageRoot("/int", "Internal")
+      this.storageRoot("/ext", message("deviceSdCard")),
+      this.storageRoot("/int", message("deviceInternal"))
     ])
     const availableStorage = storage.filter((root) => root !== undefined)
     const name = device["hardware_name"] ?? device["dev_name"] ?? "Flipper Zero"

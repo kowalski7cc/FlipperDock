@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react"
 import { errorMessage } from "../../shared/errors"
+import { message } from "../../shared/i18n"
 import type { ConnectionState } from "../../shared/types"
 import { keyStore, type KeyRecord, type KeyStore } from "../../features/keys/store"
 import { syncArchive, type SyncProgress, type SyncResult } from "../../features/keys/sync"
@@ -10,7 +11,7 @@ export function acquireDevice(bridge: FlipperBridge): Promise<() => void> {
   return new Promise((resolve, reject) => {
     void navigator.locks.request("flipperdock-archive", { ifAvailable: true }, async (lock) => {
       if (!lock) {
-        reject(new Error("The Flipper is busy with another archive operation"))
+        reject(new Error(message("archiveDeviceBusy")))
         return
       }
       let release: () => void = () => undefined
@@ -106,12 +107,12 @@ export function useSync(bridge: FlipperBridge, connection: ConnectionState, stor
 }
 
 export function timeAgo(timestamp: number | undefined, now = Date.now()): string {
-  if (!timestamp) return "Never synced"
+  if (!timestamp) return message("archiveNeverSynced")
   const seconds = Math.max(0, Math.round((now - timestamp) / 1000))
-  if (seconds < 45) return "Synced just now"
+  if (seconds < 45) return message("archiveSyncedNow")
   const minutes = Math.round(seconds / 60)
-  if (minutes < 60) return `Synced ${minutes} min ago`
+  if (minutes < 60) return message("archiveSyncedMinutes", String(minutes))
   const hours = Math.round(minutes / 60)
-  if (hours < 24) return `Synced ${hours} h ago`
-  return `Synced ${Math.round(hours / 24)} d ago`
+  if (hours < 24) return message("archiveSyncedHours", String(hours))
+  return message("archiveSyncedDays", String(Math.round(hours / 24)))
 }

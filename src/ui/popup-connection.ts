@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { ConnectionState, TransportKind } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 
@@ -23,8 +24,8 @@ export function setupPopupConnection(
 
   function renderControls(): void {
     elements.connect.disabled = !ready || busy
-    elements.connect.textContent = connection.status === "connected" ? "Disconnect"
-      : connection.status === "connecting" && !connection.reconnecting ? "Cancel" : "Connect"
+    elements.connect.textContent = message(connection.status === "connected" ? "disconnect"
+      : connection.status === "connecting" && !connection.reconnecting ? "cancel" : "connect")
     elements.manual.hidden = connection.status !== "connecting" || !connection.reconnecting
     elements.manual.disabled = busy
     elements.transport.disabled = !ready || busy
@@ -39,8 +40,8 @@ export function setupPopupConnection(
     connection = state
     ready = true
     const label = state.status === "connected"
-      ? `${state.device?.name ?? "Flipper Zero"} · ${state.transport === "bluetooth" ? "Bluetooth" : "USB"}`
-      : state.message ?? (state.status === "connecting" ? "Connecting…" : "Disconnected")
+      ? message("connectedDeviceTransport", [state.device?.name ?? "Flipper Zero", state.transport === "bluetooth" ? "Bluetooth" : "USB"])
+      : state.message ?? message(state.status === "connecting" ? "connecting" : "disconnected")
     elements.label.textContent = label
     elements.status.dataset.state = state.status
     elements.status.setAttribute("aria-label", label)
@@ -85,10 +86,11 @@ export function setupPopupConnection(
     if (revision === initialRevision) updateConnection(state)
   }).catch((error: unknown) => {
     if (revision !== initialRevision) return
-    elements.label.textContent = "Connection status unavailable"
+    const unavailable = message("connectionStatusUnavailable")
+    elements.label.textContent = unavailable
     elements.status.dataset.state = "error"
-    elements.status.setAttribute("aria-label", "Connection status unavailable")
-    elements.status.title = "Connection status unavailable"
-    showMessage(`Unable to get connection status: ${errorMessage(error)}`)
+    elements.status.setAttribute("aria-label", unavailable)
+    elements.status.title = unavailable
+    showMessage(message("connectionStatusFailed", errorMessage(error)))
   })
 }

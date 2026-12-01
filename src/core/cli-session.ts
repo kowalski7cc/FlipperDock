@@ -1,4 +1,5 @@
 import { FlipperError } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { FlipperTransport } from "./transport"
 
 export class CliSession {
@@ -28,7 +29,7 @@ export class CliSession {
 
   write(text: string): Promise<void> {
     if (this.closed) {
-      return Promise.reject(new FlipperError("CLI session is closed", "CLI_CLOSED"))
+      return Promise.reject(new FlipperError(message("cliSessionClosed"), "CLI_CLOSED"))
     }
     const write = this.writes.then(() => this.transport.write(this.encoder.encode(text)))
     this.writes = write.catch(() => undefined)

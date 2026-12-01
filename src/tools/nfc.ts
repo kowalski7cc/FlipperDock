@@ -1,3 +1,5 @@
+import { message } from "../shared/i18n"
+
 export interface NfcLogEntry {
   raw: string
   args: string[]
@@ -27,7 +29,7 @@ export function crackMfkey(
     const worker = new Worker(chrome.runtime.getURL("dist/mfkey.js"), { type: "module" })
     const timer = setTimeout(() => {
       worker.terminate()
-      reject(new Error("mfkey32 timed out"))
+      reject(new Error(message("mfkeyTimeout")))
     }, timeoutMs)
     worker.onerror = (event) => {
       clearTimeout(timer)
@@ -42,7 +44,9 @@ export function crackMfkey(
       } else if (event.data.operation === "error") {
         clearTimeout(timer)
         worker.terminate()
-        reject(new Error(event.data.data))
+        const detail = event.data.data
+        reject(new Error(detail === "MFKEY_INVALID_DATA" ? message("mfkeyInvalidData")
+          : detail === "MFKEY_NO_KEY" ? message("mfkeyNoKey") : detail))
       }
     }
     worker.postMessage({ operation: "start", data: args })
@@ -67,16 +71,16 @@ export function validateNfcDump(text: string): string[] {
   const errors: string[] = []
   const fields = parseNfcText(text)
   if (fields.get("Filetype")?.[0] !== "Flipper NFC device") {
-    errors.push("Filetype must be 'Flipper NFC device'.")
+    errors.push(message("nfcInvalidFiletype"))
   }
   if (!fields.has("UID") && !fields.has("UID (hex)")) {
-    errors.push("The dump has no UID.")
+    errors.push(message("nfcMissingUid"))
   }
   const blockPattern = /^(?:[0-9A-Fa-f]{2}[\s:]?)+$/
   for (const [key, values] of fields) {
     if (key === "Block" || /^Block \d+$/.test(key)) {
       for (const value of values) {
-        if (!blockPattern.test(value)) errors.push(`${key} contains invalid hex.`)
+        if (!blockPattern.test(value)) errors.push(message("nfcInvalidBlockHex", key))
       }
     }
   }

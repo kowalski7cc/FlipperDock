@@ -1,4 +1,5 @@
 import { errorMessage, FlipperError } from "../shared/errors"
+import { message as i18nText } from "../shared/i18n"
 import type {
   ConnectionState,
   FlipperEvent,
@@ -20,7 +21,7 @@ async function availableCandidates(
   bluetoothIds: string[],
   preferred: TransportKind
 ): Promise<ReconnectCandidate[]> {
-  if (typeof navigator === "undefined") throw new Error("Browser device APIs are unavailable")
+  if (typeof navigator === "undefined") throw new Error(i18nText("hostBrowserApisUnavailable"))
   const serial: ReconnectCandidate[] = []
   const bluetooth: ReconnectCandidate[] = []
   if ("serial" in navigator) {
@@ -85,7 +86,7 @@ export class ConnectionHost {
   ) {}
 
   getApi(): DeviceApi {
-    if (!this.api) throw new FlipperError("Connect to a Flipper first", "NOT_CONNECTED")
+    if (!this.api) throw new FlipperError(i18nText("hostConnectFirst"), "NOT_CONNECTED")
     return this.api
   }
 
@@ -118,24 +119,24 @@ export class ConnectionHost {
     isCurrent?: () => boolean,
     automatic = false
   ): Promise<ConnectionState> {
-    if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
+    if (isCurrent && !isCurrent()) throw new Error(i18nText("hostConnectionCancelled"))
     if (!automatic || this.transport || this.rpc || this.cli) await this.disconnectNow()
-    if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
+    if (isCurrent && !isCurrent()) throw new Error(i18nText("hostConnectionCancelled"))
     this.mode = "transition"
     if (!automatic) this.setState({ status: "connecting", transport: kind })
     try {
       const transport = this.createTransport(kind, selectedDevice)
       this.transport = transport
       await transport.open()
-      if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
+      if (isCurrent && !isCurrent()) throw new Error(i18nText("hostConnectionCancelled"))
       this.rpc = new RpcClient(transport)
       this.api = new DeviceApi(this.rpc)
       this.bindRpcEvents(this.rpc, kind)
       await this.rpc.start()
-      if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
+      if (isCurrent && !isCurrent()) throw new Error(i18nText("hostConnectionCancelled"))
       const device = await this.api.getInfo(kind)
       await this.api.setDatetime()
-      if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
+      if (isCurrent && !isCurrent()) throw new Error(i18nText("hostConnectionCancelled"))
       this.mode = "rpc"
       this.preferredTransport = kind
       this.reconnectDelay = 1_000
@@ -226,7 +227,7 @@ export class ConnectionHost {
         (this.state.status === "connecting" && !this.state.reconnecting)) return
     const revision = this.reconnectRevision
     if (this.state.status !== "connecting" || !this.state.reconnecting) {
-      this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message: "Waiting for an authorized Flipper…" })
+      this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message: i18nText("hostWaitingForFlipper") })
     }
     this.reconnectTimer = setTimeout(() => {
       this.reconnectTimer = undefined
@@ -250,15 +251,15 @@ export class ConnectionHost {
           }
           if (isCurrent() && this.getState().status !== "connected") {
             const message = retryError
-              ? `Waiting for an authorized Flipper… ${errorMessage(retryError)}`
-              : "Waiting for an authorized Flipper…"
+              ? i18nText("hostWaitingForFlipperError", errorMessage(retryError))
+              : i18nText("hostWaitingForFlipper")
             if (this.state.message !== message) {
               this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message })
             }
           }
         } catch (error) {
           if (isCurrent()) {
-            const message = `Waiting for an authorized Flipper… ${errorMessage(error)}`
+            const message = i18nText("hostWaitingForFlipperError", errorMessage(error))
             if (this.state.message !== message) {
               this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message })
             }
@@ -274,7 +275,7 @@ export class ConnectionHost {
 
   beginActivity(owner: string): void {
     if (this.mode !== "rpc" || this.state.status !== "connected") {
-      throw new FlipperError("Device is unavailable while the console is active", "CLI_ACTIVE")
+      throw new FlipperError(i18nText("hostConsoleDeviceUnavailable"), "CLI_ACTIVE")
     }
     this.activities.add(owner)
   }
@@ -288,9 +289,9 @@ export class ConnectionHost {
   beginFirmwareActivity(owner: string): Promise<void> {
     return this.withLifecycle(async () => {
       if (this.screenStreaming || this.screenOwners.size) {
-        throw new FlipperError("Close other live screens before installing firmware", "SCREEN_BUSY")
+        throw new FlipperError(i18nText("hostCloseScreensForUpdate"), "SCREEN_BUSY")
       }
-      if (this.firmwareOwner) throw new FlipperError("A firmware update is already active", "UPDATE_BUSY")
+      if (this.firmwareOwner) throw new FlipperError(i18nText("hostUpdateBusy"), "UPDATE_BUSY")
       this.beginActivity(owner)
       this.firmwareOwner = owner
     })
@@ -325,7 +326,7 @@ export class ConnectionHost {
     content: string,
     payload: Record<string, unknown> = {}
   ): Promise<unknown> {
-    if (!this.rpc) throw new FlipperError("Connect to a Flipper first", "NOT_CONNECTED")
+    if (!this.rpc) throw new FlipperError(i18nText("hostConnectFirst"), "NOT_CONNECTED")
     return this.rpc.request(content, payload)
   }
 
@@ -333,14 +334,14 @@ export class ConnectionHost {
     return this.withLifecycle(async () => {
       if (this.cliOwner === owner && this.mode === "cli") return
       if (this.mode !== "rpc") {
-        throw new FlipperError("The console is already in use by another tab", "CLI_BUSY")
+        throw new FlipperError(i18nText("hostConsoleBusy"), "CLI_BUSY")
       }
       if (this.state.status !== "connected" || !this.transport || !this.rpc) {
-        throw new FlipperError("Connect to a Flipper first", "NOT_CONNECTED")
+        throw new FlipperError(i18nText("hostConnectFirst"), "NOT_CONNECTED")
       }
       if (this.state.transport !== "serial") {
         throw new FlipperError(
-          "The Flipper Bluetooth service supports RPC, not the interactive CLI. Connect over USB.",
+          i18nText("hostConsoleSerialOnly"),
           "CLI_SERIAL_ONLY"
         )
       }
@@ -350,11 +351,11 @@ export class ConnectionHost {
       this.waitingForCli = false
       if (!this.transport || !this.rpc || this.state.status !== "connected") {
         this.mode = "rpc"
-        throw new FlipperError("Flipper disconnected while waiting for RPC", "DISCONNECTED")
+        throw new FlipperError(i18nText("hostDisconnectedWaitingRpc"), "DISCONNECTED")
       }
       if (this.screenStreaming) {
         this.mode = "rpc"
-        throw new FlipperError("Stop the screen stream before opening the console", "CLI_BUSY")
+        throw new FlipperError(i18nText("hostStopScreenForConsole"), "CLI_BUSY")
       }
       const transport = this.transport
       const rpc = this.rpc
@@ -371,7 +372,7 @@ export class ConnectionHost {
             this.cliOwner = undefined
             this.transport = undefined
             this.mode = "rpc"
-            this.setState({ status: "disconnected", transport: "serial", message: "Flipper disconnected" })
+            this.setState({ status: "disconnected", transport: "serial", message: i18nText("hostFlipperDisconnected") })
             void this.withLifecycle(async () => {
               try {
                 await cli.close(false)
@@ -388,7 +389,7 @@ export class ConnectionHost {
         await transport.open()
         await cli.start()
         if (this.cli !== cli || !transport.connected) {
-          throw new FlipperError("Flipper disconnected while opening the console", "DISCONNECTED")
+          throw new FlipperError(i18nText("hostDisconnectedOpeningConsole"), "DISCONNECTED")
         }
         this.mode = "cli"
       } catch (error) {
@@ -405,7 +406,7 @@ export class ConnectionHost {
           this.transport = undefined
           this.mode = "rpc"
           this.setState({ status: "error", transport: "serial", message: errorMessage(restoreError) })
-          throw new FlipperError(`Unable to open CLI: ${errorMessage(error)}; RPC recovery failed: ${errorMessage(restoreError)}`)
+          throw new FlipperError(i18nText("hostConsoleRecoveryFailed", [errorMessage(error), errorMessage(restoreError)]))
         }
         throw error
       }
@@ -471,7 +472,7 @@ export class ConnectionHost {
       if (event === "screen-frame") {
         const frame = detail as { data?: unknown; orientation?: unknown }
         if (!(frame?.data instanceof Uint8Array) || frame.data.length !== 1024) {
-          this.emit("screen-error", "Invalid Flipper screen frame")
+          this.emit("screen-error", i18nText("hostInvalidScreenFrame"))
           return
         }
         this.emit(event, { data: Array.from(frame.data), orientation: frame.orientation })
@@ -485,7 +486,7 @@ export class ConnectionHost {
         this.transport = undefined
         this.screenStreaming = false
         this.screenOwners.clear()
-        this.setState({ status: "disconnected", transport: kind, message: "Flipper disconnected" })
+        this.setState({ status: "disconnected", transport: kind, message: i18nText("hostFlipperDisconnected") })
         void this.withLifecycle(async () => {
           try {
             await rpc.close()
@@ -548,13 +549,13 @@ export class ConnectionHost {
     if (method === "console.leave") return this.leaveCli(String(params.owner))
     if (method === "console.write") {
       if (this.mode !== "cli" || !this.cli || this.cliOwner !== params.owner) {
-        throw new FlipperError("CLI session is not active in this tab", "CLI_CLOSED")
+        throw new FlipperError(i18nText("hostCliNotActive"), "CLI_CLOSED")
       }
-      if (typeof params.data !== "string") throw new FlipperError("Invalid CLI input", "INVALID_INPUT")
+      if (typeof params.data !== "string") throw new FlipperError(i18nText("hostInvalidCliInput"), "INVALID_INPUT")
       return this.cli.write(params.data)
     }
     if (this.mode !== "rpc" && !(this.waitingForCli && this.activities.size)) {
-      throw new FlipperError("Close the console to use Flipper RPC features", "CLI_ACTIVE")
+      throw new FlipperError(i18nText("hostCloseConsoleForRpc"), "CLI_ACTIVE")
     }
     this.operations++
     try {
@@ -637,17 +638,17 @@ export class ConnectionHost {
         await api.reboot(params.mode as "OS" | "DFU" | "UPDATE")
         return true
       default:
-        throw new FlipperError(`Unknown Flipper command: ${method}`, "UNKNOWN_COMMAND")
+        throw new FlipperError(i18nText("hostUnknownCommand", method), "UNKNOWN_COMMAND")
     }
   }
 
   async startScreen(owner: string): Promise<void> {
     return this.withLifecycle(async () => {
       if (this.firmwareOwner) {
-        throw new FlipperError("Screen streaming is unavailable during a firmware update", "UPDATE_BUSY")
+        throw new FlipperError(i18nText("hostScreenUnavailableDuringUpdate"), "UPDATE_BUSY")
       }
       if (this.mode !== "rpc") {
-        throw new FlipperError("Close the console to use the remote", "CLI_ACTIVE")
+        throw new FlipperError(i18nText("hostCloseConsoleForRemote"), "CLI_ACTIVE")
       }
       if (this.screenOwners.has(owner)) return
       if (this.screenStreaming && !this.screenOwners.size) {

@@ -1,3 +1,4 @@
+import { message as i18nText } from "../../shared/i18n"
 import { useEffect, useRef, useState } from "react"
 import { IRUI_ASPECT, IRUI_COLUMNS, IRUI_ROWS, type IruiAxis, type IruiButton, type IruiKeyRef, type IruiPosition, type IruiRemote } from "../../features/keys/irui"
 import { Icons, RemoteIcon } from "./icons"
@@ -39,27 +40,27 @@ export function InfraredRemote({ layout, signals, disabled, onPress }: {
     const isActive = (key: IruiKeyRef): boolean => key !== undefined && flash === key
     switch (button.kind) {
       case "power":
-        return <Cell key={index} place={place} round><RemoteButton className="rounded-full bg-[#e5484d] text-white" active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? "Power"} onPress={() => void press(button.key)}><Icons.power size={26} /></RemoteButton></Cell>
+        return <Cell key={index} place={place} round><RemoteButton className="rounded-full bg-[#e5484d] text-white" active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? i18nText("detailsPower")} onPress={() => void press(button.key)}><Icons.power size={26} /></RemoteButton></Cell>
       case "icon":
         return <Cell key={index} place={place}><RemoteButton className={`rounded-2xl ${SURFACE}`} active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? button.icon} onPress={() => void press(button.key)}>{RemoteIcon({ id: button.icon }) ?? <span className="px-1 text-xs font-semibold">{button.key}</span>}</RemoteButton></Cell>
       case "text":
         return <Cell key={index} place={place}><RemoteButton className={`rounded-2xl ${SURFACE}`} active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? button.text} onPress={() => void press(button.key)}><span className="line-clamp-2 px-1 text-center text-sm font-semibold leading-tight">{button.text || button.key}</span></RemoteButton></Cell>
       case "image":
-        return <Cell key={index} place={place}><RemoteButton className={`rounded-2xl ${SURFACE}`} active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? "Button"} onPress={() => void press(button.key)}><img src={button.src} alt="" draggable={false} className="size-3/5 object-contain" /></RemoteButton></Cell>
+        return <Cell key={index} place={place}><RemoteButton className={`rounded-2xl ${SURFACE}`} active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? i18nText("infraredButton")} onPress={() => void press(button.key)}><img src={button.src} alt="" draggable={false} className="size-3/5 object-contain" /></RemoteButton></Cell>
       case "shutter":
-        return <Cell key={index} place={place} round><RemoteButton className="rounded-full bg-white text-[#171b1e]" active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? "Shutter"} onPress={() => void press(button.key)}><Icons.camera size={24} /></RemoteButton></Cell>
+        return <Cell key={index} place={place} round><RemoteButton className="rounded-full bg-white text-[#171b1e]" active={isActive(button.key)} disabled={disabled || !known(button.key)} label={button.key ?? i18nText("infraredShutter")} onPress={() => void press(button.key)}><Icons.camera size={24} /></RemoteButton></Cell>
       case "dpad":
       case "navigation":
         return (
           <Cell key={index} place={place} round>
             <div className={`ar-dpad grid size-full grid-cols-3 grid-rows-3 rounded-full ${SURFACE}`}>
-              <DpadKey col={2} row={1} label="Up" name={button.up} flash={flash} disabled={disabled || !known(button.up)} onPress={press}><Icons.chevronUp size={26} /></DpadKey>
-              <DpadKey col={1} row={2} label="Left" name={button.left} flash={flash} disabled={disabled || !known(button.left)} onPress={press}><Icons.chevronLeft size={26} /></DpadKey>
+              <DpadKey col={2} row={1} label={i18nText("directionUp")} name={button.up} flash={flash} disabled={disabled || !known(button.up)} onPress={press}><Icons.chevronUp size={26} /></DpadKey>
+              <DpadKey col={1} row={2} label={i18nText("directionLeft")} name={button.left} flash={flash} disabled={disabled || !known(button.left)} onPress={press}><Icons.chevronLeft size={26} /></DpadKey>
               {button.kind === "dpad" ? (
-                <DpadKey col={2} row={2} label="OK" name={button.ok} flash={flash} disabled={disabled || !known(button.ok)} onPress={press} center><span className="text-sm font-bold">OK</span></DpadKey>
+                <DpadKey col={2} row={2} label={i18nText("ui_ok_63c9e257")} name={button.ok} flash={flash} disabled={disabled || !known(button.ok)} onPress={press} center><span className="text-sm font-bold">{i18nText("ui_ok_63c9e257")}</span></DpadKey>
               ) : null}
-              <DpadKey col={3} row={2} label="Right" name={button.right} flash={flash} disabled={disabled || !known(button.right)} onPress={press}><Icons.chevronRight size={26} /></DpadKey>
-              <DpadKey col={2} row={3} label="Down" name={button.down} flash={flash} disabled={disabled || !known(button.down)} onPress={press}><Icons.chevronDown size={26} /></DpadKey>
+              <DpadKey col={3} row={2} label={i18nText("directionRight")} name={button.right} flash={flash} disabled={disabled || !known(button.right)} onPress={press}><Icons.chevronRight size={26} /></DpadKey>
+              <DpadKey col={2} row={3} label={i18nText("directionDown")} name={button.down} flash={flash} disabled={disabled || !known(button.down)} onPress={press}><Icons.chevronDown size={26} /></DpadKey>
             </div>
           </Cell>
         )
@@ -67,9 +68,9 @@ export function InfraredRemote({ layout, signals, disabled, onPress }: {
         return (
           <Cell key={index} place={place} fill>
             <div className={`grid size-full grid-rows-[1fr_auto_1fr] overflow-hidden rounded-full ${SURFACE}`}>
-              <RemoteButton className="rounded-none" active={isActive(button.add)} disabled={disabled || !known(button.add)} label={`${button.role} up`} onPress={() => void press(button.add)}><Icons.plus size={22} /></RemoteButton>
-              <span className="text-center text-[10px] font-bold uppercase tracking-widest text-[#9aa5ab]">{button.role === "volume" ? "Vol" : "Ch"}</span>
-              <RemoteButton className="rounded-none" active={isActive(button.reduce)} disabled={disabled || !known(button.reduce)} label={`${button.role} down`} onPress={() => void press(button.reduce)}><Icons.minus size={22} /></RemoteButton>
+              <RemoteButton className="rounded-none" active={isActive(button.add)} disabled={disabled || !known(button.add)} label={i18nText(button.role === "volume" ? "infraredVolumeUp" : "infraredChannelUp")} onPress={() => void press(button.add)}><Icons.plus size={22} /></RemoteButton>
+              <span className="text-center text-[10px] font-bold uppercase tracking-widest text-[#9aa5ab]">{i18nText(button.role === "volume" ? "infraredVolumeShort" : "infraredChannelShort")}</span>
+              <RemoteButton className="rounded-none" active={isActive(button.reduce)} disabled={disabled || !known(button.reduce)} label={i18nText(button.role === "volume" ? "infraredVolumeDown" : "infraredChannelDown")} onPress={() => void press(button.reduce)}><Icons.minus size={22} /></RemoteButton>
             </div>
           </Cell>
         )
@@ -84,9 +85,9 @@ export function InfraredRemote({ layout, signals, disabled, onPress }: {
         {current.buttons.map(render)}
       </div>
       {layout.pages.length > 1 ? (
-        <div className="mt-3 flex justify-center gap-2" role="tablist" aria-label="Remote pages">
+        <div className="mt-3 flex justify-center gap-2" role="tablist" aria-label={i18nText("ui_remote_pages_b78b2d69")}>
           {layout.pages.map((_, index) => (
-            <button key={index} type="button" role="tab" aria-selected={index === page} aria-label={`Page ${index + 1}`} onClick={() => setPage(index)} className={`h-2 rounded-full transition-all ${index === page ? "w-6 bg-[var(--orange)]" : "w-2 bg-white/25"}`} />
+            <button key={index} type="button" role="tab" aria-selected={index === page} aria-label={i18nText("infraredPage", String(index + 1))} onClick={() => setPage(index)} className={`h-2 rounded-full transition-all ${index === page ? "w-6 bg-[var(--orange)]" : "w-2 bg-white/25"}`} />
           ))}
         </div>
       ) : null}

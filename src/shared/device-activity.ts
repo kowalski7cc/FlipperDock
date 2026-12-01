@@ -1,4 +1,5 @@
 import { FlipperError } from "./errors"
+import { message } from "./i18n"
 
 export async function withDeviceActivity<T>(
   ensureHost: () => Promise<unknown>,
@@ -10,7 +11,7 @@ export async function withDeviceActivity<T>(
   const port = chrome.runtime.connect({ name: `flipper-${kind}:${owner}` })
   try {
     const disconnected = new Promise<never>((_resolve, reject) => {
-      port.onDisconnect.addListener(() => reject(new FlipperError("Device activity connection closed")))
+      port.onDisconnect.addListener(() => reject(new FlipperError(message("deviceActivityConnectionClosed"))))
     })
     const ready = new Promise<void>((resolve, reject) => {
       port.onMessage.addListener((message: unknown) => {

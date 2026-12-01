@@ -1,4 +1,5 @@
 import { FlipperError, RpcError } from "../shared/errors"
+import { message as i18nText } from "../shared/i18n"
 import type { TransferProgress } from "../shared/types"
 import { encodeMain, MainDecoder } from "./protobuf-codec"
 import type { FlipperTransport } from "./transport"
@@ -29,7 +30,7 @@ export class RpcClient {
     this.unsubscribe.push(transport.onData((data) => this.receive(data)))
     this.unsubscribe.push(
       transport.onDisconnect((reason) => {
-        const error = new FlipperError("Flipper connection was lost", "DISCONNECTED", reason)
+        const error = new FlipperError(i18nText("rpcConnectionLost"), "DISCONNECTED", reason)
         for (const command of this.pending.values()) {
           clearTimeout(command.timer)
           command.reject(error)
@@ -58,7 +59,7 @@ export class RpcClient {
       const timer = setTimeout(() => {
         this.rejectSessionReady?.(
           new FlipperError(
-            "Flipper did not acknowledge start_rpc_session",
+            i18nText("rpcHandshakeTimeout"),
             "RPC_HANDSHAKE_TIMEOUT"
           )
         )
@@ -86,11 +87,11 @@ export class RpcClient {
     this.closed = true
     this.pending.forEach((command) => {
       clearTimeout(command.timer)
-      command.reject(new FlipperError("RPC client closed", "CLOSED"))
+      command.reject(new FlipperError(i18nText("rpcClientClosed"), "CLOSED"))
     })
     this.pending.clear()
     this.rejectSessionReady?.(
-      new FlipperError("RPC client closed", "CLOSED")
+      new FlipperError(i18nText("rpcClientClosed"), "CLOSED")
     )
     this.resolveSessionReady = undefined
     this.rejectSessionReady = undefined
@@ -107,7 +108,7 @@ export class RpcClient {
   ): Promise<any> {
     return this.exclusive(async () => {
       if (this.closed) {
-        throw new FlipperError("RPC client is closed", "CLOSED")
+        throw new FlipperError(i18nText("rpcClientIsClosed"), "CLOSED")
       }
       const commandId = this.nextCommandId()
       const promise = this.wait(commandId, timeout)
@@ -128,7 +129,7 @@ export class RpcClient {
   ): Promise<void> {
     await this.exclusive(async () => {
       if (this.closed) {
-        throw new FlipperError("RPC client is closed", "CLOSED")
+        throw new FlipperError(i18nText("rpcClientIsClosed"), "CLOSED")
       }
       const commandId = this.nextCommandId()
       const wait = this.wait(commandId, Math.max(30_000, bytes.length * 20))
@@ -176,7 +177,7 @@ export class RpcClient {
     const timer = setTimeout(() => {
       this.pending.delete(commandId)
       rejectPromise(
-        new FlipperError(`RPC timeout for command ${commandId}`, "RPC_TIMEOUT")
+        new FlipperError(i18nText("rpcCommandTimeout", String(commandId)), "RPC_TIMEOUT")
       )
     }, timeout)
     this.pending.set(commandId, {

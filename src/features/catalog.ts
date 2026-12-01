@@ -1,4 +1,5 @@
 import { errorMessage } from "../shared/errors"
+import { message } from "../shared/i18n"
 import type { DeviceInfo, FlipperFile } from "../shared/types"
 import type { FlipperBridge } from "../ui/bridge"
 
@@ -41,13 +42,13 @@ export interface InstalledApp {
 
 function object(value: unknown): Record<string, unknown> {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
-    throw new Error("Invalid app catalog response")
+    throw new Error(message("catalogInvalidResponse"))
   }
   return value as Record<string, unknown>
 }
 
 function required(value: unknown): string {
-  if (typeof value !== "string" || !value.trim()) throw new Error("Incomplete app catalog response")
+  if (typeof value !== "string" || !value.trim()) throw new Error(message("catalogIncompleteResponse"))
   return value
 }
 
@@ -59,7 +60,7 @@ function asset(value: unknown): string | undefined {
   const uri = optional(value)
   if (!uri) return undefined
   const url = new URL(uri)
-  if (url.origin !== "https://catalog.flipperzero.one") throw new Error("Unexpected catalog asset origin")
+  if (url.origin !== "https://catalog.flipperzero.one") throw new Error(message("catalogUnexpectedAssetOrigin"))
   return url.href
 }
 
@@ -83,12 +84,12 @@ export function parseCatalogApp(value: unknown): CatalogApp {
 
 async function json(url: URL, init?: RequestInit): Promise<unknown> {
   const response = await fetch(url, init)
-  if (!response.ok) throw new Error(`App catalog request failed (${response.status})`)
+  if (!response.ok) throw new Error(message("catalogRequestFailed", String(response.status)))
   return response.json()
 }
 
 function list(value: unknown): unknown[] {
-  if (!Array.isArray(value)) throw new Error("Invalid app catalog list")
+  if (!Array.isArray(value)) throw new Error(message("catalogInvalidList"))
   return value
 }
 
@@ -130,7 +131,7 @@ export async function getCatalogApps(options: {
 export async function getInstalledCatalogApps(apps: InstalledApp[], device: DeviceInfo): Promise<CatalogApp[]> {
   const target = device.firmware?.target
   const api = device.firmware?.api
-  if (!target || !api) throw new Error("Device firmware target/API is unavailable; updates cannot be checked")
+  if (!target || !api) throw new Error(message("catalogNoDeviceApi"))
   const ids = [...new Set(apps.map((app) => app.id).filter((id): id is string => !!id))]
   const result: CatalogApp[] = []
   for (let i = 0; i < ids.length; i += 100) {
@@ -191,7 +192,7 @@ function hasControlCharacters(value: string): boolean {
 }
 
 export function parseManifest(text: string, manifestPath: string): InstalledApp | undefined {
-  if (!validManifestPath(manifestPath)) throw new Error("Invalid installation manifest path")
+  if (!validManifestPath(manifestPath)) throw new Error(message("catalogInvalidManifestPath"))
   const fields = new Map<string, string>()
   for (const line of text.split(/\r?\n/)) {
     const separator = line.indexOf(": ")
@@ -221,7 +222,7 @@ export async function getInstalledApps(
     const data = await bridge.call<number[]>("storage.read", { path: file.path })
     const app = parseManifest(new TextDecoder().decode(Uint8Array.from(data)), file.path)
     if (app) {
-      if (installed.has(app.path)) throw new Error(`Multiple manifests reference ${app.path}`)
+      if (installed.has(app.path)) throw new Error(message("catalogDuplicateManifest", app.path))
       installed.set(app.path, app)
     }
     onProgress?.(index + 1, manifests.length)
@@ -243,7 +244,8 @@ export async function updateAppsSequentially(
   const failures: string[] = []
   for (const [index, app] of apps.entries()) {
     if (!canContinue()) {
-      failures.push(`Remaining ${apps.length - index} app(s): device connection changed`)
+      const remaining = apps.length - index
+      failures.push(message(remaining === 1 ? "catalogRemainingOne" : "catalogRemainingMany", String(remaining)))
       break
     }
     onProgress(app, index)
@@ -251,7 +253,7 @@ export async function updateAppsSequentially(
       await update(app)
       updated++
     } catch (error) {
-      failures.push(`${app.name}: ${errorMessage(error)}`)
+      failures.push(message("catalogNamedFailure", [app.name, errorMessage(error)]))
     }
   }
   return { updated, failures }
@@ -259,7 +261,7 @@ export async function updateAppsSequentially(
 
 function safeComponent(value: string): string {
   if (!/^[A-Za-z0-9_.-]+$/.test(value) || value === "." || value === "..") {
-    throw new Error("Invalid app filename")
+    throw new Error(message("catalogInvalidFilename"))
   }
   return value
 }
@@ -283,7 +285,7 @@ async function exists(bridge: Bridge, path: string): Promise<boolean> {
 }
 
 function manifestValue(value: string): string {
-  if (/[\r\n]/.test(value)) throw new Error("Invalid manifest value")
+  if (/[\r\n]/.test(value)) throw new Error(message("catalogInvalidManifestValue"))
   return value
 }
 
@@ -292,25 +294,25 @@ export async function installCatalogApp(
 ): Promise<InstalledApp> {
   const target = device.firmware?.target
   const api = device.firmware?.api
-  if (!target || !api) throw new Error("Connected device lacks target/API metadata")
+  if (!target || !api) throw new Error(message("catalogDeviceMetadataMissing"))
   const alias = safeComponent(app.alias)
   const categoryName = safeComponent(category.name)
   const appPath = installed?.path ?? `/ext/apps/${categoryName}/${alias}.fap`
   const manifestPath = installed?.manifestPath ?? `/ext/apps_manifests/${alias}.fim`
-  if (!validAppPath(appPath) || !validManifestPath(manifestPath)) throw new Error("Invalid installation path")
+  if (!validAppPath(appPath) || !validManifestPath(manifestPath)) throw new Error(message("catalogInvalidInstallPath"))
   const url = new URL(`${ENDPOINT}/application/version/${encodeURIComponent(app.versionId)}/build/compatible`)
   url.searchParams.set("target", target)
   url.searchParams.set("api", api)
   const response = await fetch(url)
-  if (!response.ok) throw new Error(`App build request failed (${response.status})`)
+  if (!response.ok) throw new Error(message("catalogBuildRequestFailed", String(response.status)))
   const binary = new Uint8Array(await response.arrayBuffer())
   if (binary.length < 4 || binary[0] !== 0x7f || binary[1] !== 0x45 || binary[2] !== 0x4c || binary[3] !== 0x46) {
-    throw new Error("App build is not a valid FAP binary")
+    throw new Error(message("catalogInvalidFap"))
   }
   let icon = ""
   if (app.iconUri) {
     const iconResponse = await fetch(app.iconUri)
-    if (!iconResponse.ok) throw new Error(`App icon request failed (${iconResponse.status})`)
+    if (!iconResponse.ok) throw new Error(message("catalogIconRequestFailed", String(iconResponse.status)))
     const bytes = new Uint8Array(await iconResponse.arrayBuffer())
     icon = btoa(Array.from(bytes, (byte) => String.fromCharCode(byte)).join(""))
   }
@@ -343,7 +345,7 @@ export async function installCatalogApp(
     for (const item of targets) {
       if (await exists(bridge, item.path)) {
         if (!installed || (item.path === manifestPath && installed.manifestPath !== manifestPath)) {
-          throw new Error(`Installation would overwrite ${item.path}`)
+          throw new Error(message("catalogWouldOverwrite", item.path))
         }
         await bridge.call("storage.rename", { oldPath: item.path, newPath: item.backup })
         backedUp.push(item)
@@ -360,20 +362,20 @@ export async function installCatalogApp(
     }
     for (const item of backedUp.reverse()) {
       try { await bridge.call("storage.rename", { oldPath: item.backup, newPath: item.path }) }
-      catch (cleanupError) { failures.push(`Restore ${item.backup}: ${errorMessage(cleanupError)}`) }
+      catch (cleanupError) { failures.push(message("catalogRestoreFailed", [item.backup, errorMessage(cleanupError)])) }
     }
     for (const path of staged) {
       try { if (await exists(bridge, path)) await bridge.call("storage.delete", { path, recursive: false }) }
-      catch (cleanupError) { failures.push(`Cleanup ${path}: ${errorMessage(cleanupError)}`) }
+      catch (cleanupError) { failures.push(message("catalogCleanupFailed", [path, errorMessage(cleanupError)])) }
     }
-    throw new Error(`${errorMessage(error)}${failures.length ? `; recovery failed: ${failures.join("; ")}` : ""}`)
+    throw new Error(failures.length ? message("catalogRecoveryFailed", [errorMessage(error), failures.join("; ")]) : errorMessage(error))
   }
   const cleanupFailures: string[] = []
   for (const item of backedUp) {
     try { await bridge.call("storage.delete", { path: item.backup, recursive: false }) }
-    catch (error) { cleanupFailures.push(`${item.backup}: ${errorMessage(error)}`) }
+    catch (error) { cleanupFailures.push(message("catalogNamedFailure", [item.backup, errorMessage(error)])) }
   }
-  if (cleanupFailures.length) throw new Error(`App installed, but backup cleanup failed: ${cleanupFailures.join("; ")}`)
+  if (cleanupFailures.length) throw new Error(message("catalogBackupCleanupFailed", cleanupFailures.join("; ")))
   return {
     path: appPath,
     manifestPath,
@@ -389,7 +391,7 @@ export async function installCatalogApp(
 
 export async function uninstallApp(bridge: Bridge, app: InstalledApp): Promise<void> {
   if (!validAppPath(app.path) || (app.manifestPath && !validManifestPath(app.manifestPath))) {
-    throw new Error("Invalid installed app path")
+    throw new Error(message("catalogInvalidInstalledPath"))
   }
   try {
     await bridge.call("storage.delete", { path: app.path, recursive: false })
@@ -400,7 +402,7 @@ export async function uninstallApp(bridge: Bridge, app: InstalledApp): Promise<v
     try {
       await bridge.call("storage.delete", { path: app.manifestPath, recursive: false })
     } catch (error) {
-      throw new Error(`App removed, but its manifest could not be removed: ${errorMessage(error)}`)
+      throw new Error(message("catalogManifestRemovalFailed", errorMessage(error)))
     }
   }
 }

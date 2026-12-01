@@ -49,7 +49,7 @@ release:
 6. ChromeOS provider list/stat/read/range-read/write/create/rename/delete/move/
    recursive-copy, duplicate-name errors, service-worker suspension, and
    unmount/reboot restoration.
-7. NFC `.mfkey32.log` recovery and user dictionary upload, text dump edit/save,
+7. NFC `.mfkey32.log` recovery with network access disabled and user dictionary upload, text dump edit/save,
    invalid dump rejection, and NFC emulation start/stop.
 8. At least one IR, NFC, Sub-GHz, and iButton payload load/emulation.
    For infrared, browse a category, brand, and remote; send multiple buttons

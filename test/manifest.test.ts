@@ -13,14 +13,15 @@ test("MV3 manifest exposes the required provider and offscreen runtime", async (
   for (const origin of [
     "https://api.github.com/*",
     "https://catalog.flipperzero.one/*",
-    "https://raw.githubusercontent.com/*",
-    "https://update.flipperzero.one/*"
+    "https://update.flipperzero.one/*",
+    "https://infrared.flipperzero.one/*",
+    "https://cdn.flipper.net/*"
   ]) {
     assert.ok(manifest.host_permissions.includes(origin))
     assert.ok(!manifest.optional_host_permissions.includes(origin))
   }
-  assert.ok(manifest.optional_host_permissions.includes("https://infrared.flipperzero.one/*"))
-  assert.ok(manifest.optional_host_permissions.includes("https://cdn.flipper.net/*"))
+  assert.ok(manifest.optional_host_permissions.includes("https://raw.githubusercontent.com/*"))
+  assert.ok(!manifest.host_permissions.includes("https://raw.githubusercontent.com/*"))
   assert.equal(manifest.background.service_worker, "dist/background.js")
   assert.equal(manifest.background.type, "module")
   assert.equal(manifest.file_system_provider_capabilities.configurable, true)

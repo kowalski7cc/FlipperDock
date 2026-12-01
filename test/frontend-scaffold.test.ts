@@ -1,6 +1,10 @@
 import assert from "node:assert/strict"
 import { readFile } from "node:fs/promises"
 import test from "node:test"
+import { createElement } from "react"
+import { renderToStaticMarkup } from "react-dom/server"
+import { AppShell } from "../src/ui/components/app-shell"
+import { withEnglishMessages } from "./i18n-mock"
 
 test("Vite build preserves the extension entry names and Chrome minimum", async () => {
   const config = await readFile(new URL("../vite.config.mts", import.meta.url), "utf8")
@@ -31,13 +35,14 @@ test("React page shells expose the compact popup titles and system preferences",
     readFile(new URL("../src/tools/nfc.ts", import.meta.url), "utf8")
   ])
 
-  assert.match(app, /<nav className="sidebar[^"]*" aria-label="Primary">/)
-  assert.match(app, /href="#content">Skip to main content/)
+  const markup = withEnglishMessages(() => renderToStaticMarkup(createElement(AppShell)))
+  assert.match(markup, /<nav class="sidebar[^"]*" aria-label="Primary">/)
+  assert.match(markup, /href="#content">Skip to main content/)
   assert.match(popup, /id="popup-title" className="sr-only"/)
   assert.match(appEntry, /createRoot\(root\)/)
   assert.match(popupEntry, /createRoot\(root\)/)
-  assert.match(app, /<h1 className="page-title">Remote control<\/h1>/)
-  assert.match(app, /<h1 className="page-title">Device console<\/h1>/)
+  assert.match(markup, /<h1 class="page-title">Remote control<\/h1>/)
+  assert.match(markup, /<h1 class="page-title">Device console<\/h1>/)
   assert.match(app, /<h1 id="popup-title" className="sr-only">\{title\}<\/h1>/)
   assert.match(app, /flipperdock:navigate/)
   assert.match(app, /id="apps-react-root"/)
@@ -76,7 +81,8 @@ test("pages render one page title without eyebrow duplicates or the overview blo
   assert.doesNotMatch(shell + apps + styles, /eyebrow|dolphin-ornament|Keys and dumps/)
   assert.match(shell, /id="dashboard-title" className="page-title overview-title"/)
   assert.match(styles, /\.overview-title\s*\{[^}]*text-align:\s*center;/)
-  assert.match(shell, /<h1 className="page-title">NFC utilities<\/h1>/)
+  const markup = withEnglishMessages(() => renderToStaticMarkup(createElement(AppShell)))
+  assert.match(markup, /<h1 class="page-title">NFC utilities<\/h1>/)
   assert.match(styles, /\.apps-heading\s*\{[^}]*align-items:\s*flex-start;/)
 })
 
@@ -112,7 +118,7 @@ test("archive grid opens key details in a modal", async () => {
   const archive = await readFile(new URL("../src/ui/archive/archive-screen.tsx", import.meta.url), "utf8")
   assert.doesNotMatch(archive, /Select a key|KeyPickerDialog|pickerOpen/)
   assert.match(archive, /<Section[^>]*onSelect=\{setSelectedId\}/)
-  assert.match(archive, /<dialog[\s\S]*aria-label=\{selected \? `Details for \$\{selected\.name\}`/)
+  assert.match(archive, /<dialog[\s\S]*aria-label=\{selected \? i18nText\("archiveDetailsFor", selected\.name\)/)
   assert.match(archive, /if \(selected && !dialog\.open\) dialog\.showModal\(\)/)
   assert.match(archive, /<KeyDetail key=\{selected\.id\}[\s\S]*?onClose=\{\(\) => setSelectedId\(undefined\)\}/)
 })
