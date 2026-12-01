@@ -42,23 +42,28 @@ Mount results and errors appear as notifications.
 - Official firmware catalog installation from server or local `.tgz`, plus the official Flipper application catalog.
 
 The Apps page supports catalog search, categories, sorting, and installed-app
-management. Load the catalog once to grant its optional network permission;
-subsequent visits load it automatically. Connect a Flipper with an SD card to
-install apps, open them in Remote Control, uninstall them, or update compatible
-catalog apps individually or with **Update all**. Uninstall keeps app data.
-Only apps with an installation manifest (`.fim`) are listed; apps copied
-to the SD card without a manifest are not shown. Updates require known
-firmware target and API metadata; unavailable compatibility information is
-reported rather than treated as up to date. Update all continues after an
+management. Catalog access is a required host permission, normally granted
+during installation; if Chrome withholds it, the catalog flow can request it
+when needed. Subsequent visits load it automatically. Connect a Flipper with
+an SD card to install apps, open them in Remote Control, uninstall them, or
+update compatible catalog apps individually or with **Update all**. Uninstall
+keeps app data. Only apps with an installation manifest (`.fim`) are listed;
+apps copied to the SD card without a manifest are not shown. Updates require
+known firmware target and API metadata; unavailable compatibility information
+is reported rather than treated as up to date. Update all continues after an
 individual failure and reports the results.
 
-Firmware checks run automatically only after update-server permission has
-already been granted; otherwise use **Check for updates** to grant it. Stable
+Firmware checks run automatically when update-server permission is available;
+if Chrome has withheld it, use **Check for updates** to request it. Stable
 is selected by default. RC and Development are available under **Advanced
 options**, and are never selected automatically when Stable is unavailable.
 Local archives remain available without update-server access.
 
-Host permissions for update, app-catalog, IRDB, and MFKey endpoints are requested only when that feature is used. Hardware operations require a physical Flipper Zero and cannot be simulated by the unit tests.
+GitHub API, raw GitHub, app-catalog, and firmware-update hosts are required
+permissions; if Chrome withholds access, the related feature requests it when
+used. IRDB and CDN hosts remain optional and are requested only when needed.
+Hardware operations require a physical Flipper Zero and cannot be simulated by
+the unit tests.
 
 ## Current platform notes
 
@@ -98,4 +103,4 @@ Host permissions for update, app-catalog, IRDB, and MFKey endpoints are requeste
 
 ## Privacy
 
-FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Optional network permissions are limited to the official Flipper firmware, catalog, and remote-library endpoints.
+FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Required network permissions cover the GitHub API, raw GitHub, official Flipper catalog, and firmware-update hosts. IRDB and CDN access remain optional.

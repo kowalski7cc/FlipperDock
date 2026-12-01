@@ -14,13 +14,15 @@
     "contextMenus",
     "notifications"
   ],
-  "optional_host_permissions": [
-    "https://update.flipperzero.one/*",
-    "https://catalog.flipperzero.one/*",
-    "https://infrared.flipperzero.one/*",
-    "https://cdn.flipper.net/*",
+  "host_permissions": [
     "https://api.github.com/*",
-    "https://raw.githubusercontent.com/flipperdevices/*"
+    "https://catalog.flipperzero.one/*",
+    "https://update.flipperzero.one/*",
+    "https://infrared.flipperzero.one/*",
+    "https://cdn.flipper.net/*"
+  ],
+  "optional_host_permissions": [
+    "https://raw.githubusercontent.com/*"
   ],
   "content_security_policy": {
     "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"

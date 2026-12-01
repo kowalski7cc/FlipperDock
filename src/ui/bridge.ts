@@ -63,6 +63,9 @@ export class FlipperBridge {
   }
 
   async requireHostPermission(origin: string): Promise<void> {
+    const alreadyGranted = await chrome.permissions.contains({ origins: [origin] })
+    if (alreadyGranted) return
+
     const granted = await chrome.permissions.request({ origins: [origin] })
     if (!granted) {
       throw new FlipperError(

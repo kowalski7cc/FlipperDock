@@ -3,10 +3,49 @@ import test from "node:test"
 import { gzipSync } from "node:zlib"
 import { unpackGzipTar } from "../src/features/archive"
 import { compatibleFirmwareVersions, firmwareChannelStatus, firmwareStatus, getFirmwareChannels, type FirmwareChannel } from "../src/features/firmware"
-import type { FlipperBridge } from "../src/ui/bridge"
+import { FlipperBridge } from "../src/ui/bridge"
 import { parseInfraredFile, serializeInfraredFile } from "../src/tools/infrared"
 import { parseMfkeyLog, parseNfcText, validateNfcDump } from "../src/tools/nfc"
 import { parsePulseFile } from "../src/tools/pulse"
+
+test("host permissions are requested only when access is not already granted", async () => {
+  const chromeDescriptor = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  let granted = true
+  let requestGranted = true
+  let requests = 0
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: {
+      runtime: { onMessage: { addListener: () => undefined } },
+      permissions: {
+        contains: async () => granted,
+        request: async () => {
+          requests++
+          return requestGranted
+        }
+      }
+    }
+  })
+  try {
+    const bridge = new FlipperBridge()
+    await bridge.requireHostPermission("https://catalog.flipperzero.one/*")
+    assert.equal(requests, 0)
+
+    granted = false
+    await bridge.requireHostPermission("https://catalog.flipperzero.one/*")
+    assert.equal(requests, 1)
+
+    requestGranted = false
+    await assert.rejects(
+      bridge.requireHostPermission("https://catalog.flipperzero.one/*"),
+      /Access to https:\/\/catalog\.flipperzero\.one\/\* is required/
+    )
+    assert.equal(requests, 2)
+  } finally {
+    if (chromeDescriptor) Object.defineProperty(globalThis, "chrome", chromeDescriptor)
+    else Reflect.deleteProperty(globalThis, "chrome")
+  }
+})
 
 test("firmware channels select only explicitly requested compatible releases", () => {
   const channels: FirmwareChannel[] = [
