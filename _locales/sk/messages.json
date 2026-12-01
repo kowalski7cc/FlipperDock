@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "sk",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Prehľad"
+  },
+  "navArchive": {
+    "message": "Archív"
+  },
+  "navFiles": {
+    "message": "Súbory"
+  },
+  "navConsole": {
+    "message": "Konzola"
+  },
+  "navRemote": {
+    "message": "Diaľkové ovládanie"
+  },
+  "navNfc": {
+    "message": "Nástroje NFC"
+  },
+  "navPulse": {
+    "message": "Graf impulzov"
+  },
+  "navInfrared": {
+    "message": "Infračervené"
+  },
+  "navApps": {
+    "message": "Aplikácie"
+  },
+  "fileTypeFile": {
+    "message": "súbor"
+  },
+  "fileTypeDirectory": {
+    "message": "priečinok"
+  },
+  "fileOpenFolder": {
+    "message": "Otvoriť priečinok $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Stiahnuť $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Zdieľať $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Spustiť $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Premenovať $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Odstrániť $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Názov tlačidla $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Presunúť $NAME$ hore",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Presunúť $NAME$ dole",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Odstrániť $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Najprv pripojte Flipper Zero"
+  },
+  "activityError": {
+    "message": "Chyba: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Pripojené k $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "Chyba MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Nepodarilo sa zobraziť zoznam súborov v úložisku"
+  },
+  "filesConfirmDelete": {
+    "message": "Odstrániť $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Nový názov"
+  },
+  "filesReadFailed": {
+    "message": "Nepodarilo sa prečítať súbor $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Nahraný $COUNT$ súbor",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Nahraté súbory: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ súbor synchronizovaný do úložiska prehliadača",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Počet súborov synchronizovaných do úložiska prehliadača: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Vo vyrovnávacej pamäti nie sú žiadne súbory."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nVymazať vyrovnávaciu pamäť prehliadača?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Vyrovnávacia pamäť prehliadača bola vymazaná"
+  },
+  "filesMountFailed": {
+    "message": "Nepodarilo sa pripojiť úložisko Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Pre .$EXTENSION$ nie je dostupná žiadna vzdialená aplikácia",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "Súbor $FILE$ sa načítal v aplikácii $APP$. Na ovládanie použite zobrazenie diaľkového ovládania.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "K dispozícii je $COUNT$ záznam nonce.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "Počet dostupných záznamov nonce: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Nenašli sa žiadne platné záznamy CUID/nonce."
+  },
+  "nfcLogInstructions": {
+    "message": "Prečítajte protokol Flippera v súbore /ext/nfc/.mfkey32.log alebo ho importujte manuálne.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Najprv načítajte protokol nonce"
+  },
+  "nfcCracking": {
+    "message": "Prelamuje sa $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Obnovený kľúč ($COUNT$):\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Obnovené kľúče ($COUNT$):\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Nepodarilo sa obnoviť žiadne kľúče."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Obnovené kľúče sa pridali do používateľského slovníka Flippera"
+  },
+  "nfcDumpValid": {
+    "message": "Výpis NFC je platný"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Typ súboru musí byť „Flipper NFC device“.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Vo výpise chýba UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "Blok $BLOCK$ obsahuje neplatný hexadecimálny zápis.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Uložené $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ vzorka",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "Počet vzoriek: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ vzorka · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "Počet vzoriek: $COUNT$ · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Verziu firmvéru nemožno porovnať."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Je k dispozícii aktualizácia."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Nainštalovaný firmvér je novší než vybrané vydanie."
+  },
+  "firmwareUpToDate": {
+    "message": "Firmvér je aktuálny."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Nainštalovať zo súboru"
+  },
+  "firmwareReinstall": {
+    "message": "Preinštalovať firmvér"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Čaká sa na reštartovanie zariadenia Flipper."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Pripojte zariadenie Flipper, aby ste mohli nainštalovať firmvér."
+  },
+  "firmwareChecking": {
+    "message": "Kontrolujú sa aktualizácie…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Aktualizácie sa nepodarilo skontrolovať: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Skontrolujte, či je k dispozícii aktualizácia firmvéru."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Cieľové zariadenie nie je známe. Firmvér na diaľku nemožno vybrať."
+  },
+  "firmwareNoRelease": {
+    "message": "V tomto kanáli nie je k dispozícii kompatibilné vydanie."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Kontrola firmvéru zlyhala: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Oprávnenie na kontrolu firmvéru sa nepodarilo overiť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Vyberte balík firmvéru .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Firmvér sa nepodarilo skontrolovať"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Nie je k dispozícii žiadny kompatibilný súbor firmvéru"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Zastaviť prebiehajúcu operáciu Flippera a nainštalovať tento firmvér?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Pripojenie k zariadeniu Flipper sa zmenilo ešte pred začatím aktualizácie"
+  },
+  "firmwareStaging": {
+    "message": "Pripravuje sa aktualizácia…"
+  },
+  "firmwarePreparing": {
+    "message": "Pripravuje sa aktualizácia…"
+  },
+  "firmwareUpdating": {
+    "message": "Aktualizuje sa firmvér…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Aktualizuje sa firmvér… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Reštartuje sa do režimu aktualizácie…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Aktualizácia firmvéru sa spustila. FlipperDock sa po reštarte znova pripojí."
+  },
+  "firmwareStartedManual": {
+    "message": "Aktualizácia firmvéru sa spustila. Po reštarte sa pripojte znova manuálne."
+  },
+  "firmwareInstallFailed": {
+    "message": "Firmvér sa nepodarilo nainštalovať"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Na prístup k serveru firmvéru je potrebné povolenie"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Priečinok firmvéru vrátil stav $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Kontrolný súčet archívu firmvéru sa nezhoduje"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Cieľové zariadenie Flipper nie je známe"
+  },
+  "firmwareNoManifest": {
+    "message": "V archíve firmvéru chýba manifest aktualizácie"
+  },
+  "firmwareRejected": {
+    "message": "Zariadenie Flipper odmietlo aktualizáciu: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Sťahovanie firmvéru vrátilo stav $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Tento prehliadač nepodporuje archívy Gzip"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Nebezpečná cesta v archíve firmvéru: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Pripojenie zlyhalo"
+  },
+  "alertPlayed": {
+    "message": "Na zariadení Flipper sa prehral zvuk upozornenia"
+  },
+  "alertFailed": {
+    "message": "Zvuk upozornenia sa nepodarilo prehrať"
+  },
+  "detailsDevice": {
+    "message": "Zariadenie Flipper"
+  },
+  "detailsTransport": {
+    "message": "Typ pripojenia"
+  },
+  "detailsSerial": {
+    "message": "sériové"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Rádiový systém"
+  },
+  "detailsStorage": {
+    "message": "Úložisko"
+  },
+  "detailsPower": {
+    "message": "Napájanie"
+  },
+  "detailsOther": {
+    "message": "Ostatné"
+  },
+  "detailsProtobufVersion": {
+    "message": "Verzia Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Nastavenie sa nepodarilo uložiť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Nepodarilo sa nastaviť automatické opätovné pripojenie: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infračervené"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Odoslať"
+  },
+  "archiveSending": {
+    "message": "Odosielanie…"
+  },
+  "archiveEmulate": {
+    "message": "Emulovať"
+  },
+  "archiveEmulating": {
+    "message": "Emulácia…"
+  },
+  "archiveOpenRemote": {
+    "message": "Otvoriť diaľkové ovládanie"
+  },
+  "archiveRemoteOpen": {
+    "message": "Otvára sa diaľkové ovládanie…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Signál Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Karta NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Kľúč RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "Kľúč iButton"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ tlačidlo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "Počet tlačidiel: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ tlačidlo · rozloženie diaľkového ovládania",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "Počet tlačidiel: $COUNT$ · rozloženie diaľkového ovládania",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Odstrániť položku $NAME$ z obľúbených",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Pridať položku $NAME$ medzi obľúbené",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Všetky"
+  },
+  "archiveDeleted": {
+    "message": "Odstránené"
+  },
+  "archiveSyncProgress": {
+    "message": "Synchronizuje sa $CURRENT$ z $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Synchronizuje sa so zariadením Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · offline kópia",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Nepripojené"
+  },
+  "archiveSyncTitle": {
+    "message": "Synchronizovať kľúče so zariadením Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Pripojte Flipper a synchronizujte"
+  },
+  "archiveSyncing": {
+    "message": "Synchronizuje sa"
+  },
+  "archiveSync": {
+    "message": "Synchronizovať"
+  },
+  "archiveAllKeys": {
+    "message": "Všetky kľúče"
+  },
+  "archiveDeletedKeys": {
+    "message": "Odstránené kľúče"
+  },
+  "archiveDetailsFor": {
+    "message": "Podrobnosti o položke $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Podrobnosti o kľúči"
+  },
+  "archiveSearchEmpty": {
+    "message": "Vyhľadávaniu nezodpovedajú žiadne kľúče"
+  },
+  "archiveEmpty": {
+    "message": "Archív je prázdny"
+  },
+  "archiveConnect": {
+    "message": "Pripojiť Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Zatiaľ nemáte žiadne obľúbené položky"
+  },
+  "archiveNothingDeleted": {
+    "message": "Nič sa neodstránilo"
+  },
+  "archiveNoKeys": {
+    "message": "Zatiaľ tu nie sú žiadne kľúče"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Skúste iný názov, protokol alebo poznámku."
+  },
+  "archiveEmptyHint": {
+    "message": "Synchronizujte a preneste si uložené kľúče zo zariadenia Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Pripojte Flipper a stiahnite si uložené kľúče. V tomto prehliadači zostanú dostupné aj offline."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Ťuknutím na hviezdičku pri kľúči ho sem pridáte medzi obľúbené."
+  },
+  "archiveNoKeysHint": {
+    "message": "Kľúče uložené v zariadení Flipper sa tu zobrazia po synchronizácii."
+  },
+  "archiveDeviceBusy": {
+    "message": "Zariadenie Flipper práve vykonáva inú operáciu s archívom"
+  },
+  "archiveNeverSynced": {
+    "message": "Ešte nesynchronizované"
+  },
+  "archiveSyncedNow": {
+    "message": "Synchronizované práve teraz"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Synchronizované pred $COUNT$ min",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Synchronizované pred $COUNT$ h",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Synchronizované pred $COUNT$ d",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "Tlačidlo $NAME$ nie je v tomto diaľkovom ovládaní definované",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Zdieľanie nie je v tomto prehliadači dostupné. Kľúč sa namiesto toho stiahol."
+  },
+  "archiveShareCancelled": {
+    "message": "Zdieľanie bolo zrušené alebo nie je dostupný cieľ zdieľania."
+  },
+  "archiveShareFailed": {
+    "message": "Zdieľanie zlyhalo: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Kľúč sa stiahol."
+  },
+  "archiveDownloadFailed": {
+    "message": "Sťahovanie zlyhalo: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Odstrániť z obľúbených"
+  },
+  "archiveAddFavorite": {
+    "message": "Pridať medzi obľúbené"
+  },
+  "archiveRestoreKey": {
+    "message": "Obnoviť kľúč"
+  },
+  "archiveChangesSaved": {
+    "message": "Zmeny sa ukladajú tu a pri ďalšej synchronizácii sa načítajú znova."
+  },
+  "archiveConnectToSend": {
+    "message": "Ak chcete odoslať tento kľúč, pripojte Flipper."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Ak chcete emulovať tento kľúč, pripojte Flipper."
+  },
+  "archiveConnectedClose": {
+    "message": "Pripojené · Zavrieť"
+  },
+  "archiveStarting": {
+    "message": "Spúšťa sa…"
+  },
+  "archiveStopping": {
+    "message": "Zastavuje sa…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper je zaneprázdnený"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Frekvencia nie je povolená"
+  },
+  "archiveActionFailed": {
+    "message": "Operáciu sa nepodarilo dokončiť"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "V zariadení Flipper je spustená iná aplikácia. Zatvorte ju a skúste znova."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "V regióne vášho zariadenia Flipper nemožno vysielať na tejto frekvencii."
+  },
+  "archiveInvalidPath": {
+    "message": "Toto nie je cesta k archívu: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Kľúč sa nenašiel"
+  },
+  "archiveNameEmpty": {
+    "message": "Názov nesmie byť prázdny"
+  },
+  "archiveNameExists": {
+    "message": "Kľúč s názvom „$NAME$“ už existuje",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Infračervený súbor sa nedá prečítať"
+  },
+  "infraredEditHint": {
+    "message": "Premenujte, odstráňte alebo zmeňte poradie tlačidiel."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Blok $BLOCK$ musí obsahovať presne $COUNT$ bajt v hexadecimálnom zápise (napr. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Blok $BLOCK$ musí obsahovať presne $COUNT$ bajtov v hexadecimálnom zápise (napr. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Upraviť výpis $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "bloky"
+  },
+  "nfcRaw": {
+    "message": "surové"
+  },
+  "nfcSector": {
+    "message": "Sektor $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Blok $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Tlačidlo"
+  },
+  "infraredShutter": {
+    "message": "Spúšť"
+  },
+  "directionUp": {
+    "message": "Hore"
+  },
+  "directionDown": {
+    "message": "Dole"
+  },
+  "directionLeft": {
+    "message": "Vľavo"
+  },
+  "directionRight": {
+    "message": "Vpravo"
+  },
+  "infraredVolumeUp": {
+    "message": "Zvýšiť hlasitosť"
+  },
+  "infraredVolumeDown": {
+    "message": "Znížiť hlasitosť"
+  },
+  "infraredChannelUp": {
+    "message": "Nasledujúci kanál"
+  },
+  "infraredChannelDown": {
+    "message": "Predchádzajúci kanál"
+  },
+  "infraredVolumeShort": {
+    "message": "Hlas."
+  },
+  "infraredChannelShort": {
+    "message": "Kan."
+  },
+  "infraredPage": {
+    "message": "Strana $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Kategórie"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Chýba úroveň katalógu infračervených zariadení"
+  },
+  "infraredDiscardChanges": {
+    "message": "Zahodiť neuložené zmeny tohto diaľkového ovládania?"
+  },
+  "infraredBusy": {
+    "message": "Prebieha už iná infračervená operácia"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ tlačidlo · neuložené zmeny",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "Tlačidlá: $COUNT$ · neuložené zmeny",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Dokončiť úpravy"
+  },
+  "infraredEditingHint": {
+    "message": "Premenujte, odstráňte alebo presuňte tlačidlá. Zmeny zostanú lokálne, kým ich neuložíte."
+  },
+  "infraredSendHint": {
+    "message": "Vyberte tlačidlo, ktoré chcete odoslať zo zariadenia Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Ak chcete odosielať signály alebo uložiť toto diaľkové ovládanie, pripojte Flipper."
+  },
+  "infraredConnectFirst": {
+    "message": "Najprv pripojte Flipper"
+  },
+  "infraredSent": {
+    "message": "Odoslané: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Nahradiť súbor $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Uložené v zariadení Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Sťahovanie sa začalo."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Tento súbor infračerveného ovládania Flipper nepodporuje"
+  },
+  "infraredNoButtons": {
+    "message": "Tento infračervený súbor neobsahuje žiadne tlačidlá"
+  },
+  "infraredInvalidButton": {
+    "message": "Tento infračervený súbor obsahuje neplatné tlačidlo"
+  },
+  "pulseNoRawData": {
+    "message": "V tomto súbore sa nenašli žiadne vzorky RAW_Data",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas nie je podporovaný"
+  },
+  "infraredCatalogStatus": {
+    "message": "Katalóg infračervených zariadení vrátil stav $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Neplatná odpoveď katalógu infračervených zariadení"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Neplatný zoznam katalógu infračervených zariadení"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Neplatná položka katalógu infračervených zariadení"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Neplatný obsah infračerveného diaľkového ovládania"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Nedá sa zistiť verzia RPC zariadenia Flipper"
+  },
+  "infraredTemporaryExists": {
+    "message": "Dočasný infračervený súbor už existuje"
+  },
+  "infraredCloseFailed": {
+    "message": "Infračervené zariadenie sa nepodarilo zavrieť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Nepodarilo sa odstrániť $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protokol"
+  },
+  "fieldFrequency": {
+    "message": "Frekvencia"
+  },
+  "fieldPreset": {
+    "message": "Predvoľba"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Kľúč"
+  },
+  "fieldDuration": {
+    "message": "Trvanie"
+  },
+  "fieldKeyType": {
+    "message": "Typ kľúča"
+  },
+  "fieldData": {
+    "message": "Údaje"
+  },
+  "fieldDeviceType": {
+    "message": "Typ zariadenia"
+  },
+  "fieldMifareClassicType": {
+    "message": "Typ MIFARE Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Tlačidlá"
+  },
+  "fieldProtocols": {
+    "message": "Protokoly"
+  },
+  "deviceUnknown": {
+    "message": "Neznáme"
+  },
+  "deviceUnavailable": {
+    "message": "Nedostupné"
+  },
+  "deviceStorageUsed": {
+    "message": "Využité: $USED$ / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "je pripojené cez $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Neplatné údaje nonce pre MFKey"
+  },
+  "mfkeyNoKey": {
+    "message": "Nepodarilo sa obnoviť žiadny kľúč"
+  },
+  "mfkeyTimeout": {
+    "message": "Vypršal časový limit mfkey32"
+  },
+  "appsLoadCatalog": {
+    "message": "Načítať katalóg"
+  },
+  "appsRefresh": {
+    "message": "Obnoviť"
+  },
+  "appsUpdate": {
+    "message": "Aktualizovať"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Nepodarilo sa skontrolovať povolenie na prístup ku katalógu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Kontrola aktualizácií nie je dostupná: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Načítavajú sa nainštalované aplikácie…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Načítavajú sa nainštalované aplikácie… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Nainštalované aplikácie sa nepodarilo načítať: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Pripojenie zariadenia sa zmenilo"
+  },
+  "appsInstalling": {
+    "message": "Inštaluje sa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Inštalácia aplikácie $NAME$ je dokončená",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Inštalácia aplikácie $NAME$ je dokončená. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Inštalácia aplikácie $NAME$ zlyhala: $ERROR$. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Aktualizácia $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Aktualizácia aplikácie $NAME$ je dokončená",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Aktualizácia aplikácie $NAME$ je dokončená. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Aktualizácia aplikácie $NAME$ zlyhala: $ERROR$. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Odinštalúva sa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Odinštalovanie aplikácie $NAME$ je dokončené",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Odinštalovanie aplikácie $NAME$ je dokončené. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Odinštalovanie aplikácie $NAME$ zlyhalo: $ERROR$. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Obnovte zoznam nainštalovaných aplikácií."
+  },
+  "appsMayHaveChanged": {
+    "message": "Nainštalované aplikácie sa mohli zmeniť. Obnovte ich zoznam."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Kategória aplikácie nie je dostupná"
+  },
+  "appsUpdatingProgress": {
+    "message": "Aktualizuje sa $CURRENT$ z $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Aktualizovaná aplikácia: $UPDATED$ z $TOTAL$.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Aktualizované aplikácie: $UPDATED$ z $TOTAL$.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Aktualizovaná aplikácia: $UPDATED$ z $TOTAL$. Zlyhania: $FAILURES$. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Aktualizované aplikácie: $UPDATED$ z $TOTAL$. Zlyhania: $FAILURES$. Obnovte zoznam nainštalovaných aplikácií.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Neznáma kategória"
+  },
+  "appsLoadingCatalog": {
+    "message": "Načítava sa katalóg…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Ak chcete prehliadať aplikácie, načítajte oficiálny katalóg."
+  },
+  "appsConnectToView": {
+    "message": "Ak chcete zobraziť nainštalované aplikácie, pripojte Flipper Zero."
+  },
+  "appsLoadForUpdates": {
+    "message": "Ak chcete skontrolovať aktualizácie, načítajte katalóg."
+  },
+  "appsConfirmUninstall": {
+    "message": "Odinštalovať aplikáciu $NAME$? Jej údaje zostanú zachované.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Aplikáciu $NAME$ sa nepodarilo otvoriť: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Neplatná odpoveď katalógu aplikácií"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Neúplná odpoveď katalógu aplikácií"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Neočakávaný pôvod zdroja katalógu"
+  },
+  "catalogRequestFailed": {
+    "message": "Požiadavka na katalóg aplikácií zlyhala (stav $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Neplatný zoznam katalógu aplikácií"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Nie sú dostupné údaje o cieľovom firmvéri ani API zariadenia; aktualizácie nemožno skontrolovať"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Neplatná cesta v inštalačnom manifeste"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Na cestu $PATH$ odkazuje viacero manifestov",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Zostáva $COUNT$ aplikácia: pripojenie zariadenia sa zmenilo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Zostávajúce aplikácie: $COUNT$; pripojenie zariadenia sa zmenilo",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Neplatný názov súboru aplikácie"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Neplatná hodnota manifestu"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "V pripojenom zariadení chýbajú metadáta cieľa/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Neplatná inštalačná cesta"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Požiadavka na zostavenie aplikácie zlyhala (stav $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Zostavená aplikácia nie je platný binárny súbor FAP"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Požiadavka na ikonu aplikácie zlyhala (stav $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Inštaláciou by sa prepísala cesta $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Obnovenie cesty $PATH$ zlyhalo: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Vyčistenie cesty $PATH$ zlyhalo: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; obnova zlyhala: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Aplikácia sa nainštalovala, ale vyčistenie zálohy zlyhalo: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Neplatná cesta k nainštalovanej aplikácii"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Aplikácia bola odstránená, no jej manifest sa nepodarilo odstrániť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Otvoriť"
+  },
+  "appsInstall": {
+    "message": "Nainštalovať"
+  },
+  "appsAll": {
+    "message": "Všetky aplikácie"
+  },
+  "appsUpdateAll": {
+    "message": "Aktualizovať všetko ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Verzia $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Neznáma verzia"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · aktualizácie nie sú dostupné",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock pre Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Spravujte, skúmajte, aktualizujte a ovládajte svoj Flipper Zero v prehliadači Chrome a systéme ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Otvoriť FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Otvoriť diaľkové ovládanie v okne"
+  },
+  "menuOpenConsole": {
+    "message": "Otvoriť konzolu v okne"
+  },
+  "menuMountStorage": {
+    "message": "Pripojiť úložisko Flippera v aplikácii Súbory"
+  },
+  "menuWindowNotCreated": {
+    "message": "Prehliadaču Chrome sa nepodarilo vytvoriť okno"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Pred pripojením úložiska pripojte Flipper v aplikácii FlipperDock"
+  },
+  "menuMounted": {
+    "message": "Úložisko $STORAGE$ je pripojené v aplikácii Súbory v systéme ChromeOS",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Úložisko sa nepodarilo pripojiť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Okno sa nepodarilo otvoriť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Pripojiť"
+  },
+  "disconnect": {
+    "message": "Odpojiť"
+  },
+  "cancel": {
+    "message": "Zrušiť"
+  },
+  "connecting": {
+    "message": "Pripája sa…"
+  },
+  "disconnected": {
+    "message": "Odpojené"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Stav pripojenia nie je dostupný"
+  },
+  "connectionStatusFailed": {
+    "message": "Stav pripojenia sa nepodarilo zistiť: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Typ pripojenia"
+  },
+  "chooseDevice": {
+    "message": "Vybrať zariadenie"
+  },
+  "remoteControlTitle": {
+    "message": "Diaľkové ovládanie"
+  },
+  "deviceConsoleTitle": {
+    "message": "Konzola zariadenia"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Archív",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Hľadať kľúče",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Hľadať kľúče, poznámky a protokoly",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Kategórie kľúčov",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Kľúče",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Obľúbené",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Vymazať filtre",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Synchronizovať teraz",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Stránky diaľkového ovládania",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Obsahuje poznámku",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Zatiaľ nesynchronizované",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Zavrieť podrobnosti",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Názov kľúča",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Premenovať kľúč",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Tento kľúč je odstránený. Pri ďalšej synchronizácii sa odstráni aj zo zariadenia Flipper.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Podržte Flipper pri čítačke. Po dokončení ťuknite na tlačidlo Zastaviť.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Diaľkové ovládanie",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Otvára sa v zariadení Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Ak chcete použiť toto diaľkové ovládanie, pripojte Flipper.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Podrobnosti",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Kopírovať",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Poznámka",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Pridajte poznámku. Zostane uložená v tomto prehliadači.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Zrušiť",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Odstrániť kľúč",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Namiesto toho stiahnuť",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Zaznamenané údaje",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Zavrieť",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Upraviť výpis",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Zavrieť editor",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Surový výpis",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Ťuknutím na blok ho upravíte",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Vrátiť späť",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Zrušiť",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Uložiť zmeny",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Zrušiť",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Uložiť",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Upraviť tlačidlá",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Diaľkové ovládanie musí obsahovať aspoň jedno tlačidlo s jedinečným a neprázdnym názvom.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Doplnok pre Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Začnite pripojením zariadenia Flipper Zero cez USB alebo Bluetooth.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Otvoriť diaľkové ovládanie",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Ak chcete zobraziť obrazovku, pripojte Flipper.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Znova načítať obrazovku",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Prehrať upozornenie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Pripojiť v aplikácii Súbory",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Informácie o zariadení",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Rozšírené podrobnosti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmvér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Dátum zostavenia",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "Karta SD",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardvér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Rádio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Batéria",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Aktualizácia firmvéru",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Nenačítané",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Skontrolovať aktualizácie firmvéru.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Príprava…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Skontrolovať aktualizácie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Nainštalovať firmvér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Nainštalovať zo súboru",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Rozšírené možnosti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabilná (odporúčaná)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (predbežné vydanie)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Vývojová (nestabilná)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Skontrolovať lokálny balík",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Súbory Flippera",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Obnoviť",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Nadradený priečinok",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Synchronizovať priečinok lokálne",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Súbory vo vyrovnávacej pamäti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Pripojiť v aplikácii Súbory v systéme ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Aktuálna cesta v zariadení Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Názov",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Typ",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Veľkosť",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Akcie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Konzola zariadenia",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Terminál CLI zariadenia Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Kláves Tab sa odošle zariadeniu. Stlačením Shift+Tab presuniete fokus mimo terminálu.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Kopírovať výstup",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Celá obrazovka",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Diaľkové ovládanie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Klávesové ovládanie",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Obrazovka zariadenia Flipper v reálnom čase",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Smerové ovládacie prvky",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Hore",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Vľavo",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Vpravo",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Dole",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Späť",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Uložiť snímku obrazovky",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Odomknúť Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Znova pripojiť stream",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Šípky, Enter a Escape alebo Backspace · podržaním vykonáte dlhé stlačenie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Nástroje NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Prelomiť nonce MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Načítať zo zariadenia Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Obnoviť kľúče",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Nie je načítaný žiadny protokol nonce.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Upraviť výpis NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Overiť",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Uložiť do zariadenia Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emulovať",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Editor výpisov NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Graf impulzov",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Prispôsobiť",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Importujte súbor Sub-GHz RAW zo zariadenia Flipper a preskúmajte jeho sled impulzov.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Preskočiť na hlavný obsah",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Hlavné",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Aktivita",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Nastavenia",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Pracuje sa",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Zavrieť",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Vymazať",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Pokračovať v opakovaných pokusoch, aj keď sú okná FlipperDock zatvorené. Dostupnosť prehliadača a zariadenia môže opätovné pripojenie obmedziť.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Po pripojení zariadenia automaticky pripojiť uprednostňované úložisko.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Aplikácie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Zoznamy aplikácií",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Všetky aplikácie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Nainštalované",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Hľadať aplikácie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Zoradiť aplikácie",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Nové aktualizácie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Nové vydania",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Staršie aktualizácie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Staršie vydania",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Kategórie aplikácií",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Nenašli sa žiadne aplikácie.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Aktualizovať",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Otvoriť",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Odinštalovať",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Nenašli sa žiadne nainštalované aplikácie.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Načítať ďalšie",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Odstrániť",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Stiahnuť",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Zdieľať",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Spustiť",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Premenovať",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Odstrániť",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infračervené diaľkové ovládače",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Prehliadajte diaľkové ovládanie alebo otvorte vlastný súbor .ir.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Knižnica diaľkových ovládaní",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Späť",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Nájdite diaľkový ovládač v oficiálnom infračervenom katalógu Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Prehliadať knižnicu",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Filtrovať podľa názvu",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Načítava sa…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Skúsiť znova",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Nenašli sa žiadne zodpovedajúce položky.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Vaše diaľkové ovládanie",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Vyberte diaľkové ovládanie z knižnice alebo otvorte súbor .ir a zobrazte jeho tlačidlá.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Diaľkové ovládanie musí obsahovať aspoň jedno tlačidlo s jedinečným a neprázdnym názvom.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Uložiť do zariadenia Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Stiahnuť súbor .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Zdieľať",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Upraviť výpis",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Odstrániť",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Kľúče A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Prístupové bity",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Kanál aktualizácií",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Vydanie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Nahrať",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Importovať protokol",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Otvoriť výpis",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Otvoriť .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Automaticky znova pripájať zariadenia USB a Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Znova sa pripájať na pozadí",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Automaticky pripájať úložisko v systéme ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Otvoriť súbor .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Canvas obrazovky nie je dostupný",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Spúšťa sa prenos obrazovky…"
+  },
+  "screenConnectionClosed": {
+    "message": "Pripojenie obrazovky sa ukončilo"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Čaká sa na prvú snímku obrazovky…"
+  },
+  "screenNoFrame": {
+    "message": "Nepodarilo sa prijať snímku obrazovky."
+  },
+  "screenFullscreen": {
+    "message": "Celá obrazovka"
+  },
+  "screenExitFullscreen": {
+    "message": "Ukončiť režim celej obrazovky"
+  },
+  "remoteConnectionClosed": {
+    "message": "Pripojenie diaľkového ovládania sa ukončilo"
+  },
+  "remoteNoFrame": {
+    "message": "Nepodarilo sa prijať snímku obrazovky. Skúste znova spustiť prenos alebo skontrolujte pripojenie k zariadeniu Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Snímku obrazovky sa nepodarilo vytvoriť"
+  },
+  "screenInvalidFrame": {
+    "message": "Neplatná snímka obrazovky"
+  },
+  "screenInvalidFrameData": {
+    "message": "Neplatné údaje snímky obrazovky"
+  },
+  "screenInvalidOrientation": {
+    "message": "Neplatná orientácia obrazovky"
+  },
+  "consoleConnectUsb": {
+    "message": "Ak chcete použiť konzolu, pripojte Flipper cez USB."
+  },
+  "consoleOpening": {
+    "message": "Čaká sa na dokončenie prebiehajúcich operácií a otvorenie konzoly…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Pripojenie konzoly sa ukončilo"
+  },
+  "consoleActive": {
+    "message": "CLI je aktívne. Ostatné operácie so zariadením Flipper nebudú dostupné, kým neopustíte túto stránku."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Kým je aktívny režim celej obrazovky, nemožno opustiť diaľkové ovládanie."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Zachytávanie klávesu Escape nie je dostupné. Použite Backspace alebo tlačidlo Späť."
+  },
+  "screenEscapeInstructions": {
+    "message": "Podržaním klávesu Escape ukončíte režim celej obrazovky; dlhé stlačenie tlačidla Späť simulujete podržaním klávesu Backspace."
+  },
+  "screenEscapeFailed": {
+    "message": "Zachytenie klávesu Escape zlyhalo: $ERROR$. Použite Backspace alebo tlačidlo Späť.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Nepodarilo sa prejsť do režimu celej obrazovky: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Nepodarilo sa ukončiť režim celej obrazovky: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Hostiteľ pripojenia Flipper neodpovedá"
+  },
+  "bridgePermissionRequired": {
+    "message": "Na túto operáciu je potrebný prístup k pôvodu $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Rozhranie Web Serial nie je v tomto prehliadači dostupné"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Prehliadač Chrome si nezapamätal vybraný sériový port"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Párovanie cez sériový port bolo zrušené alebo zlyhalo: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Rozhranie Web Bluetooth nie je v tomto prehliadači dostupné"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "V dialógovom okne vyberte svoj Flipper. Nechajte ho aktívny a potvrďte rovnaký číselný kód v systéme ChromeOS aj na zariadení Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS pre toto zariadenie nesprístupnil server GATT"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Prebieha pripájanie. Potvrďte číselný kód zobrazený v systéme ChromeOS a na zariadení Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "zariadenie Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS nedokázal dokončiť bezpečné párovanie so zariadením $DEVICE$. Nechajte Flipper aktívny a potvrďte kód po zobrazení výzvy v ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Párovanie je dokončené. Pripája sa k službe RPC zariadenia Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Rozhrania pre zariadenia v prehliadači nie sú dostupné"
+  },
+  "hostConnectFirst": {
+    "message": "Najprv pripojte Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Pripojenie bolo zrušené"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Čaká sa na autorizované zariadenie Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Čaká sa na autorizované zariadenie Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Kým je konzola aktívna, zariadenie nie je dostupné"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Pred inštaláciou firmvéru zatvorte ostatné živé obrazovky"
+  },
+  "hostUpdateBusy": {
+    "message": "Aktualizácia firmvéru už prebieha"
+  },
+  "hostConsoleBusy": {
+    "message": "Konzolu už používa iná karta"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Služba Bluetooth zariadenia Flipper podporuje RPC, nie interaktívne CLI. Pripojte sa cez USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Zariadenie Flipper sa odpojilo počas čakania na RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Pred otvorením konzoly zastavte prenos obrazovky"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Zariadenie Flipper sa odpojilo"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Zariadenie Flipper sa odpojilo počas otvárania konzoly"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI sa nepodarilo otvoriť: $ERROR$; obnovenie RPC zlyhalo: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Neplatná snímka obrazovky zariadenia Flipper"
+  },
+  "hostCliNotActive": {
+    "message": "Relácia CLI nie je na tejto karte aktívna"
+  },
+  "hostInvalidCliInput": {
+    "message": "Neplatný vstup CLI"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Ak chcete používať funkcie RPC zariadenia Flipper, zatvorte konzolu"
+  },
+  "hostUnknownCommand": {
+    "message": "Neznámy príkaz zariadenia Flipper: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Počas aktualizácie firmvéru nie je prenos obrazovky dostupný"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Ak chcete použiť diaľkové ovládanie, zatvorte konzolu"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Hostiteľský proces Flipperu na pozadí neodpovedá. Znova načítajte rozšírenie a otvorte FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Ponuku rozšírenia sa nepodarilo zaregistrovať: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Nepodarilo sa automaticky pripojiť úložisko Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Chýba vlastník aktivity firmvéru"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Chýba vlastník aktivity"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Neplatná konfigurácia opätovného pripojenia"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Nastavenie automatického opätovného pripojenia musí byť logická hodnota"
+  },
+  "offscreenConsoleGone": {
+    "message": "Karta konzoly už nie je dostupná"
+  },
+  "offscreenRemoteGone": {
+    "message": "Karta diaľkového ovládania už nie je dostupná"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Nie je autorizované žiadne zariadenie Flipper cez Bluetooth. Najprv spárujte zariadenie v časti Pripojenie."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "toto zariadenie Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS nevytvoril zabezpečené párovanie so zariadením $DEVICE$. Web Bluetooth nedokáže zadať prístupový kľúč zariadenia Flipper. Otvorte nastavenia Bluetooth v systéme ChromeOS, v prípade potreby Flipper odstráňte, spustite párovanie zo zariadenia Flipper, potvrďte zobrazený PIN v nastaveniach ChromeOS a potom sa znova pripojte tu.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Spárované zariadenie neposkytuje sériovú službu Flipper. Odstráňte párovanie v systéme ChromeOS a znova spárujte Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Zariadenie Bluetooth nie je pripojené"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Zápis cez Bluetooth zlyhal"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Nie je autorizovaný žiadny sériový port Flipper. Pomocou možnosti Pripojiť udeľte prístup."
+  },
+  "serialOpenFailed": {
+    "message": "Sériový port Flipper sa nepodarilo otvoriť"
+  },
+  "serialNoStreams": {
+    "message": "Sériový port nemá čitateľný ani zapisovateľný prúd"
+  },
+  "serialNotOpen": {
+    "message": "Sériový port nie je otvorený"
+  },
+  "serialWriteFailed": {
+    "message": "Zápis na sériový port zlyhal"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Pripojenie aktivity zariadenia sa ukončilo"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Nie je dostupný žiadny koreňový priečinok úložiska Flipper, ktorý možno pripojiť"
+  },
+  "deviceInvalidInfo": {
+    "message": "Zariadenie Flipper nevrátilo použiteľné informácie o zariadení"
+  },
+  "deviceSdCard": {
+    "message": "Karta SD"
+  },
+  "deviceInternal": {
+    "message": "Interné"
+  },
+  "providerMountUnavailable": {
+    "message": "Pripájanie cez aplikáciu Súbory v systéme ChromeOS nie je na tejto platforme dostupné"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Pred pripojením úložiska pripojte Flipper"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Pripojenie k zariadeniu Flipper sa stratilo"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Zariadenie Flipper nepotvrdilo start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Klient RPC sa ukončil"
+  },
+  "rpcClientIsClosed": {
+    "message": "Klient RPC je zatvorený"
+  },
+  "rpcCommandTimeout": {
+    "message": "Prekročený časový limit RPC pre príkaz $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Relácia CLI je ukončená"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Hľadať v tomto zozname",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

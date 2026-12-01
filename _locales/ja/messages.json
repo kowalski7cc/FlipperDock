@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "ja",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "概要"
+  },
+  "navArchive": {
+    "message": "アーカイブ"
+  },
+  "navFiles": {
+    "message": "ファイル"
+  },
+  "navConsole": {
+    "message": "コンソール"
+  },
+  "navRemote": {
+    "message": "リモート操作"
+  },
+  "navNfc": {
+    "message": "NFCツール"
+  },
+  "navPulse": {
+    "message": "パルスプロッター"
+  },
+  "navInfrared": {
+    "message": "赤外線"
+  },
+  "navApps": {
+    "message": "アプリ"
+  },
+  "fileTypeFile": {
+    "message": "ファイル"
+  },
+  "fileTypeDirectory": {
+    "message": "フォルダー"
+  },
+  "fileOpenFolder": {
+    "message": "フォルダーを開く $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "$NAME$ をダウンロード",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "$NAME$ を共有",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "$NAME$ を実行",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "$NAME$ の名前を変更",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "$NAME$ を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "ボタン $NUMBER$ の名前",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "$NAME$ を上へ移動",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "$NAME$ を下へ移動",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "$NAME$ を削除",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "まず Flipper Zero を接続してください"
+  },
+  "activityError": {
+    "message": "エラー: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "$DEVICE$ に接続しました",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "ストレージの一覧を取得できません"
+  },
+  "filesConfirmDelete": {
+    "message": "$NAME$ を削除しますか？",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "新しい名前"
+  },
+  "filesReadFailed": {
+    "message": "$PATH$ を読み取れません",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "ファイルを $COUNT$ 件アップロードしました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "ファイルを $COUNT$ 件アップロードしました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "ファイルを $COUNT$ 件ブラウザーのストレージに同期しました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "ファイルを $COUNT$ 件ブラウザーのストレージに同期しました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "キャッシュされたファイルはありません。"
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nブラウザーのキャッシュを消去しますか？",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "ブラウザーのキャッシュを消去しました"
+  },
+  "filesMountFailed": {
+    "message": "Flipper のストレージをマウントできません"
+  },
+  "filesNoRemoteApp": {
+    "message": ".$EXTENSION$ に対応するリモートアプリはありません",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ を $APP$ に読み込みました。リモート操作ビューから操作してください。",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "nonce キャプチャが $COUNT$ 件準備できました。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "nonce キャプチャが $COUNT$ 件準備できました。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "有効な cuid/nonce レコードが見つかりません。"
+  },
+  "nfcLogInstructions": {
+    "message": "/ext/nfc/.mfkey32.log の Flipper ログを読み込むか、手動でインポートしてください。",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "まず nonce ログを読み込んでください"
+  },
+  "nfcCracking": {
+    "message": "$CURRENT$/$TOTAL$ を解析中…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "キーを $COUNT$ 個復元しました:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "キーを $COUNT$ 個復元しました:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "キーを復元できませんでした。"
+  },
+  "nfcDictionaryUpdated": {
+    "message": "復元したキーを Flipper のユーザー辞書に追加しました"
+  },
+  "nfcDumpValid": {
+    "message": "NFC ダンプは有効です"
+  },
+  "nfcInvalidFiletype": {
+    "message": "ファイル形式は「Flipper NFC device」である必要があります。",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "ダンプに UID がありません。"
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ に無効な16進数が含まれています。",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ を保存しました",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ サンプル",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ サンプル",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ サンプル · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ サンプル · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "ファームウェアのバージョンを比較できません。"
+  },
+  "firmwareUpdateAvailable": {
+    "message": "アップデートがあります。"
+  },
+  "firmwareInstalledNewer": {
+    "message": "インストール済みのファームウェアは、選択したリリースより新しいバージョンです。"
+  },
+  "firmwareUpToDate": {
+    "message": "ファームウェアは最新です。"
+  },
+  "firmwareInstallFromFile": {
+    "message": "ファイルからインストール"
+  },
+  "firmwareReinstall": {
+    "message": "ファームウェアを再インストール"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Flipper の再起動を待っています。"
+  },
+  "firmwareConnectToInstall": {
+    "message": "ファームウェアをインストールするには Flipper を接続してください。"
+  },
+  "firmwareChecking": {
+    "message": "アップデートを確認中…"
+  },
+  "firmwareCheckFailed": {
+    "message": "アップデートを確認できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "ファームウェアのアップデートを確認してください。"
+  },
+  "firmwareTargetUnknown": {
+    "message": "デバイスのターゲットが不明なため、リモートファームウェアを選択できません。"
+  },
+  "firmwareNoRelease": {
+    "message": "このチャンネルに対応するリリースはありません。"
+  },
+  "firmwareCheckLogFailed": {
+    "message": "ファームウェアの確認に失敗しました: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "ファームウェアのアクセス許可を確認できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": ".tgz ファームウェアバンドルを選択"
+  },
+  "firmwareInspectFailed": {
+    "message": "ファームウェアを検査できません"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "互換性のあるファームウェアファイルがありません"
+  },
+  "firmwareConfirmInstall": {
+    "message": "実行中の Flipper ワークフローを停止して、このファームウェアをインストールしますか？"
+  },
+  "firmwareConnectionChanged": {
+    "message": "アップデート開始前に Flipper の接続が切り替わりました"
+  },
+  "firmwareStaging": {
+    "message": "アップデートを準備中…"
+  },
+  "firmwarePreparing": {
+    "message": "アップデートを準備中…"
+  },
+  "firmwareUpdating": {
+    "message": "ファームウェアを更新中…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "ファームウェアを更新中… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "アップデートモードで再起動中…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "ファームウェアのアップデートを開始しました。再起動後に FlipperDock が再接続します。"
+  },
+  "firmwareStartedManual": {
+    "message": "ファームウェアのアップデートを開始しました。再起動後に手動で再接続してください。"
+  },
+  "firmwareInstallFailed": {
+    "message": "ファームウェアをインストールできません"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "ファームウェアサーバーへのアクセス許可が必要です"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "ファームウェアディレクトリからステータス $STATUS$ が返されました",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "ファームウェアアーカイブのチェックサムが一致しません"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipper のターゲットが不明です"
+  },
+  "firmwareNoManifest": {
+    "message": "ファームウェアアーカイブにアップデートマニフェストがありません"
+  },
+  "firmwareRejected": {
+    "message": "Flipper がアップデートを拒否しました: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "ファームウェアのダウンロードからステータス $STATUS$ が返されました",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "このブラウザーでは Gzip アーカイブをサポートしていません"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "ファームウェアアーカイブに安全でないパスがあります: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "接続に失敗しました"
+  },
+  "alertPlayed": {
+    "message": "Flipper でアラートを再生しました"
+  },
+  "alertFailed": {
+    "message": "アラートを再生できません"
+  },
+  "detailsDevice": {
+    "message": "Flipper デバイス"
+  },
+  "detailsTransport": {
+    "message": "接続方式"
+  },
+  "detailsSerial": {
+    "message": "シリアル"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "無線スタック"
+  },
+  "detailsStorage": {
+    "message": "ストレージ"
+  },
+  "detailsPower": {
+    "message": "電源"
+  },
+  "detailsOther": {
+    "message": "その他"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protocol Buffers のバージョン"
+  },
+  "settingsSaveFailed": {
+    "message": "設定を保存できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "自動再接続を初期化できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "赤外線"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "送信"
+  },
+  "archiveSending": {
+    "message": "送信中…"
+  },
+  "archiveEmulate": {
+    "message": "エミュレート"
+  },
+  "archiveEmulating": {
+    "message": "エミュレート中…"
+  },
+  "archiveOpenRemote": {
+    "message": "リモートを開く"
+  },
+  "archiveRemoteOpen": {
+    "message": "リモートを開いています…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz 信号"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC カード"
+  },
+  "archiveRfidKey": {
+    "message": "RFID キー"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton キー"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "ボタン $COUNT$ 個",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "ボタン $COUNT$ 個",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "ボタン $COUNT$ 個 · リモートのレイアウト",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "ボタン $COUNT$ 個 · リモートのレイアウト",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "$NAME$ をお気に入りから削除",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "$NAME$ をお気に入りに追加",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "すべて"
+  },
+  "archiveDeleted": {
+    "message": "削除済み"
+  },
+  "archiveSyncProgress": {
+    "message": "$TOTAL$ 件中 $CURRENT$ 件を同期中",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Flipper と同期中…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · オフラインコピー",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "未接続"
+  },
+  "archiveSyncTitle": {
+    "message": "Flipper とキーを同期"
+  },
+  "archiveConnectToSync": {
+    "message": "同期するには Flipper を接続してください"
+  },
+  "archiveSyncing": {
+    "message": "同期中"
+  },
+  "archiveSync": {
+    "message": "同期"
+  },
+  "archiveAllKeys": {
+    "message": "すべてのキー"
+  },
+  "archiveDeletedKeys": {
+    "message": "削除済みのキー"
+  },
+  "archiveDetailsFor": {
+    "message": "$NAME$ の詳細",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "キーの詳細"
+  },
+  "archiveSearchEmpty": {
+    "message": "検索条件に一致するキーはありません"
+  },
+  "archiveEmpty": {
+    "message": "アーカイブは空です"
+  },
+  "archiveConnect": {
+    "message": "Flipper を接続"
+  },
+  "archiveNoFavorites": {
+    "message": "お気に入りはまだありません"
+  },
+  "archiveNothingDeleted": {
+    "message": "削除された項目はありません"
+  },
+  "archiveNoKeys": {
+    "message": "キーはまだありません"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "別の名前、プロトコル、メモで検索してください。"
+  },
+  "archiveEmptyHint": {
+    "message": "Flipper と同期して、保存したキーを取り込みます。"
+  },
+  "archiveConnectHint": {
+    "message": "接続して保存済みのキーをダウンロードします。キーはオフラインでも表示できるよう、このブラウザーに保存されます。"
+  },
+  "archiveNoFavoritesHint": {
+    "message": "キーの星印をタップすると、ここにお気に入りとして登録できます。"
+  },
+  "archiveNoKeysHint": {
+    "message": "Flipper に保存したキーは、同期後にここに表示されます。"
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper は別のアーカイブ操作で使用中です"
+  },
+  "archiveNeverSynced": {
+    "message": "未同期"
+  },
+  "archiveSyncedNow": {
+    "message": "たった今同期"
+  },
+  "archiveSyncedMinutes": {
+    "message": "$COUNT$ 分前に同期",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "$COUNT$ 時間前に同期",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "$COUNT$ 日前に同期",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "このリモートには $NAME$ が定義されていません",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "このブラウザーでは共有できないため、キーをダウンロードしました。"
+  },
+  "archiveShareCancelled": {
+    "message": "共有がキャンセルされたか、共有先がありません。"
+  },
+  "archiveShareFailed": {
+    "message": "共有できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "キーをダウンロードしました。"
+  },
+  "archiveDownloadFailed": {
+    "message": "ダウンロードできません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "お気に入りから削除"
+  },
+  "archiveAddFavorite": {
+    "message": "お気に入りに追加"
+  },
+  "archiveRestoreKey": {
+    "message": "キーを復元"
+  },
+  "archiveChangesSaved": {
+    "message": "変更はここに保存され、次回の同期時にアップロードされます。"
+  },
+  "archiveConnectToSend": {
+    "message": "このキーを送信するには Flipper を接続してください。"
+  },
+  "archiveConnectToEmulate": {
+    "message": "このキーをエミュレートするには Flipper を接続してください。"
+  },
+  "archiveConnectedClose": {
+    "message": "接続済み · 閉じる"
+  },
+  "archiveStarting": {
+    "message": "開始中…"
+  },
+  "archiveStopping": {
+    "message": "停止中…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper は使用中です"
+  },
+  "archiveFrequencyDenied": {
+    "message": "許可されていない周波数です"
+  },
+  "archiveActionFailed": {
+    "message": "操作を完了できませんでした"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Flipper で別のアプリが実行中です。アプリを閉じて、もう一度お試しください。"
+  },
+  "archiveFrequencyForbidden": {
+    "message": "お使いの Flipper の地域設定では、この周波数を送信できません。"
+  },
+  "archiveInvalidPath": {
+    "message": "アーカイブのパスではありません: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "キーが見つかりません"
+  },
+  "archiveNameEmpty": {
+    "message": "名前を空にすることはできません"
+  },
+  "archiveNameExists": {
+    "message": "「$NAME$」という名前のキーはすでにあります",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "赤外線ファイルを読み取れません"
+  },
+  "infraredEditHint": {
+    "message": "ボタンの名前変更、削除、並べ替えができます。"
+  },
+  "nfcBlockLengthOne": {
+    "message": "ブロック $BLOCK$ は16進数のバイトをちょうど $COUNT$ 個指定する必要があります（例: $EXAMPLE$）。",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "ブロック $BLOCK$ は16進数のバイトをちょうど $COUNT$ 個指定する必要があります（例: $EXAMPLE$）。",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "$NAME$ のダンプを編集",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "ブロック"
+  },
+  "nfcRaw": {
+    "message": "生データ"
+  },
+  "nfcSector": {
+    "message": "セクター $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "ブロック $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "ボタン"
+  },
+  "infraredShutter": {
+    "message": "シャッター"
+  },
+  "directionUp": {
+    "message": "上"
+  },
+  "directionDown": {
+    "message": "下"
+  },
+  "directionLeft": {
+    "message": "左"
+  },
+  "directionRight": {
+    "message": "右"
+  },
+  "infraredVolumeUp": {
+    "message": "音量を上げる"
+  },
+  "infraredVolumeDown": {
+    "message": "音量を下げる"
+  },
+  "infraredChannelUp": {
+    "message": "チャンネルを上げる"
+  },
+  "infraredChannelDown": {
+    "message": "チャンネルを下げる"
+  },
+  "infraredVolumeShort": {
+    "message": "音量"
+  },
+  "infraredChannelShort": {
+    "message": "チャンネル"
+  },
+  "infraredPage": {
+    "message": "ページ $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "カテゴリ"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "赤外線カタログの階層がありません"
+  },
+  "infraredDiscardChanges": {
+    "message": "このリモートへの未保存の変更を破棄しますか？"
+  },
+  "infraredBusy": {
+    "message": "別の赤外線操作がすでに進行中です"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "ボタン $COUNT$ 個 · 未保存の変更",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "ボタン $COUNT$ 個 · 未保存の変更",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "編集を完了"
+  },
+  "infraredEditingHint": {
+    "message": "ボタンの名前変更、削除、移動ができます。変更は保存するまでこの端末にのみ保持されます。"
+  },
+  "infraredSendHint": {
+    "message": "ボタンを選択すると、Flipper から送信できます。"
+  },
+  "infraredConnectHint": {
+    "message": "信号を送信するかリモートを保存するには、Flipper を接続してください。"
+  },
+  "infraredConnectFirst": {
+    "message": "まず Flipper を接続してください"
+  },
+  "infraredSent": {
+    "message": "$NAME$ を送信しました。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "$PATH$ を置き換えますか？",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Flipper に保存しました。"
+  },
+  "infraredDownloadStarted": {
+    "message": "ダウンロードを開始しました。"
+  },
+  "infraredUnsupportedFile": {
+    "message": "Flipper の赤外線ファイルとしてサポートされていません"
+  },
+  "infraredNoButtons": {
+    "message": "この赤外線ファイルにはボタンがありません"
+  },
+  "infraredInvalidButton": {
+    "message": "この赤外線ファイルには無効なボタンが含まれています"
+  },
+  "pulseNoRawData": {
+    "message": "このファイルに RAW_Data サンプルがありません",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas はサポートされていません"
+  },
+  "infraredCatalogStatus": {
+    "message": "赤外線カタログからステータス $STATUS$ が返されました",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "赤外線カタログの応答が無効です"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "赤外線カタログのリストが無効です"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "赤外線カタログのエントリが無効です"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "赤外線リモートの内容が無効です"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Flipper の RPC バージョンを特定できません"
+  },
+  "infraredTemporaryExists": {
+    "message": "一時的な赤外線ファイルがすでに存在します"
+  },
+  "infraredCloseFailed": {
+    "message": "Infrared を閉じられませんでした: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "$PATH$ を削除できませんでした: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "プロトコル"
+  },
+  "fieldFrequency": {
+    "message": "周波数"
+  },
+  "fieldPreset": {
+    "message": "プリセット"
+  },
+  "fieldBit": {
+    "message": "ビット"
+  },
+  "fieldKey": {
+    "message": "キー"
+  },
+  "fieldDuration": {
+    "message": "継続時間"
+  },
+  "fieldKeyType": {
+    "message": "キーの種類"
+  },
+  "fieldData": {
+    "message": "データ"
+  },
+  "fieldDeviceType": {
+    "message": "デバイスの種類"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic の種類"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "ボタン"
+  },
+  "fieldProtocols": {
+    "message": "プロトコル"
+  },
+  "deviceUnknown": {
+    "message": "不明"
+  },
+  "deviceUnavailable": {
+    "message": "利用不可"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ 使用済み / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "$TRANSPORT$ 経由で接続されています。",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "MFKey の nonce データが無効です"
+  },
+  "mfkeyNoKey": {
+    "message": "キーを復元できませんでした"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 がタイムアウトしました"
+  },
+  "appsLoadCatalog": {
+    "message": "カタログを読み込む"
+  },
+  "appsRefresh": {
+    "message": "更新"
+  },
+  "appsUpdate": {
+    "message": "アップデート"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "カタログのアクセス許可を確認できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "アップデートを確認できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "インストール済みアプリを読み込み中…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "インストール済みアプリを読み込み中… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "インストール済みアプリを読み取れません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "デバイスの接続が切り替わりました"
+  },
+  "appsInstalling": {
+    "message": "$NAME$ をインストール中",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "$NAME$ のインストールが完了しました",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "$NAME$ のインストールが完了しました。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "$NAME$ のインストールに失敗しました: $ERROR$。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "$NAME$ をアップデート中",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "$NAME$ のアップデートが完了しました",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "$NAME$ のアップデートが完了しました。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "$NAME$ のアップデートに失敗しました: $ERROR$。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "$NAME$ をアンインストール中",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ のアンインストールが完了しました",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ のアンインストールが完了しました。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "$NAME$ のアンインストールに失敗しました: $ERROR$。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "一覧を照合するには、インストール済みアプリを更新してください。"
+  },
+  "appsMayHaveChanged": {
+    "message": "インストール済みアプリが変更された可能性があります。一覧を照合するには更新してください。"
+  },
+  "appsCategoryUnavailable": {
+    "message": "アプリのカテゴリを利用できません"
+  },
+  "appsUpdatingProgress": {
+    "message": "$TOTAL$ 件中 $CURRENT$ 件をアップデート中: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$TOTAL$ 個中 $UPDATED$ 個のアプリをアップデートしました。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$TOTAL$ 個中 $UPDATED$ 個のアプリをアップデートしました。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$TOTAL$ 個中 $UPDATED$ 個のアプリをアップデートしました。失敗: $FAILURES$。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$TOTAL$ 個中 $UPDATED$ 個のアプリをアップデートしました。失敗: $FAILURES$。一覧を照合するには、インストール済みアプリを更新してください。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "不明なカテゴリ"
+  },
+  "appsLoadingCatalog": {
+    "message": "カタログを読み込み中…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "公式カタログを読み込むと、アプリを閲覧できます。"
+  },
+  "appsConnectToView": {
+    "message": "インストール済みアプリを表示するには Flipper Zero を接続してください。"
+  },
+  "appsLoadForUpdates": {
+    "message": "アップデートを確認するには、カタログを読み込んでください。"
+  },
+  "appsConfirmUninstall": {
+    "message": "$NAME$ をアンインストールしますか？アプリのデータは保持されます。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "$NAME$ を開けません: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "アプリカタログの応答が無効です"
+  },
+  "catalogIncompleteResponse": {
+    "message": "アプリカタログの応答が不完全です"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "カタログアセットのオリジンが想定外です"
+  },
+  "catalogRequestFailed": {
+    "message": "アプリカタログのリクエストに失敗しました（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "アプリカタログのリストが無効です"
+  },
+  "catalogNoDeviceApi": {
+    "message": "デバイスのファームウェアターゲット/APIを利用できないため、アップデートを確認できません"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "インストールマニフェストのパスが無効です"
+  },
+  "catalogDuplicateManifest": {
+    "message": "複数のマニフェストが $PATH$ を参照しています",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "残り $COUNT$ 個のアプリ: デバイスの接続が切り替わりました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "残り $COUNT$ 個のアプリ: デバイスの接続が切り替わりました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "アプリのファイル名が無効です"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "マニフェストの値が無効です"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "接続されたデバイスにターゲット/APIのメタデータがありません"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "インストール先のパスが無効です"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "アプリのビルドリクエストに失敗しました（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "アプリのビルドが有効な FAP バイナリではありません"
+  },
+  "catalogIconRequestFailed": {
+    "message": "アプリのアイコンのリクエストに失敗しました（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "インストールすると $PATH$ が上書きされます",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "$PATH$ を復元できません: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "$PATH$ をクリーンアップできません: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$。復旧に失敗しました: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "アプリはインストールされましたが、バックアップをクリーンアップできませんでした: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "インストール済みアプリのパスが無効です"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "アプリは削除されましたが、マニフェストを削除できませんでした: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "開く"
+  },
+  "appsInstall": {
+    "message": "インストール"
+  },
+  "appsAll": {
+    "message": "すべてのアプリ"
+  },
+  "appsUpdateAll": {
+    "message": "すべてアップデート（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "バージョン $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "バージョン不明"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · アップデートを利用できません",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "Flipper Zero 用 FlipperDock"
+  },
+  "extensionDescription": {
+    "message": "Chrome と ChromeOS から Flipper Zero を管理、探索、アップデート、操作できます。"
+  },
+  "actionTitle": {
+    "message": "FlipperDock を開く"
+  },
+  "menuOpenRemote": {
+    "message": "リモート操作をウィンドウで開く"
+  },
+  "menuOpenConsole": {
+    "message": "コンソールをウィンドウで開く"
+  },
+  "menuMountStorage": {
+    "message": "Files に Flipper ストレージをマウント"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome がウィンドウを作成しませんでした"
+  },
+  "menuConnectBeforeMount": {
+    "message": "ストレージをマウントする前に FlipperDock で Flipper を接続してください"
+  },
+  "menuMounted": {
+    "message": "ChromeOS Files に $STORAGE$ をマウントしました",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "ストレージをマウントできません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "ウィンドウを開けません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "接続"
+  },
+  "disconnect": {
+    "message": "切断"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "connecting": {
+    "message": "接続中…"
+  },
+  "disconnected": {
+    "message": "切断済み"
+  },
+  "connectionStatusUnavailable": {
+    "message": "接続状態を確認できません"
+  },
+  "connectionStatusFailed": {
+    "message": "接続状態を取得できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "接続方式"
+  },
+  "chooseDevice": {
+    "message": "デバイスを選択"
+  },
+  "remoteControlTitle": {
+    "message": "リモート操作"
+  },
+  "deviceConsoleTitle": {
+    "message": "デバイスコンソール"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "アーカイブ",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "キーを検索",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "キー、メモ、プロトコルを検索",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "キーのカテゴリ",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "キー",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "お気に入り",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "フィルターをクリア",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "今すぐ同期",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "リモートのページ",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "メモあり",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "未同期",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "詳細を閉じる",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "キーの名前",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "キーの名前を変更",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "このキーは削除済みです。次回の同期時に Flipper から削除されます。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Flipper をリーダーに近づけてください。完了したら「停止」をタップします。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "リモート",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Flipper で開いています…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "このリモートを使用するには Flipper を接続してください。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "詳細",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "コピー",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "メモ",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "メモを追加します。このブラウザー内に保存されます。",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "キャンセル",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "キーを削除",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "代わりにダウンロード",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "記録したデータ",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "閉じる",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "ダンプを編集",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "エディターを閉じる",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Raw ダンプ",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "ブロックをタップして編集",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "元に戻す",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "キャンセル",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "変更を保存",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "キャンセル",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "保存",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "ボタンを編集",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "リモートには、名前が空でなく重複しないボタンが少なくとも1つ必要です。",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome コンパニオン",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "開始するには Flipper Zero を USB または Bluetooth で接続してください。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "リモート操作を開く",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Flipper の画面を表示するには接続してください。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "画面を再試行",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "アラートを再生",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Files にマウント",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "デバイス情報",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "詳細情報",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "ファームウェア",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "ビルド日",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD カード",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "ハードウェア",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "無線",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "バッテリー",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "ファームウェアのアップデート",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "未読み込み",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "ファームウェアのアップデートを確認してください。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "準備中…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "アップデートを確認",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "ファームウェアをインストール",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "ファイルからインストール",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "詳細オプション",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "安定版（推奨）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC（プレリリース）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "開発版（不安定）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "ローカルバンドルを検査",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper ファイル",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "更新",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "親フォルダー",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "フォルダーをローカルに同期",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "キャッシュ済みファイル",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "ChromeOS Files にマウント",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "現在の Flipper パス",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "名前",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "種類",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "サイズ",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "操作",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "デバイスコンソール",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI ターミナル",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab キーはデバイスに送信されます。ターミナルからフォーカスを移動するには Shift+Tab を押してください。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "出力をコピー",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "全画面表示",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "リモート操作",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "リモート操作のキーボード入力",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Flipper のライブ画面",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "方向キー",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "上",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "左",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "右",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "下",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "戻る",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "スクリーンショットを保存",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Flipper のロックを解除",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "ストリームを再試行",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "矢印キー、Enter、Escape または Backspace · 長押しすると長押し操作になります",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC ツール",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "MFKey32 nonce を解析",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Flipper から読み込む",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "キーを復元",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "nonce ログが読み込まれていません。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "NFC ダンプを編集",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "検証",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Flipper に保存",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "エミュレート",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC ダンプエディター",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "パルスプロッター",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "全体表示",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Flipper の Sub-GHz RAW ファイルをインポートして、パルス列を確認します。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "メインコンテンツへスキップ",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "メイン",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "アクティビティ",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "設定",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "処理中",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "閉じる",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "クリア",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "FlipperDock のウィンドウを閉じた後も再接続を試みる。ブラウザーやデバイスの状態によっては再接続できない場合があります。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "デバイス接続時に優先ストレージをマウントする。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "アプリ",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "アプリ一覧",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "すべてのアプリ",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "インストール済み",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "アプリを検索",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "アプリを並べ替え",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "新しいアップデート",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "新しいリリース",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "古いアップデート",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "古いリリース",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "アプリのカテゴリ",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "アプリが見つかりません。",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "アップデート",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "開く",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "アンインストール",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "インストール済みのアプリはありません。",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "さらに読み込む",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "削除",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "ダウンロード",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "共有",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "実行",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "名前を変更",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "削除",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "赤外線リモート",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "リモートを閲覧するか、お持ちの .ir ファイルを開いてください。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "リモートライブラリ",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "戻る",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "公式 Flipper 赤外線カタログからリモートを検索します。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "ライブラリを閲覧",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "名前で絞り込む",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "読み込み中…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "再試行",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "一致する項目がありません。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "自分のリモート",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "ライブラリからリモートを選ぶか、.ir ファイルを開くとボタンが表示されます。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "リモートには、名前が空でなく重複しないボタンが少なくとも1つ必要です。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Flipper に保存",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": ".ir をダウンロード",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "共有",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "ダンプを編集",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "削除",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": "キー A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": "アクセスビット",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": "UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "アップデートチャンネル",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "リリース",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "アップロード",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "ログをインポート",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "ダンプを開く",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": ".sub を開く",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": "USB および Bluetooth デバイスに自動的に再接続する",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": "バックグラウンドで再接続する",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "ChromeOS でストレージを自動的にマウントする",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": ".ir を開く",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "画面キャンバスを利用できません",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "画面ストリームを開始中…"
+  },
+  "screenConnectionClosed": {
+    "message": "画面接続が終了しました"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "最初の画面フレームを待っています…"
+  },
+  "screenNoFrame": {
+    "message": "画面フレームを受信できませんでした。"
+  },
+  "screenFullscreen": {
+    "message": "全画面表示"
+  },
+  "screenExitFullscreen": {
+    "message": "全画面表示を終了"
+  },
+  "remoteConnectionClosed": {
+    "message": "リモート接続が終了しました"
+  },
+  "remoteNoFrame": {
+    "message": "画面フレームを受信できませんでした。ストリームを再試行するか、Flipper の接続を確認してください。"
+  },
+  "screenScreenshotFailed": {
+    "message": "スクリーンショットを作成できません"
+  },
+  "screenInvalidFrame": {
+    "message": "画面フレームが無効です"
+  },
+  "screenInvalidFrameData": {
+    "message": "画面フレームのデータが無効です"
+  },
+  "screenInvalidOrientation": {
+    "message": "画面の向きが無効です"
+  },
+  "consoleConnectUsb": {
+    "message": "コンソールを使用するには Flipper を USB で接続してください。"
+  },
+  "consoleOpening": {
+    "message": "実行中の操作が完了するのを待ち、コンソールを開いています…"
+  },
+  "consoleConnectionClosed": {
+    "message": "コンソール接続が終了しました"
+  },
+  "consoleActive": {
+    "message": "CLI はアクティブです。このページを離れるまで、ほかの Flipper 操作は利用できません。"
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "全画面表示中はリモートを終了できません。"
+  },
+  "screenEscapeUnavailable": {
+    "message": "Escape キーをキャプチャできません。Backspace または「戻る」ボタンを使用してください。"
+  },
+  "screenEscapeInstructions": {
+    "message": "Escape を長押しすると全画面表示を終了します。Backspace を長押しすると「戻る」を長押しした操作になります。"
+  },
+  "screenEscapeFailed": {
+    "message": "Escape キーのキャプチャに失敗しました: $ERROR$。Backspace または「戻る」ボタンを使用してください。",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "全画面表示にできません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "全画面表示を終了できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flipper 接続ホストから応答がありません"
+  },
+  "bridgePermissionRequired": {
+    "message": "この操作には $ORIGIN$ へのアクセス許可が必要です",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "このブラウザーでは Web Serial を利用できません"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "選択したシリアルポートが Chrome に保持されませんでした"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "シリアルのペア設定がキャンセルされたか失敗しました: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "このブラウザーでは Web Bluetooth を利用できません"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "選択画面で Flipper を選択してください。スリープさせず、ChromeOS と Flipper の両方に表示される同じ数字コードを確認してください。"
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS がこのデバイスの GATT サーバーを公開しませんでした"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "接続中です。ChromeOS と Flipper に表示された数字コードを確認してください。"
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS が $DEVICE$ とのセキュアなペア設定を完了できませんでした。Flipper をスリープさせず、ChromeOS のプロンプトが表示されたら数字コードを確認してください。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "ペア設定が完了しました。Flipper RPC サービスに接続しています。"
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "ブラウザーのデバイス API を利用できません"
+  },
+  "hostConnectFirst": {
+    "message": "まず Flipper に接続してください"
+  },
+  "hostConnectionCancelled": {
+    "message": "接続がキャンセルされました"
+  },
+  "hostWaitingForFlipper": {
+    "message": "認証済みの Flipper を待っています…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "認証済みの Flipper を待っています… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "コンソールがアクティブな間はデバイスを利用できません"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "ファームウェアをインストールする前に、ほかのライブ画面を閉じてください"
+  },
+  "hostUpdateBusy": {
+    "message": "ファームウェアのアップデートがすでに進行中です"
+  },
+  "hostConsoleBusy": {
+    "message": "別のタブでコンソールを使用中です"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flipper の Bluetooth サービスは RPC に対応していますが、対話型 CLI には対応していません。USB で接続してください。"
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "RPC を待機中に Flipper の接続が切れました"
+  },
+  "hostStopScreenForConsole": {
+    "message": "コンソールを開く前に画面ストリームを停止してください"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper の接続が切れました"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "コンソールを開いている間に Flipper の接続が切れました"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI を開けません: $ERROR$。RPC の復旧に失敗しました: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Flipper の画面フレームが無効です"
+  },
+  "hostCliNotActive": {
+    "message": "このタブで CLI セッションがアクティブではありません"
+  },
+  "hostInvalidCliInput": {
+    "message": "CLI 入力が無効です"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Flipper RPC 機能を使用するにはコンソールを閉じてください"
+  },
+  "hostUnknownCommand": {
+    "message": "不明な Flipper コマンド: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "ファームウェアのアップデート中は画面ストリーミングを利用できません"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "リモートを使用するにはコンソールを閉じてください"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flipper のオフスクリーンホストから応答がありません。拡張機能を再読み込みして FlipperDock を開き直してください。"
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "拡張機能メニューを登録できません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flipper ストレージを自動的にマウントできません: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "ファームウェアアクティビティの所有者がありません"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "アクティビティの所有者がありません"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "再接続設定が無効です"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "自動再接続の設定はブール値である必要があります"
+  },
+  "offscreenConsoleGone": {
+    "message": "コンソールのタブは利用できなくなりました"
+  },
+  "offscreenRemoteGone": {
+    "message": "リモートのタブは利用できなくなりました"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "認証済みの Flipper Bluetooth デバイスがありません。先に「接続」から Bluetooth をペア設定してください。"
+  },
+  "bluetoothDefaultDevice": {
+    "message": "この Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS が $DEVICE$ とのセキュアなペア設定を確立できませんでした。Web Bluetooth から Flipper のパスキーを入力することはできません。ChromeOS の Bluetooth 設定を開き、必要であればこの Flipper の登録を解除してください。次に Flipper からペア設定を開始し、ChromeOS の設定に表示される PIN を確認してから、ここでもう一度接続してください。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "ペア設定されたデバイスに Flipper シリアルサービスがありません。ChromeOS でペア設定を解除し、Flipper Zero として再度ペア設定してください。"
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth デバイスが接続されていません"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Bluetooth への書き込みに失敗しました"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "認証済みの Flipper シリアルポートがありません。「接続」からアクセスを許可してください。"
+  },
+  "serialOpenFailed": {
+    "message": "Flipper シリアルポートを開けません"
+  },
+  "serialNoStreams": {
+    "message": "シリアルポートに読み取り可能または書き込み可能なストリームがありません"
+  },
+  "serialNotOpen": {
+    "message": "シリアルポートが開いていません"
+  },
+  "serialWriteFailed": {
+    "message": "シリアルへの書き込みに失敗しました"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "デバイスアクティビティの接続が終了しました"
+  },
+  "deviceNoMountableRoot": {
+    "message": "マウント可能な Flipper ストレージのルートがありません"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper から有効なデバイス情報が返されませんでした"
+  },
+  "deviceSdCard": {
+    "message": "SD カード"
+  },
+  "deviceInternal": {
+    "message": "内部ストレージ"
+  },
+  "providerMountUnavailable": {
+    "message": "このプラットフォームでは ChromeOS Files へのマウントを利用できません"
+  },
+  "providerConnectBeforeMount": {
+    "message": "ストレージをマウントする前に Flipper を接続してください"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper との接続が失われました"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper が start_rpc_session を確認しませんでした",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC クライアントが終了しました"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC クライアントは終了しています"
+  },
+  "rpcCommandTimeout": {
+    "message": "コマンド $ID$ の RPC がタイムアウトしました",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI セッションが終了しました"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "この一覧を検索",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

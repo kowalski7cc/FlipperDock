@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "ko",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "개요"
+  },
+  "navArchive": {
+    "message": "보관함"
+  },
+  "navFiles": {
+    "message": "파일"
+  },
+  "navConsole": {
+    "message": "콘솔"
+  },
+  "navRemote": {
+    "message": "리모컨"
+  },
+  "navNfc": {
+    "message": "NFC 도구"
+  },
+  "navPulse": {
+    "message": "펄스 플로터"
+  },
+  "navInfrared": {
+    "message": "적외선"
+  },
+  "navApps": {
+    "message": "앱"
+  },
+  "fileTypeFile": {
+    "message": "파일"
+  },
+  "fileTypeDirectory": {
+    "message": "폴더"
+  },
+  "fileOpenFolder": {
+    "message": "$NAME$ 폴더 열기",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "$NAME$ 다운로드",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "$NAME$ 공유",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "$NAME$ 실행",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "$NAME$ 이름 바꾸기",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "$NAME$ 삭제",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "버튼 $NUMBER$의 이름",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "$NAME$ 위로 이동",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "$NAME$ 아래로 이동",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "$NAME$ 삭제",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "먼저 Flipper Zero를 연결하세요"
+  },
+  "activityError": {
+    "message": "오류: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "$DEVICE$에 연결됨",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "저장소 목록을 불러올 수 없습니다"
+  },
+  "filesConfirmDelete": {
+    "message": "$NAME$을(를) 삭제할까요?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "새 이름"
+  },
+  "filesReadFailed": {
+    "message": "$PATH$을(를) 읽을 수 없습니다",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "파일 $COUNT$개 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "파일 $COUNT$개 업로드됨",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "파일 $COUNT$개를 브라우저 저장소에 동기화함",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "파일 $COUNT$개를 브라우저 저장소에 동기화함",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "캐시된 파일이 없습니다."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\n브라우저 캐시를 비울까요?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "브라우저 캐시를 비웠습니다"
+  },
+  "filesMountFailed": {
+    "message": "Flipper 저장소를 마운트할 수 없습니다"
+  },
+  "filesNoRemoteApp": {
+    "message": ".$EXTENSION$ 파일을 열 수 있는 원격 앱이 없습니다",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$을(를) $APP$에 불러왔습니다. 원격 제어 화면에서 조작하세요.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "논스 캡처 $COUNT$개를 사용할 수 있습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "논스 캡처 $COUNT$개를 사용할 수 있습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "유효한 cuid/nonce 레코드를 찾을 수 없습니다."
+  },
+  "nfcLogInstructions": {
+    "message": "Flipper 로그(/ext/nfc/.mfkey32.log)를 읽거나 직접 가져오세요.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "먼저 논스 로그를 불러오세요"
+  },
+  "nfcCracking": {
+    "message": "크래킹 중 $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "키 $COUNT$개를 복구했습니다:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "키 $COUNT$개를 복구했습니다:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "복구된 키가 없습니다."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "복구한 키를 Flipper 사용자 사전에 추가했습니다"
+  },
+  "nfcDumpValid": {
+    "message": "NFC 덤프가 유효합니다"
+  },
+  "nfcInvalidFiletype": {
+    "message": "파일 형식은 'Flipper NFC device'여야 합니다.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "덤프에 UID가 없습니다."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$에 잘못된 16진수 값이 있습니다.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ 저장됨",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "샘플 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "샘플 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "샘플 $COUNT$개 · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "샘플 $COUNT$개 · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "펌웨어 버전을 비교할 수 없습니다."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "업데이트를 사용할 수 있습니다."
+  },
+  "firmwareInstalledNewer": {
+    "message": "설치된 펌웨어가 선택한 릴리스보다 최신입니다."
+  },
+  "firmwareUpToDate": {
+    "message": "펌웨어가 최신 버전입니다."
+  },
+  "firmwareInstallFromFile": {
+    "message": "파일에서 설치"
+  },
+  "firmwareReinstall": {
+    "message": "펌웨어 다시 설치"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Flipper가 다시 시작되기를 기다리는 중입니다."
+  },
+  "firmwareConnectToInstall": {
+    "message": "펌웨어를 설치하려면 Flipper를 연결하세요."
+  },
+  "firmwareChecking": {
+    "message": "업데이트 확인 중…"
+  },
+  "firmwareCheckFailed": {
+    "message": "업데이트를 확인할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "펌웨어 업데이트를 확인합니다."
+  },
+  "firmwareTargetUnknown": {
+    "message": "장치 대상을 알 수 없습니다. 원격 펌웨어를 선택할 수 없습니다."
+  },
+  "firmwareNoRelease": {
+    "message": "이 채널에 호환되는 릴리스가 없습니다."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "펌웨어 확인 실패: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "펌웨어 권한을 확인할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": ".tgz 펌웨어 번들을 선택하세요"
+  },
+  "firmwareInspectFailed": {
+    "message": "펌웨어를 검사할 수 없습니다"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "호환되는 펌웨어 파일이 없습니다"
+  },
+  "firmwareConfirmInstall": {
+    "message": "진행 중인 Flipper 작업을 중지하고 이 펌웨어를 설치할까요?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "업데이트를 시작하기 전에 Flipper 연결이 변경되었습니다"
+  },
+  "firmwareStaging": {
+    "message": "업데이트 준비 중…"
+  },
+  "firmwarePreparing": {
+    "message": "업데이트 준비 중…"
+  },
+  "firmwareUpdating": {
+    "message": "펌웨어 업데이트 중…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "펌웨어 업데이트 중… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "업데이트 모드로 다시 시작 중…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "펌웨어 업데이트가 시작되었습니다. 재부팅 후 FlipperDock이 다시 연결합니다."
+  },
+  "firmwareStartedManual": {
+    "message": "펌웨어 업데이트가 시작되었습니다. 재부팅 후 수동으로 다시 연결하세요."
+  },
+  "firmwareInstallFailed": {
+    "message": "펌웨어를 설치할 수 없습니다"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "펌웨어 서버에 액세스할 권한이 필요합니다"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "펌웨어 디렉터리에서 상태 코드 $STATUS$을(를) 반환했습니다",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "펌웨어 아카이브 체크섬이 일치하지 않습니다"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipper 대상을 알 수 없습니다"
+  },
+  "firmwareNoManifest": {
+    "message": "펌웨어 아카이브에 업데이트 매니페스트가 없습니다"
+  },
+  "firmwareRejected": {
+    "message": "Flipper가 업데이트를 거부했습니다: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "펌웨어 다운로드에서 상태 코드 $STATUS$을(를) 반환했습니다",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "이 브라우저는 Gzip 아카이브를 지원하지 않습니다"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "펌웨어 아카이브에 안전하지 않은 경로가 있습니다: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "연결 실패"
+  },
+  "alertPlayed": {
+    "message": "Flipper에서 알림을 재생했습니다"
+  },
+  "alertFailed": {
+    "message": "알림을 재생할 수 없습니다"
+  },
+  "detailsDevice": {
+    "message": "Flipper 장치"
+  },
+  "detailsTransport": {
+    "message": "전송 방식"
+  },
+  "detailsSerial": {
+    "message": "시리얼"
+  },
+  "detailsBluetooth": {
+    "message": "블루투스"
+  },
+  "detailsRadio": {
+    "message": "무선 스택"
+  },
+  "detailsStorage": {
+    "message": "저장소"
+  },
+  "detailsPower": {
+    "message": "전원"
+  },
+  "detailsOther": {
+    "message": "기타"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf 버전"
+  },
+  "settingsSaveFailed": {
+    "message": "설정을 저장할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "자동 재연결을 초기화할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "적외선"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "전송"
+  },
+  "archiveSending": {
+    "message": "전송 중…"
+  },
+  "archiveEmulate": {
+    "message": "에뮬레이션"
+  },
+  "archiveEmulating": {
+    "message": "에뮬레이션 중…"
+  },
+  "archiveOpenRemote": {
+    "message": "리모컨 열기"
+  },
+  "archiveRemoteOpen": {
+    "message": "리모컨 여는 중…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz 신호"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC 카드"
+  },
+  "archiveRfidKey": {
+    "message": "RFID 키"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton 키"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "버튼 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "버튼 $COUNT$개",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "버튼 $COUNT$개 · 리모컨 레이아웃",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "버튼 $COUNT$개 · 리모컨 레이아웃",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "$NAME$을(를) 즐겨찾기에서 제거",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "$NAME$을(를) 즐겨찾기에 추가",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "전체"
+  },
+  "archiveDeleted": {
+    "message": "삭제됨"
+  },
+  "archiveSyncProgress": {
+    "message": "$TOTAL$개 중 $CURRENT$개 동기화 중",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Flipper와 동기화 중…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · 오프라인 사본",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "연결되지 않음"
+  },
+  "archiveSyncTitle": {
+    "message": "Flipper와 키 동기화"
+  },
+  "archiveConnectToSync": {
+    "message": "동기화하려면 Flipper를 연결하세요"
+  },
+  "archiveSyncing": {
+    "message": "동기화 중"
+  },
+  "archiveSync": {
+    "message": "동기화"
+  },
+  "archiveAllKeys": {
+    "message": "모든 키"
+  },
+  "archiveDeletedKeys": {
+    "message": "삭제된 키"
+  },
+  "archiveDetailsFor": {
+    "message": "$NAME$ 세부 정보",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "키 세부 정보"
+  },
+  "archiveSearchEmpty": {
+    "message": "검색과 일치하는 키가 없습니다"
+  },
+  "archiveEmpty": {
+    "message": "보관함이 비어 있습니다"
+  },
+  "archiveConnect": {
+    "message": "Flipper 연결"
+  },
+  "archiveNoFavorites": {
+    "message": "즐겨찾기가 없습니다"
+  },
+  "archiveNothingDeleted": {
+    "message": "삭제된 항목이 없습니다"
+  },
+  "archiveNoKeys": {
+    "message": "아직 키가 없습니다"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "다른 이름, 프로토콜 또는 메모로 검색해 보세요."
+  },
+  "archiveEmptyHint": {
+    "message": "동기화하면 Flipper에 저장된 키를 가져옵니다."
+  },
+  "archiveConnectHint": {
+    "message": "저장된 키를 다운로드하려면 연결하세요. 키는 오프라인에서도 볼 수 있도록 이 브라우저에 보관됩니다."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "키의 별표를 눌러 여기에 고정하세요."
+  },
+  "archiveNoKeysHint": {
+    "message": "Flipper에 저장한 키는 동기화 후 여기에 표시됩니다."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper에서 다른 보관함 작업이 진행 중입니다"
+  },
+  "archiveNeverSynced": {
+    "message": "동기화한 적 없음"
+  },
+  "archiveSyncedNow": {
+    "message": "방금 동기화함"
+  },
+  "archiveSyncedMinutes": {
+    "message": "$COUNT$분 전에 동기화함",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "$COUNT$시간 전에 동기화함",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "$COUNT$일 전에 동기화함",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "이 리모컨에는 $NAME$이(가) 정의되어 있지 않습니다",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "이 브라우저에서는 공유할 수 없어 키를 대신 다운로드했습니다."
+  },
+  "archiveShareCancelled": {
+    "message": "공유가 취소되었거나 공유할 대상이 없습니다."
+  },
+  "archiveShareFailed": {
+    "message": "공유할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "키를 다운로드했습니다."
+  },
+  "archiveDownloadFailed": {
+    "message": "다운로드할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "즐겨찾기에서 제거"
+  },
+  "archiveAddFavorite": {
+    "message": "즐겨찾기에 추가"
+  },
+  "archiveRestoreKey": {
+    "message": "키 복원"
+  },
+  "archiveChangesSaved": {
+    "message": "변경 사항이 여기에 저장되며 다음 동기화 때 업로드됩니다."
+  },
+  "archiveConnectToSend": {
+    "message": "이 키를 전송하려면 Flipper를 연결하세요."
+  },
+  "archiveConnectToEmulate": {
+    "message": "이 키를 에뮬레이션하려면 Flipper를 연결하세요."
+  },
+  "archiveConnectedClose": {
+    "message": "연결됨 · 닫기"
+  },
+  "archiveStarting": {
+    "message": "시작 중…"
+  },
+  "archiveStopping": {
+    "message": "중지 중…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper 사용 중"
+  },
+  "archiveFrequencyDenied": {
+    "message": "허용되지 않는 주파수"
+  },
+  "archiveActionFailed": {
+    "message": "작업을 완료하지 못했습니다"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Flipper에서 다른 앱이 실행 중입니다. 앱을 닫고 다시 시도하세요."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "이 주파수는 현재 지역에서 Flipper로 송신할 수 없습니다."
+  },
+  "archiveInvalidPath": {
+    "message": "보관함 경로가 아닙니다: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "키를 찾을 수 없습니다"
+  },
+  "archiveNameEmpty": {
+    "message": "이름을 입력해야 합니다"
+  },
+  "archiveNameExists": {
+    "message": "\"$NAME$\" 이름의 키가 이미 있습니다",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "읽을 수 없는 적외선 파일"
+  },
+  "infraredEditHint": {
+    "message": "버튼 이름을 바꾸거나 삭제하거나 순서를 변경하세요."
+  },
+  "nfcBlockLengthOne": {
+    "message": "$BLOCK$에는 16진수 바이트가 정확히 $COUNT$개 있어야 합니다(예: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "$BLOCK$에는 16진수 바이트가 정확히 $COUNT$개 있어야 합니다(예: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "$NAME$ 덤프 편집",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "블록"
+  },
+  "nfcRaw": {
+    "message": "원시 데이터"
+  },
+  "nfcSector": {
+    "message": "섹터 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "블록 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "버튼"
+  },
+  "infraredShutter": {
+    "message": "셔터"
+  },
+  "directionUp": {
+    "message": "위"
+  },
+  "directionDown": {
+    "message": "아래"
+  },
+  "directionLeft": {
+    "message": "왼쪽"
+  },
+  "directionRight": {
+    "message": "오른쪽"
+  },
+  "infraredVolumeUp": {
+    "message": "볼륨 높이기"
+  },
+  "infraredVolumeDown": {
+    "message": "볼륨 낮추기"
+  },
+  "infraredChannelUp": {
+    "message": "채널 올리기"
+  },
+  "infraredChannelDown": {
+    "message": "채널 내리기"
+  },
+  "infraredVolumeShort": {
+    "message": "볼륨"
+  },
+  "infraredChannelShort": {
+    "message": "채널"
+  },
+  "infraredPage": {
+    "message": "페이지 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "카테고리"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "적외선 카탈로그 단계가 없습니다"
+  },
+  "infraredDiscardChanges": {
+    "message": "이 리모컨의 저장하지 않은 변경 사항을 버릴까요?"
+  },
+  "infraredBusy": {
+    "message": "다른 적외선 작업이 이미 진행 중입니다"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "버튼 $COUNT$개 · 저장하지 않은 변경 사항",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "버튼 $COUNT$개 · 저장하지 않은 변경 사항",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "편집 완료"
+  },
+  "infraredEditingHint": {
+    "message": "버튼 이름을 바꾸거나 삭제하거나 이동하세요. 변경 사항은 저장할 때까지 이 브라우저에만 남습니다."
+  },
+  "infraredSendHint": {
+    "message": "Flipper에서 전송할 버튼을 선택하세요."
+  },
+  "infraredConnectHint": {
+    "message": "신호를 전송하거나 이 리모컨을 저장하려면 Flipper를 연결하세요."
+  },
+  "infraredConnectFirst": {
+    "message": "먼저 Flipper를 연결하세요"
+  },
+  "infraredSent": {
+    "message": "$NAME$ 전송됨.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "$PATH$을(를) 바꿀까요?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Flipper에 저장했습니다."
+  },
+  "infraredDownloadStarted": {
+    "message": "다운로드를 시작했습니다."
+  },
+  "infraredUnsupportedFile": {
+    "message": "지원되지 않는 Flipper 적외선 파일입니다"
+  },
+  "infraredNoButtons": {
+    "message": "이 적외선 파일에는 버튼이 없습니다"
+  },
+  "infraredInvalidButton": {
+    "message": "이 적외선 파일에 잘못된 버튼이 있습니다"
+  },
+  "pulseNoRawData": {
+    "message": "이 파일에서 RAW_Data 샘플을 찾을 수 없습니다",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas를 지원하지 않습니다"
+  },
+  "infraredCatalogStatus": {
+    "message": "적외선 카탈로그에서 상태 코드 $STATUS$을(를) 반환했습니다",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "적외선 카탈로그 응답이 잘못되었습니다"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "적외선 카탈로그 목록이 잘못되었습니다"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "적외선 카탈로그 항목이 잘못되었습니다"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "적외선 리모컨 콘텐츠가 잘못되었습니다"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Flipper RPC 버전을 확인할 수 없습니다"
+  },
+  "infraredTemporaryExists": {
+    "message": "임시 적외선 파일이 이미 있습니다"
+  },
+  "infraredCloseFailed": {
+    "message": "적외선 파일을 닫을 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "$PATH$을(를) 삭제할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "프로토콜"
+  },
+  "fieldFrequency": {
+    "message": "주파수"
+  },
+  "fieldPreset": {
+    "message": "프리셋"
+  },
+  "fieldBit": {
+    "message": "비트"
+  },
+  "fieldKey": {
+    "message": "키"
+  },
+  "fieldDuration": {
+    "message": "지속 시간"
+  },
+  "fieldKeyType": {
+    "message": "키 유형"
+  },
+  "fieldData": {
+    "message": "데이터"
+  },
+  "fieldDeviceType": {
+    "message": "장치 유형"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic 유형"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "버튼"
+  },
+  "fieldProtocols": {
+    "message": "프로토콜"
+  },
+  "deviceUnknown": {
+    "message": "알 수 없음"
+  },
+  "deviceUnavailable": {
+    "message": "사용할 수 없음"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ 사용 / 총 $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "$TRANSPORT$을(를) 통해 연결되어 있습니다.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "MFKey 논스 데이터가 잘못되었습니다"
+  },
+  "mfkeyNoKey": {
+    "message": "복구된 키가 없습니다"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 시간이 초과되었습니다"
+  },
+  "appsLoadCatalog": {
+    "message": "카탈로그 불러오기"
+  },
+  "appsRefresh": {
+    "message": "새로고침"
+  },
+  "appsUpdate": {
+    "message": "업데이트"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "카탈로그 권한을 확인할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "업데이트 확인을 사용할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "설치된 앱 불러오는 중…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "설치된 앱 불러오는 중… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "설치된 앱을 읽을 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "장치 연결이 변경되었습니다"
+  },
+  "appsInstalling": {
+    "message": "$NAME$ 설치 중",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "$NAME$ 설치 완료",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "$NAME$ 설치 완료. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "$NAME$ 설치 실패: $ERROR$. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "$NAME$ 업데이트 중",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "$NAME$ 업데이트 완료",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "$NAME$ 업데이트 완료. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "$NAME$ 업데이트 실패: $ERROR$. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "$NAME$ 제거 중",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ 제거 완료",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ 제거 완료. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "$NAME$ 제거 실패: $ERROR$. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요."
+  },
+  "appsMayHaveChanged": {
+    "message": "설치된 앱이 변경되었을 수 있습니다. 목록을 최신 상태로 맞추려면 새로고침하세요."
+  },
+  "appsCategoryUnavailable": {
+    "message": "앱 카테고리를 사용할 수 없습니다"
+  },
+  "appsUpdatingProgress": {
+    "message": "$TOTAL$개 중 $CURRENT$개 업데이트 중: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "앱 $TOTAL$개 중 $UPDATED$개를 업데이트했습니다.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "앱 $TOTAL$개 중 $UPDATED$개를 업데이트했습니다.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "앱 $TOTAL$개 중 $UPDATED$개를 업데이트했습니다. 실패: $FAILURES$. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "앱 $TOTAL$개 중 $UPDATED$개를 업데이트했습니다. 실패: $FAILURES$. 목록을 최신 상태로 맞추려면 설치된 앱을 새로고침하세요.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "알 수 없는 카테고리"
+  },
+  "appsLoadingCatalog": {
+    "message": "카탈로그 불러오는 중…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "앱을 둘러보려면 공식 카탈로그를 불러오세요."
+  },
+  "appsConnectToView": {
+    "message": "설치된 앱을 보려면 Flipper Zero를 연결하세요."
+  },
+  "appsLoadForUpdates": {
+    "message": "업데이트를 확인하려면 카탈로그를 불러오세요."
+  },
+  "appsConfirmUninstall": {
+    "message": "$NAME$을(를) 제거할까요? 앱 데이터는 유지됩니다.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "$NAME$을(를) 열 수 없습니다: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "앱 카탈로그 응답이 잘못되었습니다"
+  },
+  "catalogIncompleteResponse": {
+    "message": "앱 카탈로그 응답이 불완전합니다"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "예상하지 못한 카탈로그 에셋 출처입니다"
+  },
+  "catalogRequestFailed": {
+    "message": "앱 카탈로그 요청 실패($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "앱 카탈로그 목록이 잘못되었습니다"
+  },
+  "catalogNoDeviceApi": {
+    "message": "장치 펌웨어 대상/API를 사용할 수 없어 업데이트를 확인할 수 없습니다"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "설치 매니페스트 경로가 잘못되었습니다"
+  },
+  "catalogDuplicateManifest": {
+    "message": "여러 매니페스트가 $PATH$을(를) 참조합니다",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "남은 앱 $COUNT$개: 장치 연결이 변경되었습니다",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "남은 앱 $COUNT$개: 장치 연결이 변경되었습니다",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "앱 파일 이름이 잘못되었습니다"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "매니페스트 값이 잘못되었습니다"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "연결된 장치에 대상/API 메타데이터가 없습니다"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "설치 경로가 잘못되었습니다"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "앱 빌드 요청 실패($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "앱 빌드가 올바른 FAP 바이너리가 아닙니다"
+  },
+  "catalogIconRequestFailed": {
+    "message": "앱 아이콘 요청 실패($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "설치하면 $PATH$을(를) 덮어쓰게 됩니다",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "$PATH$ 복원 실패: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "$PATH$ 정리 실패: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; 복구 실패: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "앱은 설치되었지만 백업을 정리하지 못했습니다: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "설치된 앱 경로가 잘못되었습니다"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "앱은 제거했지만 매니페스트를 삭제하지 못했습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "열기"
+  },
+  "appsInstall": {
+    "message": "설치"
+  },
+  "appsAll": {
+    "message": "모든 앱"
+  },
+  "appsUpdateAll": {
+    "message": "모두 업데이트($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "버전 $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "버전 알 수 없음"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · 업데이트를 사용할 수 없음",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "Flipper Zero용 FlipperDock"
+  },
+  "extensionDescription": {
+    "message": "Chrome 및 ChromeOS에서 Flipper Zero를 관리하고, 탐색하고, 업데이트하고, 제어하세요."
+  },
+  "actionTitle": {
+    "message": "FlipperDock 열기"
+  },
+  "menuOpenRemote": {
+    "message": "새 창에서 원격 제어 열기"
+  },
+  "menuOpenConsole": {
+    "message": "새 창에서 콘솔 열기"
+  },
+  "menuMountStorage": {
+    "message": "Files에 Flipper 저장소 마운트"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome에서 창을 만들지 못했습니다"
+  },
+  "menuConnectBeforeMount": {
+    "message": "저장소를 마운트하기 전에 FlipperDock에서 Flipper를 연결하세요"
+  },
+  "menuMounted": {
+    "message": "ChromeOS Files에 $STORAGE$ 마운트됨",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "저장소를 마운트할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "창을 열 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "연결"
+  },
+  "disconnect": {
+    "message": "연결 해제"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "connecting": {
+    "message": "연결 중…"
+  },
+  "disconnected": {
+    "message": "연결 해제됨"
+  },
+  "connectionStatusUnavailable": {
+    "message": "연결 상태를 사용할 수 없습니다"
+  },
+  "connectionStatusFailed": {
+    "message": "연결 상태를 가져올 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "연결 전송 방식"
+  },
+  "chooseDevice": {
+    "message": "장치 선택"
+  },
+  "remoteControlTitle": {
+    "message": "원격 제어"
+  },
+  "deviceConsoleTitle": {
+    "message": "장치 콘솔"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "보관함",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "키 검색",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "키, 메모, 프로토콜 검색",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "키 카테고리",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "키",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "즐겨찾기",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "필터 지우기",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "지금 동기화",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "확인",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "리모컨 페이지",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "메모 있음",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "아직 동기화하지 않음",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "세부 정보 닫기",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "키 이름",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "키 이름 바꾸기",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "이 키는 삭제되었습니다. 다음 동기화 때 Flipper에서 제거됩니다.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Flipper를 리더 가까이에 대세요. 완료되면 중지를 누르세요.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "리모컨",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Flipper에서 여는 중…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "이 리모컨을 사용하려면 Flipper를 연결하세요.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "세부 정보",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "복사",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "메모",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "메모를 추가하세요. 이 브라우저에만 저장됩니다.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "취소",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "키 삭제",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "대신 다운로드",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "기록된 데이터",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "닫기",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "덤프 편집",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "편집기 닫기",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "원시 덤프",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "블록을 눌러 편집",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "되돌리기",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "취소",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "변경 사항 저장",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "취소",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "저장",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "버튼 편집",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "리모컨에는 이름이 비어 있지 않고 고유한 버튼이 하나 이상 있어야 합니다.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome 연동 앱",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "USB 또는 Bluetooth로 Flipper Zero를 연결하여 시작하세요.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "원격 제어 열기",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "화면을 보려면 Flipper를 연결하세요.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "화면 다시 시도",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "알림 재생",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Files에 마운트",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "장치 정보",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "고급 세부 정보",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "펌웨어",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "빌드 날짜",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD 카드",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "하드웨어",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "라디오",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "배터리",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "펌웨어 업데이트",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "불러오지 않음",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "펌웨어 업데이트를 확인합니다.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "준비 중…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "업데이트 확인",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "펌웨어 설치",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "파일에서 설치",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "고급 옵션",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "안정 버전(권장)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC(사전 릴리스)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "개발 버전(불안정)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "로컬 번들 검사",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper 파일",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "새로고침",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "상위 폴더",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "폴더를 로컬에 동기화",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "캐시된 파일",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "ChromeOS Files에 마운트",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "현재 Flipper 경로",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "이름",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "유형",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "크기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "작업",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "장치 콘솔",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI 터미널",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab 키는 장치로 전송됩니다. 터미널에서 포커스를 이동하려면 Shift+Tab을 누르세요.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "출력 복사",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "전체 화면",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "원격 제어",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "원격 제어 키보드 입력",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Flipper 실시간 화면",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "방향 제어",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "위",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "왼쪽",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "확인",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "오른쪽",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "아래",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "뒤로",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "스크린샷 저장",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Flipper 잠금 해제",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "스트림 다시 시도",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "화살표 키, Enter 및 Escape 또는 Backspace · 길게 눌러 오래 누르기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC 유틸리티",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "MFKey32 논스 크래킹",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Flipper에서 불러오기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "키 복구",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "불러온 논스 로그가 없습니다.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "NFC 덤프 편집",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "검증",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Flipper에 저장",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "에뮬레이션",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC 덤프 편집기",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "펄스 플로터",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "맞춤",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "펄스 트레인을 확인하려면 Flipper Sub-GHz RAW 파일을 가져오세요.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "본문으로 건너뛰기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "기본",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "활동",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "설정",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "작업 중",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "닫기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "지우기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "FlipperDock 창을 닫아도 계속 연결을 시도합니다. 브라우저와 장치의 사용 가능 여부에 따라 재연결이 제한될 수 있습니다.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "장치가 연결되면 기본 저장소를 마운트합니다.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "앱",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "앱 목록",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "모든 앱",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "설치됨",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "앱 검색",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "앱 정렬",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "새 업데이트",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "새 릴리스",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "이전 업데이트",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "이전 릴리스",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "앱 카테고리",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "앱을 찾을 수 없습니다.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "업데이트",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "열기",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "제거",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "설치된 앱을 찾을 수 없습니다.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "더 불러오기",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "삭제",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "다운로드",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "공유",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "실행",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "이름 바꾸기",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "삭제",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "적외선 리모컨",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "리모컨을 둘러보거나 직접 .ir 파일을 여세요.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "리모컨 라이브러리",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "뒤로",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "공식 Flipper 적외선 카탈로그에서 리모컨을 찾으세요.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "라이브러리 둘러보기",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "이름 필터링",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "불러오는 중…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "다시 시도",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "일치하는 항목이 없습니다.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "내 리모컨",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "라이브러리의 리모컨을 선택하거나 .ir 파일을 열어 버튼을 확인하세요.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "리모컨에는 이름이 비어 있지 않고 고유한 버튼이 하나 이상 있어야 합니다.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Flipper에 저장",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": ".ir 다운로드",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "공유",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "덤프 편집",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "삭제",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": "  A / B 키",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": "  액세스 비트",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": "  UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "업데이트 채널",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "릴리스",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "업로드",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "로그 가져오기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "덤프 열기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": ".sub 열기",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": "  USB 및 Bluetooth 장치 자동 재연결",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": "  백그라운드에서 재연결",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "  ChromeOS에서 저장소 자동 마운트",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": ".ir 열기",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "화면 캔버스를 사용할 수 없습니다",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "화면 스트림 시작 중…"
+  },
+  "screenConnectionClosed": {
+    "message": "화면 연결이 종료되었습니다"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "첫 화면 프레임을 기다리는 중…"
+  },
+  "screenNoFrame": {
+    "message": "화면 프레임을 받지 못했습니다."
+  },
+  "screenFullscreen": {
+    "message": "전체 화면"
+  },
+  "screenExitFullscreen": {
+    "message": "전체 화면 종료"
+  },
+  "remoteConnectionClosed": {
+    "message": "원격 연결이 종료되었습니다"
+  },
+  "remoteNoFrame": {
+    "message": "화면 프레임을 받지 못했습니다. 스트림을 다시 시도하거나 Flipper 연결을 확인하세요."
+  },
+  "screenScreenshotFailed": {
+    "message": "스크린샷을 만들 수 없습니다"
+  },
+  "screenInvalidFrame": {
+    "message": "화면 프레임이 잘못되었습니다"
+  },
+  "screenInvalidFrameData": {
+    "message": "화면 프레임 데이터가 잘못되었습니다"
+  },
+  "screenInvalidOrientation": {
+    "message": "화면 방향이 잘못되었습니다"
+  },
+  "consoleConnectUsb": {
+    "message": "콘솔을 사용하려면 USB로 Flipper를 연결하세요."
+  },
+  "consoleOpening": {
+    "message": "활성 작업을 마치고 콘솔을 여는 중…"
+  },
+  "consoleConnectionClosed": {
+    "message": "콘솔 연결이 종료되었습니다"
+  },
+  "consoleActive": {
+    "message": "CLI가 활성화되었습니다. 이 페이지를 나갈 때까지 다른 Flipper 작업을 사용할 수 없습니다."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "전체 화면이 활성화된 동안 원격 화면을 나갈 수 없습니다."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Escape 키 캡처를 사용할 수 없습니다. Backspace 또는 뒤로 버튼을 사용하세요."
+  },
+  "screenEscapeInstructions": {
+    "message": "전체 화면을 나가려면 Escape를 길게 누르세요. 뒤로 버튼을 길게 누르려면 Backspace를 사용하세요."
+  },
+  "screenEscapeFailed": {
+    "message": "Escape 키 캡처 실패: $ERROR$. Backspace 또는 뒤로 버튼을 사용하세요.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "전체 화면으로 전환할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "전체 화면을 종료할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flipper 연결 호스트가 응답하지 않았습니다"
+  },
+  "bridgePermissionRequired": {
+    "message": "이 작업을 수행하려면 $ORIGIN$에 대한 액세스 권한이 필요합니다",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "이 브라우저에서는 Web Serial을 사용할 수 없습니다"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome에서 선택한 시리얼 포트를 유지하지 않았습니다"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "시리얼 페어링이 취소되었거나 실패했습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "이 브라우저에서는 Web Bluetooth를 사용할 수 없습니다"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "선택 창에서 Flipper를 선택하세요. Flipper를 켜 둔 상태로 ChromeOS와 Flipper에 표시되는 동일한 숫자 코드를 확인하세요."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS에서 이 장치의 GATT 서버를 제공하지 않았습니다"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "연결 중입니다. ChromeOS와 Flipper에 표시된 숫자 코드를 확인하세요."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS에서 $DEVICE$과(와) 보안 페어링을 완료하지 못했습니다. Flipper를 켜 두고 ChromeOS 메시지가 표시되면 숫자 코드를 확인하세요.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "페어링 완료. Flipper RPC 서비스에 연결 중입니다."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "브라우저 장치 API를 사용할 수 없습니다"
+  },
+  "hostConnectFirst": {
+    "message": "먼저 Flipper를 연결하세요"
+  },
+  "hostConnectionCancelled": {
+    "message": "연결이 취소되었습니다"
+  },
+  "hostWaitingForFlipper": {
+    "message": "인증된 Flipper를 기다리는 중…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "인증된 Flipper를 기다리는 중… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "콘솔이 활성화되어 장치를 사용할 수 없습니다"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "펌웨어를 설치하기 전에 다른 실시간 화면을 닫으세요"
+  },
+  "hostUpdateBusy": {
+    "message": "펌웨어 업데이트가 이미 진행 중입니다"
+  },
+  "hostConsoleBusy": {
+    "message": "다른 탭에서 콘솔을 이미 사용 중입니다"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flipper Bluetooth 서비스는 대화형 CLI가 아닌 RPC를 지원합니다. USB로 연결하세요."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "RPC를 기다리는 동안 Flipper 연결이 끊겼습니다"
+  },
+  "hostStopScreenForConsole": {
+    "message": "콘솔을 열기 전에 화면 스트림을 중지하세요"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper 연결이 끊겼습니다"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "콘솔을 여는 동안 Flipper 연결이 끊겼습니다"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI를 열 수 없습니다: $ERROR$; RPC 복구 실패: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Flipper 화면 프레임이 잘못되었습니다"
+  },
+  "hostCliNotActive": {
+    "message": "이 탭에서 CLI 세션이 활성화되지 않았습니다"
+  },
+  "hostInvalidCliInput": {
+    "message": "CLI 입력이 잘못되었습니다"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Flipper RPC 기능을 사용하려면 콘솔을 닫으세요"
+  },
+  "hostUnknownCommand": {
+    "message": "알 수 없는 Flipper 명령: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "펌웨어 업데이트 중에는 화면 스트리밍을 사용할 수 없습니다"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "리모컨을 사용하려면 콘솔을 닫으세요"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flipper 오프스크린 호스트가 응답하지 않았습니다. 확장 프로그램을 새로고침한 다음 FlipperDock을 다시 여세요."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "확장 프로그램 메뉴를 등록할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flipper 저장소를 자동으로 마운트할 수 없습니다: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "펌웨어 활동 소유자가 없습니다"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "활동 소유자가 없습니다"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "재연결 구성이 잘못되었습니다"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "자동 재연결 설정은 불리언이어야 합니다"
+  },
+  "offscreenConsoleGone": {
+    "message": "콘솔 탭을 더 이상 사용할 수 없습니다"
+  },
+  "offscreenRemoteGone": {
+    "message": "원격 탭을 더 이상 사용할 수 없습니다"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "승인된 Flipper Bluetooth 장치가 없습니다. 먼저 연결 메뉴에서 Bluetooth를 페어링하세요."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "이 Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS에서 $DEVICE$과(와) 보안 본딩을 설정하지 못했습니다. Web Bluetooth는 Flipper의 패스키를 직접 입력할 수 없습니다. ChromeOS Bluetooth 설정을 열고 필요한 경우 이 Flipper를 삭제한 다음 Flipper에서 페어링을 시작하세요. ChromeOS 설정에 표시되는 PIN을 확인하고 여기에서 다시 연결하세요.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "페어링된 장치에서 Flipper 시리얼 서비스를 제공하지 않습니다. ChromeOS에서 본딩을 삭제한 후 Flipper Zero와 다시 페어링하세요."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth 장치가 연결되지 않았습니다"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Bluetooth 쓰기 실패"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "승인된 Flipper 시리얼 포트가 없습니다. 연결을 눌러 액세스 권한을 부여하세요."
+  },
+  "serialOpenFailed": {
+    "message": "Flipper 시리얼 포트를 열 수 없습니다"
+  },
+  "serialNoStreams": {
+    "message": "시리얼 포트에 읽기 또는 쓰기 스트림이 없습니다"
+  },
+  "serialNotOpen": {
+    "message": "시리얼 포트가 열려 있지 않습니다"
+  },
+  "serialWriteFailed": {
+    "message": "시리얼 쓰기 실패"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "장치 활동 연결이 종료되었습니다"
+  },
+  "deviceNoMountableRoot": {
+    "message": "마운트할 수 있는 Flipper 저장소 루트가 없습니다"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper에서 사용할 수 있는 장치 정보를 반환하지 않았습니다"
+  },
+  "deviceSdCard": {
+    "message": "SD 카드"
+  },
+  "deviceInternal": {
+    "message": "내부 저장소"
+  },
+  "providerMountUnavailable": {
+    "message": "이 플랫폼에서는 ChromeOS Files 마운트를 사용할 수 없습니다"
+  },
+  "providerConnectBeforeMount": {
+    "message": "저장소를 마운트하기 전에 Flipper를 연결하세요"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper 연결이 끊겼습니다"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper가 start_rpc_session을 확인하지 않았습니다",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC 클라이언트가 종료되었습니다"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC 클라이언트가 종료된 상태입니다"
+  },
+  "rpcCommandTimeout": {
+    "message": "$ID$ 명령의 RPC 시간이 초과되었습니다",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI 세션이 종료되었습니다"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "이 목록 검색",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

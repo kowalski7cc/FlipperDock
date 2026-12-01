@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "fi",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Yleiskatsaus"
+  },
+  "navArchive": {
+    "message": "Arkisto"
+  },
+  "navFiles": {
+    "message": "Tiedostot"
+  },
+  "navConsole": {
+    "message": "Konsoli"
+  },
+  "navRemote": {
+    "message": "Kaukosäädin"
+  },
+  "navNfc": {
+    "message": "NFC-työkalut"
+  },
+  "navPulse": {
+    "message": "Pulssikaavio"
+  },
+  "navInfrared": {
+    "message": "Infrapuna"
+  },
+  "navApps": {
+    "message": "Sovellukset"
+  },
+  "fileTypeFile": {
+    "message": "tiedosto"
+  },
+  "fileTypeDirectory": {
+    "message": "hakemisto"
+  },
+  "fileOpenFolder": {
+    "message": "Avaa kansio $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Lataa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Jaa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Suorita $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Nimeä uudelleen $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Poista $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Painikkeen $NUMBER$ nimi",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Siirrä $NAME$ ylös",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Siirrä $NAME$ alas",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Poista $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Yhdistä ensin Flipper Zeroon"
+  },
+  "activityError": {
+    "message": "Virhe: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Yhdistetty laitteeseen $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey-virhe: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Tallennustilan tiedostoluetteloa ei voitu näyttää"
+  },
+  "filesConfirmDelete": {
+    "message": "Poista $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Uusi nimi"
+  },
+  "filesReadFailed": {
+    "message": "Tiedoston $PATH$ lukeminen epäonnistui",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "$COUNT$ tiedosto ladattiin",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "$COUNT$ tiedostoa ladattiin",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ tiedosto synkronoitiin selaimen tallennustilaan",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ tiedostoa synkronoitiin selaimen tallennustilaan",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Välimuistissa ei ole tiedostoja."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nTyhjennetäänkö selaimen välimuisti?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Selaimen välimuisti tyhjennetty"
+  },
+  "filesMountFailed": {
+    "message": "Flipperin tallennustilan liittäminen epäonnistui"
+  },
+  "filesNoRemoteApp": {
+    "message": "Tälle .$EXTENSION$-tiedostotyypille ei ole saatavilla etäohjaussovellusta.",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ ladattu sovellukseen $APP$. Käytä kaukosäädinnäkymää ohjaamiseen.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ nonce-tallenne valmiina.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ nonce-tallennetta valmiina.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Kelvollisia cuid/nonce-tietueita ei löytynyt."
+  },
+  "nfcLogInstructions": {
+    "message": "Lue Flipperin loki tiedostosta /ext/nfc/.mfkey32.log tai tuo se manuaalisesti.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Lataa nonce-loki ensin"
+  },
+  "nfcCracking": {
+    "message": "Murretaan $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Palautettiin $COUNT$ avain:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Palautettiin $COUNT$ avainta:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Avaimia ei palautettu."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Palautetut avaimet lisättiin Flipperin käyttäjäsanakirjaan"
+  },
+  "nfcDumpValid": {
+    "message": "NFC-vedos on kelvollinen"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Kentän 'Filetype' arvon on oltava 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Vedoksesta puuttuu UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "Lohko $BLOCK$ sisältää virheellistä heksadesimaalitietoa.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Tallennettu $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ näyte",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ näytettä",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ näyte · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ näytteet · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Laiteohjelmistoversioita ei voi verrata."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Päivitys on saatavilla."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Asennettu laiteohjelmisto on valittua julkaisua uudempi."
+  },
+  "firmwareUpToDate": {
+    "message": "Laiteohjelmisto on ajan tasalla."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Asenna tiedostosta"
+  },
+  "firmwareReinstall": {
+    "message": "Asenna laiteohjelmisto uudelleen"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Odotetaan Flipperin uudelleenkäynnistystä."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Yhdistä Flipper laiteohjelmiston asentamista varten."
+  },
+  "firmwareChecking": {
+    "message": "Tarkistetaan päivityksiä…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Päivitysten tarkistus epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Tarkista laiteohjelmistopäivitykset."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Laitteen kohdetta ei tunneta. Etälaiteohjelmistoa ei voi valita."
+  },
+  "firmwareNoRelease": {
+    "message": "Tällä päivityskanavalla ei ole saatavilla yhteensopivaa julkaisua."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Laiteohjelmiston tarkistus epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Laiteohjelmiston käyttöoikeuden tarkistus epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Valitse .tgz-laiteohjelmistopaketti"
+  },
+  "firmwareInspectFailed": {
+    "message": "Laiteohjelmistoa ei voitu tarkastella"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Yhteensopivaa laiteohjelmistotiedostoa ei ole saatavilla"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Pysäytetäänkö käynnissä oleva Flipper-toiminto ja asennetaan tämä laiteohjelmisto?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Flipper-yhteys muuttui ennen päivityksen alkamista"
+  },
+  "firmwareStaging": {
+    "message": "Valmistellaan päivitystä…"
+  },
+  "firmwarePreparing": {
+    "message": "Valmistellaan päivitystä…"
+  },
+  "firmwareUpdating": {
+    "message": "Päivitetään laiteohjelmistoa…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Päivitetään laiteohjelmistoa… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Käynnistetään uudelleen päivitystilaan…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Laiteohjelmistopäivitys alkoi. FlipperDock muodostaa yhteyden uudelleen käynnistyksen jälkeen."
+  },
+  "firmwareStartedManual": {
+    "message": "Laiteohjelmistopäivitys alkoi. Muodosta yhteys uudelleen manuaalisesti käynnistyksen jälkeen."
+  },
+  "firmwareInstallFailed": {
+    "message": "Laiteohjelmiston asennus epäonnistui"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Laiteohjelmistopalvelimen käyttö edellyttää käyttöoikeutta"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Laiteohjelmistohakemisto palautti tilan $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Laiteohjelmistoarkiston tarkistussumma ei täsmää"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipperin laitekohdetta ei tunneta"
+  },
+  "firmwareNoManifest": {
+    "message": "Laiteohjelmistoarkistosta puuttuu päivitysluettelo"
+  },
+  "firmwareRejected": {
+    "message": "Flipper hylkäsi päivityksen: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Laiteohjelmiston lataus palautti tilan $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Tämä selain ei tue Gzip-arkistoja"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Laiteohjelmistoarkistossa on turvaton polku: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Yhteyden muodostaminen epäonnistui"
+  },
+  "alertPlayed": {
+    "message": "Hälytys toistettiin Flipperissä"
+  },
+  "alertFailed": {
+    "message": "Hälytystä ei voitu toistaa"
+  },
+  "detailsDevice": {
+    "message": "Flipper-laite"
+  },
+  "detailsTransport": {
+    "message": "Yhteystapa"
+  },
+  "detailsSerial": {
+    "message": "sarjaportti"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Radiopino"
+  },
+  "detailsStorage": {
+    "message": "Tallennustila"
+  },
+  "detailsPower": {
+    "message": "Virta"
+  },
+  "detailsOther": {
+    "message": "Muu"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf-versio"
+  },
+  "settingsSaveFailed": {
+    "message": "Asetuksen tallentaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Automaattisen yhteydenmuodostuksen alustaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infrapuna"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Lähetä"
+  },
+  "archiveSending": {
+    "message": "Lähetetään…"
+  },
+  "archiveEmulate": {
+    "message": "Emuloi"
+  },
+  "archiveEmulating": {
+    "message": "Emuloidaan…"
+  },
+  "archiveOpenRemote": {
+    "message": "Avaa kaukosäädin"
+  },
+  "archiveRemoteOpen": {
+    "message": "Avataan kaukosäädintä…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz-signaali"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC-kortti"
+  },
+  "archiveRfidKey": {
+    "message": "RFID-avain"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton-avain"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ painike",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ painiketta",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ painike · kaukosäätimen asettelu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ painiketta · kaukosäätimen asettelu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Poista $NAME$ suosikeista",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Lisää $NAME$ suosikkeihin",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Kaikki"
+  },
+  "archiveDeleted": {
+    "message": "Poistettu"
+  },
+  "archiveSyncProgress": {
+    "message": "Synkronoidaan $CURRENT$ / $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Synkronoidaan Flipperin kanssa…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · offline-kopio",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Ei yhdistetty"
+  },
+  "archiveSyncTitle": {
+    "message": "Synkronoi avaimet Flipperin kanssa"
+  },
+  "archiveConnectToSync": {
+    "message": "Yhdistä Flipper synkronointia varten"
+  },
+  "archiveSyncing": {
+    "message": "Synkronoidaan"
+  },
+  "archiveSync": {
+    "message": "Synkronoi"
+  },
+  "archiveAllKeys": {
+    "message": "Kaikki avaimet"
+  },
+  "archiveDeletedKeys": {
+    "message": "Poistetut avaimet"
+  },
+  "archiveDetailsFor": {
+    "message": "Tiedot kohteesta $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Avaimen tiedot"
+  },
+  "archiveSearchEmpty": {
+    "message": "Haulla ei löytynyt avaimia"
+  },
+  "archiveEmpty": {
+    "message": "Arkistosi on tyhjä"
+  },
+  "archiveConnect": {
+    "message": "Yhdistä Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Ei vielä suosikkeja"
+  },
+  "archiveNothingDeleted": {
+    "message": "Mitään ei poistettu"
+  },
+  "archiveNoKeys": {
+    "message": "Ei vielä avaimia"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Kokeile toista nimeä, protokollaa tai muistiinpanoa."
+  },
+  "archiveEmptyHint": {
+    "message": "Synkronoi tallennetut avaimet Flipperistä."
+  },
+  "archiveConnectHint": {
+    "message": "Yhdistä ja lataa tallennetut avaimet. Ne säilyvät tässä selaimessa offline-katselua varten."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Kiinnitä avain tähän napauttamalla sen tähteä."
+  },
+  "archiveNoKeysHint": {
+    "message": "Flipperiin tallentamasi avaimet näkyvät täällä synkronoinnin jälkeen."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipperillä on käynnissä toinen arkistotoiminto"
+  },
+  "archiveNeverSynced": {
+    "message": "Ei vielä synkronoitu"
+  },
+  "archiveSyncedNow": {
+    "message": "Synkronoitu juuri äsken"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Synkronoitu $COUNT$ min sitten",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Synkronoitu $COUNT$ h sitten",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Synkronoitu $COUNT$ pv sitten",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$-painiketta ei ole määritetty tässä kaukosäätimessä",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Jakaminen ei ole käytettävissä tässä selaimessa. Avain ladattiin sen sijaan."
+  },
+  "archiveShareCancelled": {
+    "message": "Jakaminen peruutettiin tai sopivaa jakokohdetta ei ollut saatavilla."
+  },
+  "archiveShareFailed": {
+    "message": "Jakaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Avain ladattiin."
+  },
+  "archiveDownloadFailed": {
+    "message": "Lataaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Poista suosikeista"
+  },
+  "archiveAddFavorite": {
+    "message": "Lisää suosikkeihin"
+  },
+  "archiveRestoreKey": {
+    "message": "Palauta avain"
+  },
+  "archiveChangesSaved": {
+    "message": "Muutokset tallennetaan tänne, ja ne ladataan seuraavan synkronoinnin yhteydessä."
+  },
+  "archiveConnectToSend": {
+    "message": "Yhdistä Flipper tämän avaimen lähettämistä varten."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Yhdistä Flipper tämän avaimen emulointia varten."
+  },
+  "archiveConnectedClose": {
+    "message": "Yhdistetty · Sulje"
+  },
+  "archiveStarting": {
+    "message": "Käynnistetään…"
+  },
+  "archiveStopping": {
+    "message": "Pysäytetään…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper on varattu"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Taajuus ei ole sallittu"
+  },
+  "archiveActionFailed": {
+    "message": "Toiminnon suorittaminen epäonnistui"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Flipperissä on käynnissä toinen sovellus. Sulje se ja yritä uudelleen."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Tällä taajuudella ei voi lähettää Flipperin käyttöalueella."
+  },
+  "archiveInvalidPath": {
+    "message": "Polku ei ole arkistopolku: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Avainta ei löytynyt"
+  },
+  "archiveNameEmpty": {
+    "message": "Nimi ei voi olla tyhjä"
+  },
+  "archiveNameExists": {
+    "message": "Samanniminen avain \"$NAME$\" on jo olemassa",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Infrapunatiedostoa ei voi lukea"
+  },
+  "infraredEditHint": {
+    "message": "Nimeä painikkeet uudelleen, poista niitä tai muuta niiden järjestystä."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Lohkossa $BLOCK$ on oltava täsmälleen $COUNT$ heksadesimaalitavu (esim. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Lohkossa $BLOCK$ on oltava täsmälleen $COUNT$ heksadesimaalitavua (esim. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Muokkaa vedosta $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "lohkot"
+  },
+  "nfcRaw": {
+    "message": "raakadata"
+  },
+  "nfcSector": {
+    "message": "Sektori $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Lohko $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Painike"
+  },
+  "infraredShutter": {
+    "message": "Suljin"
+  },
+  "directionUp": {
+    "message": "Ylös"
+  },
+  "directionDown": {
+    "message": "Alas"
+  },
+  "directionLeft": {
+    "message": "Vasemmalle"
+  },
+  "directionRight": {
+    "message": "Oikealle"
+  },
+  "infraredVolumeUp": {
+    "message": "äänenvoimakkuus ylös"
+  },
+  "infraredVolumeDown": {
+    "message": "äänenvoimakkuus alas"
+  },
+  "infraredChannelUp": {
+    "message": "kanava ylös"
+  },
+  "infraredChannelDown": {
+    "message": "kanava alas"
+  },
+  "infraredVolumeShort": {
+    "message": "Äänenvoim."
+  },
+  "infraredChannelShort": {
+    "message": "Kanava"
+  },
+  "infraredPage": {
+    "message": "Sivu $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Luokat"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Infrapunaluettelon taso puuttuu"
+  },
+  "infraredDiscardChanges": {
+    "message": "Hylätäänkö tämän kaukosäätimen tallentamattomat muutokset?"
+  },
+  "infraredBusy": {
+    "message": "Toinen infrapunatoiminto on jo käynnissä"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ painike · Tallentamattomia muutoksia",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ painiketta · Tallentamattomia muutoksia",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Muokkaus valmis"
+  },
+  "infraredEditingHint": {
+    "message": "Nimeä painikkeet uudelleen, poista niitä tai siirrä niitä. Muutokset pysyvät paikallisina, kunnes tallennat ne."
+  },
+  "infraredSendHint": {
+    "message": "Lähetä komento Flipperistä valitsemalla painike."
+  },
+  "infraredConnectHint": {
+    "message": "Yhdistä Flipper signaalien lähettämistä tai kaukosäätimen tallentamista varten."
+  },
+  "infraredConnectFirst": {
+    "message": "Yhdistä ensin Flipper"
+  },
+  "infraredSent": {
+    "message": "$NAME$ lähetetty.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Korvataanko $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Tallennettu Flipperiin."
+  },
+  "infraredDownloadStarted": {
+    "message": "Lataus alkoi."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Tämä ei ole tuettu Flipperin infrapunatiedosto"
+  },
+  "infraredNoButtons": {
+    "message": "Tässä infrapunatiedostossa ei ole painikkeita"
+  },
+  "infraredInvalidButton": {
+    "message": "Tässä infrapunatiedostossa on virheellinen painike"
+  },
+  "pulseNoRawData": {
+    "message": "Tästä tiedostosta ei löytynyt RAW_Data-näytteitä",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas-elementtiä ei tueta"
+  },
+  "infraredCatalogStatus": {
+    "message": "Infrapunaluettelo palautti tilan $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Virheellinen vastaus infrapunaluettelosta"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Virheellinen infrapunaluettelon luettelo"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Virheellinen infrapunaluettelon merkintä"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Infrapunakaukosäätimen sisältö ei kelpaa"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Flipperin RPC-versiota ei voi määrittää"
+  },
+  "infraredTemporaryExists": {
+    "message": "Väliaikainen infrapunatiedosto on jo olemassa"
+  },
+  "infraredCloseFailed": {
+    "message": "Infrapunalaitteen sulkeminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Kohteen $PATH$ poistaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protokolla"
+  },
+  "fieldFrequency": {
+    "message": "Taajuus"
+  },
+  "fieldPreset": {
+    "message": "Esiasetus"
+  },
+  "fieldBit": {
+    "message": "Bitti"
+  },
+  "fieldKey": {
+    "message": "Avain"
+  },
+  "fieldDuration": {
+    "message": "Kesto"
+  },
+  "fieldKeyType": {
+    "message": "Avaintyyppi"
+  },
+  "fieldData": {
+    "message": "Tiedot"
+  },
+  "fieldDeviceType": {
+    "message": "Laitetyyppi"
+  },
+  "fieldMifareClassicType": {
+    "message": "MIFARE Classic -tyyppi"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Painikkeet"
+  },
+  "fieldProtocols": {
+    "message": "Protokollat"
+  },
+  "deviceUnknown": {
+    "message": "Tuntematon"
+  },
+  "deviceUnavailable": {
+    "message": "Ei käytettävissä"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ käytössä / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "on yhdistetty yhteydellä $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Virheelliset MFKey-nonce-tiedot"
+  },
+  "mfkeyNoKey": {
+    "message": "Avainta ei palautettu"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32-aikakatkaisu"
+  },
+  "appsLoadCatalog": {
+    "message": "Lataa luettelo"
+  },
+  "appsRefresh": {
+    "message": "Päivitä"
+  },
+  "appsUpdate": {
+    "message": "Päivitä sovellus"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Luettelon käyttöoikeuden tarkistus epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Päivitysten tarkistus ei ole käytettävissä: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Ladataan asennettuja sovelluksia…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Ladataan asennettuja sovelluksia… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Asennettujen sovellusten lukeminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Laitteen yhteys muuttui"
+  },
+  "appsInstalling": {
+    "message": "Asennetaan sovellusta $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Sovelluksen $NAME$ asennus valmis",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Sovelluksen $NAME$ asennus valmis. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Sovelluksen $NAME$ asennus epäonnistui: $ERROR$. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Päivitetään $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Sovelluksen $NAME$ päivitys valmis",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Sovelluksen $NAME$ päivitys valmis. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Sovelluksen $NAME$ päivitys epäonnistui: $ERROR$. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Poistetaan sovellusta $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Sovelluksen $NAME$ poisto valmis",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Sovelluksen $NAME$ poisto valmis. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Sovelluksen $NAME$ poisto epäonnistui: $ERROR$. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin."
+  },
+  "appsMayHaveChanged": {
+    "message": "Asennetut sovellukset ovat saattaneet muuttua. Päivitä luettelo, jotta muutokset tulevat näkyviin."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Sovellusluokka ei ole käytettävissä"
+  },
+  "appsUpdatingProgress": {
+    "message": "Päivitetään sovellusta $NAME$ ($CURRENT$ / $TOTAL$)",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$UPDATED$ / $TOTAL$ sovellus päivitetty.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$UPDATED$ / $TOTAL$ sovellusta päivitetty.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$UPDATED$ / $TOTAL$ sovellus päivitetty. Epäonnistuneet: $FAILURES$. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$UPDATED$ / $TOTAL$ sovellusta päivitetty. Epäonnistuneet: $FAILURES$. Päivitä asennettujen sovellusten luettelo, jotta muutokset tulevat näkyviin.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Tuntematon luokka"
+  },
+  "appsLoadingCatalog": {
+    "message": "Ladataan luetteloa…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Lataa virallinen luettelo, jotta voit selata sovelluksia."
+  },
+  "appsConnectToView": {
+    "message": "Yhdistä Flipper Zero nähdäksesi asennetut sovellukset."
+  },
+  "appsLoadForUpdates": {
+    "message": "Lataa luettelo päivitysten tarkistamista varten."
+  },
+  "appsConfirmUninstall": {
+    "message": "Poistetaanko $NAME$? Sovelluksen tiedot säilytetään.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Kohteen $NAME$ avaaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Virheellinen vastaus sovellusluettelosta"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Puutteellinen vastaus sovellusluettelosta"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Luetteloresurssin alkuperä on odottamaton"
+  },
+  "catalogRequestFailed": {
+    "message": "Sovellusluettelon pyyntö epäonnistui ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Virheellinen sovellusluettelon luettelo"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Laitteen laiteohjelmiston kohde/API ei ole käytettävissä, joten päivityksiä ei voi tarkistaa"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Asennusluettelon polku ei kelpaa"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Useissa luetteloissa viitataan polkuun $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "$COUNT$ sovellus jäljellä: laitteen yhteys on muuttunut",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "$COUNT$ sovellusta jäljellä: laitteen yhteys on muuttunut",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Sovelluksen tiedostonimi ei kelpaa"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Asennusluettelon arvo ei kelpaa"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Yhdistetystä laitteesta puuttuvat kohde/API-metatiedot"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Asennuspolku ei kelpaa"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Sovelluksen koontipyyntö epäonnistui ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Sovelluksen koontitulos ei ole kelvollinen FAP-binaari"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Sovelluskuvakkeen pyyntö epäonnistui ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Asennus korvaisi kohteen $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Polun $PATH$ palautus epäonnistui: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Kohteen $PATH$ siivous epäonnistui: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; palautus epäonnistui: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Sovellus asennettiin, mutta varmuuskopion siivous epäonnistui: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Asennetun sovelluksen polku ei kelpaa"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Sovellus poistettiin, mutta sen luettelotiedoston poistaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Avaa"
+  },
+  "appsInstall": {
+    "message": "Asenna"
+  },
+  "appsAll": {
+    "message": "Kaikki sovellukset"
+  },
+  "appsUpdateAll": {
+    "message": "Päivitä kaikki ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Versio $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Versio tuntematon"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Päivityksiä ei ole saatavilla",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock Flipper Zero -laitteelle"
+  },
+  "extensionDescription": {
+    "message": "Hallitse, tutki, päivitä ja ohjaa Flipper Zeroa Chromella ja ChromeOS:llä."
+  },
+  "actionTitle": {
+    "message": "Avaa FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Avaa kaukosäädin ikkunassa"
+  },
+  "menuOpenConsole": {
+    "message": "Avaa konsoli ikkunassa"
+  },
+  "menuMountStorage": {
+    "message": "Liitä Flipperin tallennustila Tiedostot-sovellukseen"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome ei luonut ikkunaa"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Yhdistä Flipper FlipperDockiin ennen tallennustilan liittämistä"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$ liitetty ChromeOS:n Tiedostot-sovellukseen",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Tallennustilan liittäminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Ikkunan avaaminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Yhdistä"
+  },
+  "disconnect": {
+    "message": "Katkaise yhteys"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "connecting": {
+    "message": "Yhdistetään…"
+  },
+  "disconnected": {
+    "message": "Yhteys katkaistu"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Yhteyden tila ei ole käytettävissä"
+  },
+  "connectionStatusFailed": {
+    "message": "Yhteyden tilan hakeminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Yhteystapa"
+  },
+  "chooseDevice": {
+    "message": "Valitse laite"
+  },
+  "remoteControlTitle": {
+    "message": "Kaukosäädin"
+  },
+  "deviceConsoleTitle": {
+    "message": "Laitteen konsoli"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Arkisto",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Hae avaimia",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Hae avaimia, muistiinpanoja ja protokollia",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Avainluokat",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Avaimet",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Suosikit",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Tyhjennä suodattimet",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Synkronoi nyt",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Kaukosäätimen sivut",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Sisältää muistiinpanon",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Ei vielä synkronoitu",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Sulje tiedot",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Avaimen nimi",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Nimeä avain uudelleen",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Tämä avain on poistettu. Se poistetaan Flipperistä seuraavan synkronoinnin yhteydessä.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Pidä Flipperiä lukijan lähellä. Lopeta napauttamalla Pysäytä.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Kaukosäädin",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Avataan Flipperissä…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Yhdistä Flipper käyttääksesi tätä kaukosäädintä.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Tiedot",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Kopioi",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Muistiinpano",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Lisää muistiinpano. Se tallennetaan tähän selaimeen.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Peruuta",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Poista avain",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Lataa sen sijaan",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Tallennetut tiedot",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Sulje",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Muokkaa vedosta",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Sulje editori",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Raakavedos",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Muokkaa lohkoa napauttamalla sitä",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Palauta",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Peruuta",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Tallenna muutokset",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Peruuta",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Tallenna",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Muokkaa painikkeita",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Kaukosäätimessä on oltava vähintään yksi painike, jolla on yksilöllinen, muu kuin tyhjä nimi.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome-apuohjelma",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Aloita yhdistämällä Flipper Zero USB:n tai Bluetoothin kautta.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Avaa kaukosäädin",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Yhdistä Flipper nähdäksesi sen näytön.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Yritä näytön avaamista uudelleen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Toista hälytys",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Liitä Tiedostot-sovellukseen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Laitteen tiedot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Lisätiedot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Laiteohjelmisto",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Koontipäivä",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD-kortti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Laitteisto",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Akku",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Laiteohjelmistopäivitys",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Ei ladattu",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Tarkista laiteohjelmistopäivitykset.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Valmistellaan…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Tarkista päivitykset",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Asenna laiteohjelmisto",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Asenna tiedostosta",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Lisäasetukset",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Vakaa (suositeltu)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (ennakkoversio)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Kehitys (epävakaa)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Tarkastele paikallista pakettia",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipperin tiedostot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Päivitä",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Ylempi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Synkronoi kansio paikallisesti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Välimuistissa olevat tiedostot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Liitä ChromeOS:n Tiedostot-sovellukseen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Nykyinen Flipper-polku",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Nimi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Tyyppi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Koko",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Toiminnot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Laitteen konsoli",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI -pääte",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab-näppäin lähetetään laitteelle. Siirrä kohdistus pois päätteestä painamalla Shift+Tab.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Kopioi tuloste",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Koko näyttö",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Kaukosäädin",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Kaukosäätimen näppäimistösyöte",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Flipperin reaaliaikainen näyttö",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Suuntapainikkeet",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Ylös",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Vasemmalle",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Oikealle",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Alas",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Takaisin",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Tallenna näyttökuva",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Avaa Flipperin lukitus",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Yritä suoratoistoa uudelleen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Nuolinäppäimet, Enter ja Escape tai Backspace · Pidä painettuna pitkää painallusta varten",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC-työkalut",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Murra MFKey32-noncet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Lataa Flipperistä",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Palauta avaimet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Nonce-lokia ei ole ladattu.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Muokkaa NFC-vedosta",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Tarkista",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Tallenna Flipperiin",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emuloi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC-vedoseditori",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Pulssikaavio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Sovita",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Tuo Flipperin Sub-GHz RAW-tiedosto pulssijonon tarkastelemista varten.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Siirry pääsisältöön",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Ensisijainen",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Toiminta",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Asetukset",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Käsitellään",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Sulje",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Tyhjennä",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Jatka yrittämistä, kun FlipperDock-ikkunat on suljettu. Selaimen ja laitteen saatavuus voi rajoittaa yhteyden muodostamista uudelleen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Liitä ensisijainen tallennustila, kun laite yhdistetään.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Sovellukset",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Sovellusluettelot",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Kaikki sovellukset",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Asennetut",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Hae sovelluksia",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Järjestä sovellukset",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Uudet päivitykset",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Uudet julkaisut",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Vanhat päivitykset",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Vanhat julkaisut",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Sovellusluokat",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Sovelluksia ei löytynyt.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Päivitä",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Avaa",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Poista asennus",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Asennettuja sovelluksia ei löytynyt.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Lataa lisää",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Poista",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Lataa",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Jaa",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Suorita",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Nimeä uudelleen",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Poista",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infrapunakaukosäätimet",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Selaa kaukosäätimiä tai avaa oma .ir-tiedostosi.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Kaukosäädinkirjasto",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Takaisin",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Etsi kaukosäädin Flipperin virallisesta infrapunaluettelosta.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Selaa kirjastoa",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Suodata nimien mukaan",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Ladataan…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Yritä uudelleen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Vastaavia kohteita ei löytynyt.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Kaukosäätimesi",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Valitse kaukosäädin kirjastosta tai avaa .ir-tiedosto nähdäksesi sen painikkeet.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Kaukosäätimessä on oltava vähintään yksi painike, jolla on yksilöllinen, muu kuin tyhjä nimi.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Tallenna Flipperiin",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Lataa .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Jaa",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Muokkaa vedosta",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Poista",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Avaimet A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Käyttöoikeusbitit",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Päivityskanava",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Julkaisu",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Lataa palvelimelle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Tuo loki",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Avaa vedos",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Avaa .sub-tiedosto",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Yhdistä USB- ja Bluetooth-laitteet automaattisesti uudelleen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Muodosta yhteys uudelleen taustalla",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Liitä tallennustila automaattisesti ChromeOS:ssä",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Avaa .ir-tiedosto",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Näyttöpohja ei ole käytettävissä",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Näytön suoratoisto käynnistyy…"
+  },
+  "screenConnectionClosed": {
+    "message": "Näyttöyhteys suljettu"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Odotetaan ensimmäistä näyttöruutua…"
+  },
+  "screenNoFrame": {
+    "message": "Näyttöruutua ei saatu."
+  },
+  "screenFullscreen": {
+    "message": "Koko näyttö"
+  },
+  "screenExitFullscreen": {
+    "message": "Poistu koko näytön tilasta"
+  },
+  "remoteConnectionClosed": {
+    "message": "Kaukosäädinyhteys suljettiin"
+  },
+  "remoteNoFrame": {
+    "message": "Näyttöruutua ei saatu. Yritä suoratoistoa uudelleen tai tarkista Flipper-yhteys."
+  },
+  "screenScreenshotFailed": {
+    "message": "Näyttökuvan ottaminen epäonnistui"
+  },
+  "screenInvalidFrame": {
+    "message": "Virheellinen näyttöruutu"
+  },
+  "screenInvalidFrameData": {
+    "message": "Virheelliset näyttöruudun tiedot"
+  },
+  "screenInvalidOrientation": {
+    "message": "Virheellinen näytön suunta"
+  },
+  "consoleConnectUsb": {
+    "message": "Yhdistä Flipper USB:n kautta käyttääksesi konsolia."
+  },
+  "consoleOpening": {
+    "message": "Odotetaan käynnissä olevien toimintojen päättymistä ja avataan konsoli…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Konsoliyhteys suljettiin"
+  },
+  "consoleActive": {
+    "message": "CLI on aktiivinen. Muut Flipper-toiminnot eivät ole käytettävissä ennen kuin poistut tältä sivulta."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Kaukosäätimestä ei voi poistua, kun koko näytön tila on käytössä."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Escape-näppäimen kaappaus ei ole käytettävissä. Käytä Backspace- tai Takaisin-painiketta."
+  },
+  "screenEscapeInstructions": {
+    "message": "Poistu koko näytön tilasta pitämällä Escape-näppäintä painettuna; pitkää Takaisin-painallusta varten käytä Backspace-näppäintä."
+  },
+  "screenEscapeFailed": {
+    "message": "Escape-näppäimen kaappaus epäonnistui: $ERROR$. Käytä Backspace- tai Takaisin-painiketta.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Koko näytön tilaan siirtyminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Koko näytön tilasta poistuminen epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flipper-yhteyspalvelin ei vastannut"
+  },
+  "bridgePermissionRequired": {
+    "message": "Tämä toiminto edellyttää käyttöoikeutta kohteeseen $ORIGIN$.",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial ei ole käytettävissä tässä selaimessa"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome ei säilyttänyt valittua sarjaporttia"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Sarjaportin pariliitoksen muodostaminen peruutettiin tai epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth ei ole käytettävissä tässä selaimessa"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Valitse Flipper laitevalitsimesta. Pidä se hereillä ja vahvista sama numerokoodi ChromeOS:ssä ja Flipperissä."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS ei tarjonnut tälle laitteelle GATT-palvelinta"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Muodostetaan yhteyttä. Vahvista sama numerokoodi ChromeOS:ssä ja Flipperissä."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS ei saanut muodostettua suojattua paria laitteen $DEVICE$ kanssa. Pidä Flipper hereillä ja vahvista koodi, kun ChromeOS pyytää sitä.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Pariliitos muodostettu. Yhdistetään Flipperin RPC-palveluun."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Selaimen laiterajapinnat eivät ole käytettävissä"
+  },
+  "hostConnectFirst": {
+    "message": "Yhdistä ensin Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Yhteyden muodostaminen peruutettiin"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Odotetaan valtuutettua Flipper-laitetta…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Odotetaan valtuutettua Flipper-laitetta… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Laite ei ole käytettävissä konsolin ollessa aktiivinen"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Sulje muut käynnissä olevat näytöt ennen laiteohjelmiston asentamista"
+  },
+  "hostUpdateBusy": {
+    "message": "Laiteohjelmistopäivitys on jo käynnissä"
+  },
+  "hostConsoleBusy": {
+    "message": "Konsoli on jo toisen välilehden käytössä"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flipperin Bluetooth-palvelu tukee RPC:tä, ei vuorovaikutteista CLI:tä. Yhdistä USB:n kautta."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipperin yhteys katkesi RPC-vastausta odotettaessa"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Pysäytä näytön suoratoisto ennen konsolin avaamista"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipperin yhteys katkesi"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipperin yhteys katkesi konsolia avattaessa"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI:n avaaminen epäonnistui: $ERROR$; RPC-yhteyden palautus epäonnistui: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Virheellinen Flipper-näyttöruutu"
+  },
+  "hostCliNotActive": {
+    "message": "CLI-istunto ei ole aktiivinen tässä välilehdessä"
+  },
+  "hostInvalidCliInput": {
+    "message": "Virheellinen CLI-syöte"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Sulje konsoli käyttääksesi Flipperin RPC-toimintoja"
+  },
+  "hostUnknownCommand": {
+    "message": "Tuntematon Flipper-komento: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Näytön suoratoisto ei ole käytettävissä laiteohjelmistopäivityksen aikana"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Sulje konsoli käyttääksesi kaukosäädintä"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flipperin taustaprosessi ei vastannut. Lataa laajennus uudelleen ja avaa FlipperDock uudelleen."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Laajennusvalikon rekisteröinti epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flipperin tallennustilan liittäminen automaattisesti epäonnistui: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Laiteohjelmistotoiminnon omistaja puuttuu"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Toiminnon omistaja puuttuu"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Virheellinen automaattisen yhteydenmuodostuksen määritys"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Automaattisen yhteydenmuodostuksen asetuksen arvon on oltava totuusarvo"
+  },
+  "offscreenConsoleGone": {
+    "message": "Konsolivälilehti ei ole enää käytettävissä"
+  },
+  "offscreenRemoteGone": {
+    "message": "Kaukosäädinvälilehti ei ole enää käytettävissä"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Valtuutettua Flipper-Bluetooth-laitetta ei ole. Muodosta Bluetooth-yhteys valitsemalla ensin Yhdistä."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "tämä Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS ei muodostanut suojattua pariliitosta laitteen $DEVICE$ kanssa. Web Bluetooth ei voi syöttää Flipperin pääsyavainta. Avaa ChromeOS:n Bluetooth-asetukset, poista tarvittaessa tämän Flipperin pariliitos, aloita pariliitoksen muodostaminen Flipperistä, vahvista näytetty PIN ChromeOS:n asetuksissa ja muodosta sitten yhteys uudelleen täällä.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Pariliitetty laite ei tarjoa Flipperin sarjaporttipalvelua. Poista laitepariliitos ChromeOS:ssä ja muodosta pariliitos uudelleen Flipper Zeron kanssa."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth-laite ei ole yhdistetty"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Tietojen kirjoittaminen Bluetooth-laitteeseen epäonnistui"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Valtuutettua Flipperin sarjaporttia ei ole. Anna käyttöoikeus valitsemalla Yhdistä."
+  },
+  "serialOpenFailed": {
+    "message": "Flipperin sarjaporttia ei voitu avata"
+  },
+  "serialNoStreams": {
+    "message": "Sarjaportissa ei ole luettavaa eikä kirjoitettavaa virtaa"
+  },
+  "serialNotOpen": {
+    "message": "Sarjaportti ei ole avoinna"
+  },
+  "serialWriteFailed": {
+    "message": "Tietojen kirjoittaminen sarjaporttiin epäonnistui"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Laiteyhteys suljettiin kesken toiminnon"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Liitettävissä olevaa Flipper-tallennustilan juurihakemistoa ei ole saatavilla"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper ei palauttanut käyttökelpoisia laitteen tietoja"
+  },
+  "deviceSdCard": {
+    "message": "SD-kortti"
+  },
+  "deviceInternal": {
+    "message": "Sisäinen"
+  },
+  "providerMountUnavailable": {
+    "message": "ChromeOS:n Tiedostot-sovelluksen liittäminen ei ole käytettävissä tällä alustalla"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Yhdistä Flipper ennen tallennustilan liittämistä"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper-yhteys katkesi"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper ei kuitannut start_rpc_session-komentoa",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC-asiakas suljettiin"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC-asiakas on suljettu"
+  },
+  "rpcCommandTimeout": {
+    "message": "RPC-komennon $ID$ aikakatkaisu",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI-istunto on suljettu"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Hae tästä luettelosta",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "tr",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Genel Bakış"
+  },
+  "navArchive": {
+    "message": "Arşiv"
+  },
+  "navFiles": {
+    "message": "Dosyalar"
+  },
+  "navConsole": {
+    "message": "Konsol"
+  },
+  "navRemote": {
+    "message": "Uzaktan Kumanda"
+  },
+  "navNfc": {
+    "message": "NFC Araçları"
+  },
+  "navPulse": {
+    "message": "Darbe Grafiği"
+  },
+  "navInfrared": {
+    "message": "Kızılötesi"
+  },
+  "navApps": {
+    "message": "Uygulamalar"
+  },
+  "fileTypeFile": {
+    "message": "dosya"
+  },
+  "fileTypeDirectory": {
+    "message": "klasör"
+  },
+  "fileOpenFolder": {
+    "message": "$NAME$ klasörünü aç",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "$NAME$ dosyasını indir",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "$NAME$ dosyasını paylaş",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "$NAME$ dosyasını çalıştır",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "$NAME$ dosyasını yeniden adlandır",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "$NAME$ dosyasını sil",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "$NUMBER$. düğmenin adı",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "$NAME$ öğesini yukarı taşı",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "$NAME$ öğesini aşağı taşı",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "$NAME$ öğesini sil",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Önce bir Flipper Zero bağlayın"
+  },
+  "activityError": {
+    "message": "Hata: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "$DEVICE$ cihazına bağlandı",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Depolama alanı listelenemedi"
+  },
+  "filesConfirmDelete": {
+    "message": "$NAME$ silinsin mi?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Yeni ad"
+  },
+  "filesReadFailed": {
+    "message": "$PATH$ okunamadı",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "$COUNT$ dosya yüklendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "$COUNT$ dosya yüklendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ dosya tarayıcı depolama alanına eşitlendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ dosya tarayıcı depolama alanına eşitlendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Önbellekte dosya yok."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nTarayıcı önbelleği temizlensin mi?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Tarayıcı önbelleği temizlendi"
+  },
+  "filesMountFailed": {
+    "message": "Flipper depolama alanı bağlanamadı"
+  },
+  "filesNoRemoteApp": {
+    "message": ".$EXTENSION$ uzantısı için kullanılabilir bir uzaktan uygulama yok",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$, $APP$ uygulamasına yüklendi. Etkileşim kurmak için uzaktan kumanda görünümünü kullanın.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ nonce yakalaması hazır.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ nonce yakalaması hazır.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Geçerli cuid/nonce kaydı bulunamadı."
+  },
+  "nfcLogInstructions": {
+    "message": "Flipper günlüğünü /ext/nfc/.mfkey32.log konumundan okuyun veya günlüğü elle içe aktarın.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Önce bir nonce günlüğü yükleyin"
+  },
+  "nfcCracking": {
+    "message": "$CURRENT$/$TOTAL$ kırılıyor…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "$COUNT$ anahtar kurtarıldı:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "$COUNT$ anahtar kurtarıldı:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Hiçbir anahtar kurtarılamadı."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Kurtarılan anahtarlar Flipper kullanıcı sözlüğüne eklendi"
+  },
+  "nfcDumpValid": {
+    "message": "NFC dökümü geçerli"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Dosya türü 'Flipper NFC device' olmalıdır.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Dökümde UID yok."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ geçersiz onaltılık karakterler içeriyor.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ kaydedildi",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ örnek",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ örnek",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ örnek · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ örnek · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Ürün yazılımı sürümü karşılaştırılamıyor."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Bir güncelleme var."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Yüklü ürün yazılımı, seçilen sürümden daha yeni."
+  },
+  "firmwareUpToDate": {
+    "message": "Ürün yazılımınız güncel."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Dosyadan yükle"
+  },
+  "firmwareReinstall": {
+    "message": "Ürün yazılımını yeniden yükle"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Flipper'ın yeniden başlaması bekleniyor."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Ürün yazılımını yüklemek için bir Flipper bağlayın."
+  },
+  "firmwareChecking": {
+    "message": "Güncellemeler denetleniyor…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Güncellemeler denetlenemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Ürün yazılımı güncellemelerini denetle."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Cihaz hedefi bilinmiyor. Uzaktan ürün yazılımı seçilemiyor."
+  },
+  "firmwareNoRelease": {
+    "message": "Bu kanalda uyumlu bir sürüm yok."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Ürün yazılımı denetimi başarısız oldu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Ürün yazılımı izni denetlenemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Bir .tgz ürün yazılımı paketi seçin"
+  },
+  "firmwareInspectFailed": {
+    "message": "Ürün yazılımı incelenemedi"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Uyumlu ürün yazılımı dosyası yok"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Etkin Flipper işlemi durdurulup bu ürün yazılımı yüklensin mi?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Güncelleme başlamadan önce Flipper bağlantısı değişti"
+  },
+  "firmwareStaging": {
+    "message": "Güncelleme hazırlanıyor…"
+  },
+  "firmwarePreparing": {
+    "message": "Güncelleme hazırlanıyor…"
+  },
+  "firmwareUpdating": {
+    "message": "Ürün yazılımı güncelleniyor…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Ürün yazılımı güncelleniyor… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Güncelleme modunda yeniden başlatılıyor…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Ürün yazılımı güncellemesi başladı. FlipperDock, yeniden başlatmanın ardından yeniden bağlanacak."
+  },
+  "firmwareStartedManual": {
+    "message": "Ürün yazılımı güncellemesi başladı. Yeniden başlatmanın ardından elle yeniden bağlanın."
+  },
+  "firmwareInstallFailed": {
+    "message": "Ürün yazılımı yüklenemedi"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Ürün yazılımı sunucusuna erişim izni gerekiyor"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Ürün yazılımı dizini $STATUS$ durumunu döndürdü",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Ürün yazılımı arşivinin sağlama toplamı eşleşmiyor"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipper hedefi bilinmiyor"
+  },
+  "firmwareNoManifest": {
+    "message": "Ürün yazılımı arşivinde güncelleme manifesti yok"
+  },
+  "firmwareRejected": {
+    "message": "Flipper güncellemeyi reddetti: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Ürün yazılımı indirme isteği $STATUS$ durumunu döndürdü",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Bu tarayıcı Gzip arşivlerini desteklemiyor"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Ürün yazılımı arşivinde güvenli olmayan yol: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Bağlantı başarısız oldu"
+  },
+  "alertPlayed": {
+    "message": "Flipper'da uyarı çalındı"
+  },
+  "alertFailed": {
+    "message": "Uyarı çalınamadı"
+  },
+  "detailsDevice": {
+    "message": "Flipper Cihazı"
+  },
+  "detailsTransport": {
+    "message": "İletim türü"
+  },
+  "detailsSerial": {
+    "message": "seri"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Radyo yığını"
+  },
+  "detailsStorage": {
+    "message": "Depolama alanı"
+  },
+  "detailsPower": {
+    "message": "Güç"
+  },
+  "detailsOther": {
+    "message": "Diğer"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf sürümü"
+  },
+  "settingsSaveFailed": {
+    "message": "Ayar kaydedilemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Otomatik yeniden bağlanma başlatılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Kızılötesi"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Gönder"
+  },
+  "archiveSending": {
+    "message": "Gönderiliyor…"
+  },
+  "archiveEmulate": {
+    "message": "Taklit et"
+  },
+  "archiveEmulating": {
+    "message": "Taklit ediliyor…"
+  },
+  "archiveOpenRemote": {
+    "message": "Uzaktan kumandayı aç"
+  },
+  "archiveRemoteOpen": {
+    "message": "Uzaktan kumanda açılıyor…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz sinyali"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC kartı"
+  },
+  "archiveRfidKey": {
+    "message": "RFID anahtarı"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton anahtarı"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ düğme",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ düğme",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ düğme · uzaktan kumanda düzeni",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ düğme · uzaktan kumanda düzeni",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "$NAME$ öğesini favorilerden kaldır",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "$NAME$ öğesini favorilere ekle",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Tümü"
+  },
+  "archiveDeleted": {
+    "message": "Silinenler"
+  },
+  "archiveSyncProgress": {
+    "message": "$TOTAL$ öğeden $CURRENT$ tanesi eşitleniyor",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Flipper ile eşitleniyor…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · çevrimdışı kopya",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Bağlı değil"
+  },
+  "archiveSyncTitle": {
+    "message": "Anahtarları Flipper ile eşitle"
+  },
+  "archiveConnectToSync": {
+    "message": "Eşitlemek için Flipper'ınızı bağlayın"
+  },
+  "archiveSyncing": {
+    "message": "Eşitleniyor"
+  },
+  "archiveSync": {
+    "message": "Eşitle"
+  },
+  "archiveAllKeys": {
+    "message": "Tüm anahtarlar"
+  },
+  "archiveDeletedKeys": {
+    "message": "Silinen anahtarlar"
+  },
+  "archiveDetailsFor": {
+    "message": "$NAME$ ayrıntıları",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Anahtar ayrıntıları"
+  },
+  "archiveSearchEmpty": {
+    "message": "Aramanızla eşleşen anahtar yok"
+  },
+  "archiveEmpty": {
+    "message": "Arşiviniz boş"
+  },
+  "archiveConnect": {
+    "message": "Flipper'ınızı bağlayın"
+  },
+  "archiveNoFavorites": {
+    "message": "Henüz favori yok"
+  },
+  "archiveNothingDeleted": {
+    "message": "Silinen öğe yok"
+  },
+  "archiveNoKeys": {
+    "message": "Burada henüz anahtar yok"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Başka bir ad, protokol veya not deneyin."
+  },
+  "archiveEmptyHint": {
+    "message": "Flipper'a kaydettiğiniz anahtarları getirmek için eşitleyin."
+  },
+  "archiveConnectHint": {
+    "message": "Kayıtlı anahtarlarınızı indirmek için bağlanın. Çevrimdışı görüntülemek üzere bu tarayıcıda saklanırlar."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Buraya sabitlemek için bir anahtarın yıldızına dokunun."
+  },
+  "archiveNoKeysHint": {
+    "message": "Flipper'a kaydettiğiniz anahtarlar eşitlemeden sonra burada görünür."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper başka bir arşiv işlemiyle meşgul"
+  },
+  "archiveNeverSynced": {
+    "message": "Hiç eşitlenmedi"
+  },
+  "archiveSyncedNow": {
+    "message": "Az önce eşitlendi"
+  },
+  "archiveSyncedMinutes": {
+    "message": "$COUNT$ dk önce eşitlendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "$COUNT$ sa önce eşitlendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "$COUNT$ gün önce eşitlendi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ bu uzaktan kumandada tanımlı değil",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Bu tarayıcıda paylaşım kullanılamıyor. Anahtar bunun yerine indirildi."
+  },
+  "archiveShareCancelled": {
+    "message": "Paylaşım iptal edildi veya kullanılabilir bir paylaşım hedefi yoktu."
+  },
+  "archiveShareFailed": {
+    "message": "Paylaşılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Anahtar indirildi."
+  },
+  "archiveDownloadFailed": {
+    "message": "İndirilemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Favorilerden kaldır"
+  },
+  "archiveAddFavorite": {
+    "message": "Favorilere ekle"
+  },
+  "archiveRestoreKey": {
+    "message": "Anahtarı geri yükle"
+  },
+  "archiveChangesSaved": {
+    "message": "Değişiklikler buraya kaydedildi ve sonraki eşitlemede yüklenecek."
+  },
+  "archiveConnectToSend": {
+    "message": "Bu anahtarı göndermek için Flipper'ınızı bağlayın."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Bu anahtarı taklit etmek için Flipper'ınızı bağlayın."
+  },
+  "archiveConnectedClose": {
+    "message": "Bağlandı · Kapat"
+  },
+  "archiveStarting": {
+    "message": "Başlatılıyor…"
+  },
+  "archiveStopping": {
+    "message": "Durduruluyor…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper meşgul"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Bu frekansa izin verilmiyor"
+  },
+  "archiveActionFailed": {
+    "message": "İşlem tamamlanamadı"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Flipper'da başka bir uygulama çalışıyor. Uygulamayı kapatıp yeniden deneyin."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Flipper'ınızın bölgesinde bu frekansta yayın yapılamaz."
+  },
+  "archiveInvalidPath": {
+    "message": "Arşiv yolu değil: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Anahtar bulunamadı"
+  },
+  "archiveNameEmpty": {
+    "message": "Ad boş olamaz"
+  },
+  "archiveNameExists": {
+    "message": "\"$NAME$\" adlı bir anahtar zaten var",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Kızılötesi dosyası okunamıyor"
+  },
+  "infraredEditHint": {
+    "message": "Düğmeleri yeniden adlandırın, kaldırın veya sıralarını değiştirin."
+  },
+  "nfcBlockLengthOne": {
+    "message": "$BLOCK$ bloğunda tam olarak $COUNT$ onaltılık bayt olmalı (ör. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "$BLOCK$ bloğunda tam olarak $COUNT$ onaltılık bayt olmalı (ör. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "$NAME$ dökümünü düzenle",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blok"
+  },
+  "nfcRaw": {
+    "message": "ham"
+  },
+  "nfcSector": {
+    "message": "$NUMBER$. sektör",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "$NUMBER$. blok",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Düğme"
+  },
+  "infraredShutter": {
+    "message": "Deklanşör"
+  },
+  "directionUp": {
+    "message": "Yukarı"
+  },
+  "directionDown": {
+    "message": "Aşağı"
+  },
+  "directionLeft": {
+    "message": "Sol"
+  },
+  "directionRight": {
+    "message": "Sağ"
+  },
+  "infraredVolumeUp": {
+    "message": "sesi artır"
+  },
+  "infraredVolumeDown": {
+    "message": "sesi azalt"
+  },
+  "infraredChannelUp": {
+    "message": "kanalı artır"
+  },
+  "infraredChannelDown": {
+    "message": "kanalı azalt"
+  },
+  "infraredVolumeShort": {
+    "message": "Ses"
+  },
+  "infraredChannelShort": {
+    "message": "Kanal"
+  },
+  "infraredPage": {
+    "message": "$NUMBER$. sayfa",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Kategoriler"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Kızılötesi katalog düzeyi eksik"
+  },
+  "infraredDiscardChanges": {
+    "message": "Bu uzaktan kumandada kaydedilmemiş değişiklikler silinsin mi?"
+  },
+  "infraredBusy": {
+    "message": "Başka bir kızılötesi işlemi zaten devam ediyor"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ düğme · Kaydedilmemiş değişiklikler",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ düğme · Kaydedilmemiş değişiklikler",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Düzenlemeyi bitir"
+  },
+  "infraredEditingHint": {
+    "message": "Düğmeleri yeniden adlandırın, kaldırın veya taşıyın. Değişiklikler kaydedilene kadar yalnızca bu cihazda kalır."
+  },
+  "infraredSendHint": {
+    "message": "Flipper'ınızdan göndermek için bir düğme seçin."
+  },
+  "infraredConnectHint": {
+    "message": "Sinyal göndermek veya bu uzaktan kumandayı kaydetmek için bir Flipper bağlayın."
+  },
+  "infraredConnectFirst": {
+    "message": "Önce bir Flipper bağlayın"
+  },
+  "infraredSent": {
+    "message": "$NAME$ gönderildi.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "$PATH$ değiştirilsin mi?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Flipper'a kaydedildi."
+  },
+  "infraredDownloadStarted": {
+    "message": "İndirme başladı."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Desteklenmeyen Flipper kızılötesi dosyası"
+  },
+  "infraredNoButtons": {
+    "message": "Bu kızılötesi dosyasında düğme yok"
+  },
+  "infraredInvalidButton": {
+    "message": "Bu kızılötesi dosyasında geçersiz bir düğme var"
+  },
+  "pulseNoRawData": {
+    "message": "Bu dosyada RAW_Data örneği bulunamadı",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas desteklenmiyor"
+  },
+  "infraredCatalogStatus": {
+    "message": "Kızılötesi katalog $STATUS$ durumunu döndürdü",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Kızılötesi katalog yanıtı geçersiz"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Kızılötesi katalog listesi geçersiz"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Kızılötesi katalog girdisi geçersiz"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Kızılötesi uzaktan kumanda içeriği geçersiz"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Flipper RPC sürümü belirlenemiyor"
+  },
+  "infraredTemporaryExists": {
+    "message": "Geçici kızılötesi dosyası zaten var"
+  },
+  "infraredCloseFailed": {
+    "message": "Kızılötesi kapatılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "$PATH$ kaldırılamadı: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protokol"
+  },
+  "fieldFrequency": {
+    "message": "Frekans"
+  },
+  "fieldPreset": {
+    "message": "Önayar"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Anahtar"
+  },
+  "fieldDuration": {
+    "message": "Süre"
+  },
+  "fieldKeyType": {
+    "message": "Anahtar türü"
+  },
+  "fieldData": {
+    "message": "Veri"
+  },
+  "fieldDeviceType": {
+    "message": "Cihaz türü"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic türü"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Düğmeler"
+  },
+  "fieldProtocols": {
+    "message": "Protokoller"
+  },
+  "deviceUnknown": {
+    "message": "Bilinmiyor"
+  },
+  "deviceUnavailable": {
+    "message": "Kullanılamıyor"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ kullanılıyor / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "$TRANSPORT$ üzerinden bağlı.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "MFKey nonce verisi geçersiz"
+  },
+  "mfkeyNoKey": {
+    "message": "Hiçbir anahtar kurtarılamadı"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 zaman aşımına uğradı"
+  },
+  "appsLoadCatalog": {
+    "message": "Kataloğu yükle"
+  },
+  "appsRefresh": {
+    "message": "Yenile"
+  },
+  "appsUpdate": {
+    "message": "Güncelle"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Katalog izni denetlenemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Güncelleme denetimi kullanılamıyor: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Yüklü uygulamalar yükleniyor…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Yüklü uygulamalar yükleniyor… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Yüklü uygulamalar okunamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Cihaz bağlantısı değişti"
+  },
+  "appsInstalling": {
+    "message": "$NAME$ yükleniyor",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "$NAME$ yüklemesi tamamlandı",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "$NAME$ yüklemesi tamamlandı. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "$NAME$ yüklenemedi: $ERROR$. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "$NAME$ güncelleniyor",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "$NAME$ güncellemesi tamamlandı",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "$NAME$ güncellemesi tamamlandı. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "$NAME$ güncellenemedi: $ERROR$. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "$NAME$ kaldırılıyor",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ kaldırıldı",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ kaldırıldı. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "$NAME$ kaldırılamadı: $ERROR$. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Listeyi eşitlemek için yüklü uygulamaları yenileyin."
+  },
+  "appsMayHaveChanged": {
+    "message": "Yüklü uygulamalar değişmiş olabilir. Listeyi eşitlemek için yenileyin."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Uygulama kategorisi kullanılamıyor"
+  },
+  "appsUpdatingProgress": {
+    "message": "$TOTAL$ öğeden $CURRENT$ tanesi güncelleniyor: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$TOTAL$ uygulamadan $UPDATED$ tanesi güncellendi.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$TOTAL$ uygulamadan $UPDATED$ tanesi güncellendi.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$TOTAL$ uygulamadan $UPDATED$ tanesi güncellendi. Başarısız: $FAILURES$. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$TOTAL$ uygulamadan $UPDATED$ tanesi güncellendi. Başarısız: $FAILURES$. Listeyi eşitlemek için yüklü uygulamaları yenileyin.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Bilinmeyen kategori"
+  },
+  "appsLoadingCatalog": {
+    "message": "Katalog yükleniyor…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Uygulamalara göz atmak için resmi kataloğu yükleyin."
+  },
+  "appsConnectToView": {
+    "message": "Yüklü uygulamaları görmek için bir Flipper Zero bağlayın."
+  },
+  "appsLoadForUpdates": {
+    "message": "Güncellemeleri denetlemek için kataloğu yükleyin."
+  },
+  "appsConfirmUninstall": {
+    "message": "$NAME$ kaldırılsın mı? Uygulama verileri korunacak.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "$NAME$ açılamadı: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Uygulama kataloğu yanıtı geçersiz"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Uygulama kataloğu yanıtı eksik"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Katalog varlığı beklenmeyen bir kaynaktan geliyor"
+  },
+  "catalogRequestFailed": {
+    "message": "Uygulama kataloğu isteği başarısız oldu ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Uygulama kataloğu listesi geçersiz"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Cihaz ürün yazılımı hedefi/API bilgisi kullanılamıyor; güncellemeler denetlenemiyor"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Yükleme manifesti yolu geçersiz"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Birden fazla manifest $PATH$ yolunu gösteriyor",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Kalan $COUNT$ uygulama: cihaz bağlantısı değişti",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Kalan $COUNT$ uygulama: cihaz bağlantısı değişti",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Uygulama dosya adı geçersiz"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Manifest değeri geçersiz"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Bağlı cihazda hedef/API üst verisi yok"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Yükleme yolu geçersiz"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Uygulama derleme isteği başarısız oldu ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Uygulama derlemesi geçerli bir FAP ikilisi değil"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Uygulama simgesi isteği başarısız oldu ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Yükleme, $PATH$ öğesinin üzerine yazacak",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "$PATH$ geri yüklenemedi: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "$PATH$ temizlenemedi: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; kurtarma başarısız oldu: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Uygulama yüklendi ancak yedek temizlenemedi: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Yüklü uygulamanın yolu geçersiz"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Uygulama kaldırıldı ancak manifesti kaldırılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Aç"
+  },
+  "appsInstall": {
+    "message": "Yükle"
+  },
+  "appsAll": {
+    "message": "Tüm uygulamalar"
+  },
+  "appsUpdateAll": {
+    "message": "Tümünü güncelle ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Sürüm $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Sürüm bilinmiyor"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Güncellemeler kullanılamıyor",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "Flipper Zero için FlipperDock"
+  },
+  "extensionDescription": {
+    "message": "Flipper Zero'nuzu Chrome ve ChromeOS üzerinden yönetin, keşfedin, güncelleyin ve denetleyin."
+  },
+  "actionTitle": {
+    "message": "FlipperDock'u aç"
+  },
+  "menuOpenRemote": {
+    "message": "Uzaktan Kumanda'yı pencerede aç"
+  },
+  "menuOpenConsole": {
+    "message": "Konsol'u pencerede aç"
+  },
+  "menuMountStorage": {
+    "message": "Flipper depolama alanını Dosyalar'a bağla"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome pencereyi oluşturamadı"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Depolama alanını bağlamadan önce FlipperDock'ta bir Flipper bağlayın"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$, ChromeOS Dosyalar'a bağlandı",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Depolama alanı bağlanamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Pencere açılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Bağlan"
+  },
+  "disconnect": {
+    "message": "Bağlantıyı kes"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "connecting": {
+    "message": "Bağlanıyor…"
+  },
+  "disconnected": {
+    "message": "Bağlantı kesildi"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Bağlantı durumu kullanılamıyor"
+  },
+  "connectionStatusFailed": {
+    "message": "Bağlantı durumu alınamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Bağlantı türü"
+  },
+  "chooseDevice": {
+    "message": "Cihaz seç"
+  },
+  "remoteControlTitle": {
+    "message": "Uzaktan kumanda"
+  },
+  "deviceConsoleTitle": {
+    "message": "Cihaz konsolu"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Arşiv",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Anahtarlarda ara",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Anahtarları, notları ve protokolleri ara",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Anahtar kategorileri",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Anahtarlar",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Favoriler",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Filtreleri temizle",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Şimdi eşitle",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "Tamam",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Uzaktan kumanda sayfaları",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Notu var",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Henüz eşitlenmedi",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Ayrıntıları kapat",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Anahtar adı",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Anahtarı yeniden adlandır",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Bu anahtar silindi. Sonraki eşitlemede Flipper'ınızdan kaldırılacak.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Flipper'ı okuyucunun yakınına tutun. İşiniz bittiğinde Durdur'a dokunun.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Uzaktan kumanda",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Flipper'da açılıyor…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Bu uzaktan kumandayı kullanmak için Flipper'ınızı bağlayın.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Ayrıntılar",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Kopyala",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Not",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Bir not ekleyin. Bu tarayıcıda saklanır.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "İptal",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Anahtarı sil",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Bunun yerine indir",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Kaydedilen veriler",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Kapat",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Dökümü düzenle",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Düzenleyiciyi kapat",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Ham döküm",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Düzenlemek için bir bloğa dokunun",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Geri al",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "İptal",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Değişiklikleri kaydet",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "İptal",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Kaydet",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Düğmeleri düzenle",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Uzaktan kumandada benzersiz ve boş olmayan bir ada sahip en az bir düğme olmalıdır.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome yardımcı uygulaması",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Başlamak için USB veya Bluetooth üzerinden bir Flipper Zero bağlayın.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Uzaktan Kumanda'yı aç",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Ekranını görüntülemek için bir Flipper bağlayın.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Ekranı yeniden dene",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Uyarıyı çal",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Dosyalar'a bağla",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Cihaz bilgisi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Gelişmiş ayrıntılar",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Ürün yazılımı",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Derleme tarihi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD kart",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Donanım",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radyo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Pil",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Ürün yazılımı güncellemesi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Yüklenmedi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Ürün yazılımı güncellemelerini denetleyin.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Hazırlanıyor…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Güncellemeleri denetle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Ürün yazılımını yükle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Dosyadan yükle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Gelişmiş seçenekler",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Kararlı (önerilen)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (ön sürüm)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Geliştirme (kararsız)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Yerel paketi incele",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper dosyaları",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Yenile",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Üst klasör",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Klasörü yerel olarak eşitle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Önbelleğe alınan dosyalar",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "ChromeOS Dosyalar'a bağla",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Geçerli Flipper yolu",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Ad",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Tür",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Boyut",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Eylemler",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Cihaz konsolu",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI terminali",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab tuşu cihaza gönderilir. Terminal odağını kaldırmak için Shift+Tab tuşlarına basın.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Çıktıyı kopyala",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Tam ekran",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Uzaktan kumanda",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Uzaktan Kumanda klavye girişi",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Canlı Flipper ekranı",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Yön denetimleri",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Yukarı",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Sol",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "Tamam",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Sağ",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Aşağı",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Geri",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Ekran görüntüsünü kaydet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Flipper'ın kilidini aç",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Akışı yeniden dene",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Ok tuşları, Enter ve Escape veya Backspace · Uzun basış için basılı tutun",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC araçları",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "MFKey32 nonce değerlerini çöz",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Flipper'dan yükle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Anahtarları kurtar",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Nonce günlüğü yüklenmedi.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "NFC dökümünü düzenle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Doğrula",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Flipper'a kaydet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Taklit et",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC döküm düzenleyicisi",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Darbe grafiği",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Sığdır",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Darbe dizisini incelemek için bir Flipper Sub-GHz RAW dosyası içe aktarın.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Ana içeriğe geç",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Birincil",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Etkinlik",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Ayarlar",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "İşleniyor",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Kapat",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Temizle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "FlipperDock pencereleri kapalıyken de yeniden bağlanmayı dene. Tarayıcı ve cihazın kullanılabilirliği yeniden bağlanmayı etkileyebilir.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Bir cihaz bağlandığında tercih edilen depolama alanını bağla.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Uygulamalar",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Uygulama listeleri",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Tüm uygulamalar",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Yüklü",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Uygulamalarda ara",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Uygulamaları sırala",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Yeni güncellemeler",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Yeni sürümler",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Eski güncellemeler",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Eski sürümler",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Uygulama kategorileri",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Uygulama bulunamadı.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Güncelle",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Aç",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Kaldır",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Yüklü uygulama bulunamadı.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Daha fazla yükle",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Sil",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "İndir",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Paylaş",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Çalıştır",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Yeniden adlandır",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Sil",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Kızılötesi uzaktan kumandalar",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Bir uzaktan kumandaya göz atın veya kendi .ir dosyanızı açın.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Uzaktan kumanda kitaplığı",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Geri",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Resmi Flipper kızılötesi kataloğunda bir uzaktan kumanda bulun.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Kitaplığa göz at",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Adlara göre filtrele",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Yükleniyor…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Yeniden dene",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Eşleşen girdi yok.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Uzaktan kumandanız",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Düğmelerini görmek için kitaplıktan bir uzaktan kumanda seçin veya bir .ir dosyası açın.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Uzaktan kumandada benzersiz ve boş olmayan bir ada sahip en az bir düğme olmalıdır.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Flipper'a kaydet",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": ".ir dosyasını indir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Paylaş",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Dökümü düzenle",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Sil",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " A / B anahtarları",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Erişim bitleri",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Güncelleme kanalı",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Sürüm",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Yükle",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Günlüğü içe aktar",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Dökümü aç",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": ".sub dosyasını aç",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " USB ve Bluetooth cihazlarına otomatik olarak yeniden bağlan",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Arka planda yeniden bağlan",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " ChromeOS'ta depolama alanını otomatik olarak bağla",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": ".ir dosyasını aç",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Ekran tuvali kullanılamıyor",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Ekran akışı başlatılıyor…"
+  },
+  "screenConnectionClosed": {
+    "message": "Ekran bağlantısı kapandı"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "İlk ekran karesi bekleniyor…"
+  },
+  "screenNoFrame": {
+    "message": "Ekran karesi alınmadı."
+  },
+  "screenFullscreen": {
+    "message": "Tam ekran"
+  },
+  "screenExitFullscreen": {
+    "message": "Tam ekrandan çık"
+  },
+  "remoteConnectionClosed": {
+    "message": "Uzaktan kumanda bağlantısı kapandı"
+  },
+  "remoteNoFrame": {
+    "message": "Ekran karesi alınmadı. Akışı yeniden deneyin veya Flipper bağlantısını denetleyin."
+  },
+  "screenScreenshotFailed": {
+    "message": "Ekran görüntüsü oluşturulamadı"
+  },
+  "screenInvalidFrame": {
+    "message": "Ekran karesi geçersiz"
+  },
+  "screenInvalidFrameData": {
+    "message": "Ekran karesi verisi geçersiz"
+  },
+  "screenInvalidOrientation": {
+    "message": "Ekran yönü geçersiz"
+  },
+  "consoleConnectUsb": {
+    "message": "Konsolu kullanmak için USB üzerinden bir Flipper bağlayın."
+  },
+  "consoleOpening": {
+    "message": "Etkin işlemlerin bitmesi ve konsolun açılması bekleniyor…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Konsol bağlantısı kapandı"
+  },
+  "consoleActive": {
+    "message": "CLI etkin. Bu sayfadan ayrılana kadar diğer Flipper işlemleri kullanılamaz."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Tam ekran etkinken uzaktan kumandadan çıkılamaz."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Escape tuşu yakalanamıyor. Backspace veya Geri düğmesini kullanın."
+  },
+  "screenEscapeInstructions": {
+    "message": "Tam ekrandan çıkmak için Escape tuşunu basılı tutun; Geri düğmesine uzun basmak için Backspace tuşunu kullanın."
+  },
+  "screenEscapeFailed": {
+    "message": "Escape tuşu yakalanamadı: $ERROR$. Backspace veya Geri düğmesini kullanın.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Tam ekrana geçilemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Tam ekrandan çıkılamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flipper bağlantı ana bilgisayarından yanıt alınamadı"
+  },
+  "bridgePermissionRequired": {
+    "message": "Bu işlem için $ORIGIN$ erişim izni gerekiyor",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Bu tarayıcıda Web Serial kullanılamıyor"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome, seçilen seri bağlantı noktasını saklamadı"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Seri bağlantı noktası eşleştirmesi iptal edildi veya başarısız oldu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Bu tarayıcıda Web Bluetooth kullanılamıyor"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Seçiciden Flipper'ınızı seçin. Cihazı uyanık tutun ve ChromeOS ile Flipper'da aynı sayısal kodu onaylayın."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS bu cihaz için bir GATT sunucusu sunmadı"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Bağlanıyor. ChromeOS ve Flipper'da gösterilen sayısal kodu onaylayın."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS, $DEVICE$ ile güvenli eşleşmeyi tamamlayamadı. Flipper'ı uyanık tutun ve ChromeOS istemi göründüğünde sayısal kodu onaylayın.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Eşleştirme tamamlandı. Flipper RPC hizmetine bağlanılıyor."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Tarayıcının cihaz API'leri kullanılamıyor"
+  },
+  "hostConnectFirst": {
+    "message": "Önce bir Flipper'a bağlanın"
+  },
+  "hostConnectionCancelled": {
+    "message": "Bağlantı iptal edildi"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Yetkilendirilmiş bir Flipper bekleniyor…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Yetkilendirilmiş bir Flipper bekleniyor… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Konsol etkinken cihaz kullanılamıyor"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Ürün yazılımını yüklemeden önce diğer canlı ekranları kapatın"
+  },
+  "hostUpdateBusy": {
+    "message": "Ürün yazılımı güncellemesi zaten devam ediyor"
+  },
+  "hostConsoleBusy": {
+    "message": "Konsol başka bir sekmede zaten kullanılıyor"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flipper Bluetooth hizmeti etkileşimli CLI'yi değil, RPC'yi destekler. USB üzerinden bağlanın."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "RPC beklenirken Flipper bağlantısı kesildi"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Konsolu açmadan önce ekran akışını durdurun"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper bağlantısı kesildi"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Konsol açılırken Flipper bağlantısı kesildi"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI açılamadı: $ERROR$; RPC kurtarma başarısız oldu: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Flipper ekran karesi geçersiz"
+  },
+  "hostCliNotActive": {
+    "message": "Bu sekmede CLI oturumu etkin değil"
+  },
+  "hostInvalidCliInput": {
+    "message": "CLI girdisi geçersiz"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Flipper RPC özelliklerini kullanmak için konsolu kapatın"
+  },
+  "hostUnknownCommand": {
+    "message": "Bilinmeyen Flipper komutu: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Ürün yazılımı güncellenirken ekran akışı kullanılamaz"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Uzaktan kumandayı kullanmak için konsolu kapatın"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flipper ekran dışı ana bilgisayarından yanıt alınamadı. Uzantıyı yeniden yükleyip FlipperDock'u tekrar açın."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Uzantı menüsü kaydedilemedi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flipper depolama alanı otomatik olarak bağlanamadı: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Ürün yazılımı etkinliğinin sahibi eksik"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Etkinliğin sahibi eksik"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Yeniden bağlanma yapılandırması geçersiz"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Otomatik yeniden bağlanma ayarı boole türünde olmalıdır"
+  },
+  "offscreenConsoleGone": {
+    "message": "Konsol sekmesi artık kullanılamıyor"
+  },
+  "offscreenRemoteGone": {
+    "message": "Uzaktan kumanda sekmesi artık kullanılamıyor"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Yetkilendirilmiş Flipper Bluetooth cihazı yok. Önce Bağlan bölümünden Bluetooth eşleştirmesi yapın."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "bu Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS, $DEVICE$ ile güvenli bir eşleşme kuramadı. Web Bluetooth, Flipper'ın parolasını giremez. ChromeOS Bluetooth ayarlarını açın, gerekirse bu Flipper'ı unutun, eşleştirmeyi Flipper'dan başlatın, gösterilen PIN'i ChromeOS ayarlarında onaylayın ve ardından buradan yeniden bağlanın.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Eşleştirilmiş cihaz Flipper seri hizmetini sunmuyor. ChromeOS'taki eşleşmeyi kaldırın ve Flipper Zero ile yeniden eşleştirin."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth cihazı bağlı değil"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Bluetooth yazma işlemi başarısız oldu"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Yetkilendirilmiş Flipper seri bağlantı noktası yok. Erişim izni vermek için Bağlan'ı kullanın."
+  },
+  "serialOpenFailed": {
+    "message": "Flipper seri bağlantı noktası açılamadı"
+  },
+  "serialNoStreams": {
+    "message": "Seri bağlantı noktasında okunabilir veya yazılabilir akış yok"
+  },
+  "serialNotOpen": {
+    "message": "Seri bağlantı noktası açık değil"
+  },
+  "serialWriteFailed": {
+    "message": "Seri yazma işlemi başarısız oldu"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Cihaz etkinliği bağlantısı kapandı"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Bağlanabilir bir Flipper depolama kök dizini yok"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper kullanılabilir cihaz bilgisi döndürmedi"
+  },
+  "deviceSdCard": {
+    "message": "SD kart"
+  },
+  "deviceInternal": {
+    "message": "Dahili"
+  },
+  "providerMountUnavailable": {
+    "message": "Bu platformda ChromeOS Dosyalar'a bağlama kullanılamıyor"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Depolama alanını bağlamadan önce bir Flipper bağlayın"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper bağlantısı kesildi"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper start_rpc_session isteğini zamanında onaylamadı",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC istemcisi kapandı"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC istemcisi kapalı"
+  },
+  "rpcCommandTimeout": {
+    "message": "$ID$ komutu için RPC zaman aşımına uğradı",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI oturumu kapalı"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Bu listede ara",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

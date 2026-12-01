@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "vi",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Tổng quan"
+  },
+  "navArchive": {
+    "message": "Lưu trữ"
+  },
+  "navFiles": {
+    "message": "Tệp"
+  },
+  "navConsole": {
+    "message": "Bảng điều khiển"
+  },
+  "navRemote": {
+    "message": "Điều khiển từ xa"
+  },
+  "navNfc": {
+    "message": "Công cụ NFC"
+  },
+  "navPulse": {
+    "message": "Đồ thị xung"
+  },
+  "navInfrared": {
+    "message": "Hồng ngoại"
+  },
+  "navApps": {
+    "message": "Ứng dụng"
+  },
+  "fileTypeFile": {
+    "message": "tệp"
+  },
+  "fileTypeDirectory": {
+    "message": "thư mục"
+  },
+  "fileOpenFolder": {
+    "message": "Mở thư mục $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Tải xuống $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Chia sẻ $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Chạy $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Đổi tên $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Xóa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Tên nút $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Di chuyển $NAME$ lên",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Di chuyển $NAME$ xuống",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Xóa $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Trước tiên, hãy kết nối Flipper Zero"
+  },
+  "activityError": {
+    "message": "Lỗi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Đã kết nối với $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Không thể liệt kê bộ nhớ"
+  },
+  "filesConfirmDelete": {
+    "message": "Xóa $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Tên mới"
+  },
+  "filesReadFailed": {
+    "message": "Không thể đọc $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Đã tải lên $COUNT$ tệp",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Đã tải lên $COUNT$ tệp",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "Đã đồng bộ $COUNT$ tệp vào bộ nhớ trình duyệt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Đã đồng bộ $COUNT$ tệp vào bộ nhớ trình duyệt",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Không có tệp nào được lưu vào bộ nhớ đệm."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nXóa bộ nhớ đệm của trình duyệt?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Đã xóa bộ nhớ đệm của trình duyệt"
+  },
+  "filesMountFailed": {
+    "message": "Không thể gắn bộ nhớ Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Không có ứng dụng điều khiển từ xa nào khả dụng cho .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "Đã tải $FILE$ vào $APP$. Dùng chế độ điều khiển từ xa để tương tác.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ lượt thu nonce đã sẵn sàng.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ lượt thu nonce đã sẵn sàng.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Không tìm thấy bản ghi cuid/nonce hợp lệ."
+  },
+  "nfcLogInstructions": {
+    "message": "Đọc nhật ký Flipper tại /ext/nfc/.mfkey32.log hoặc tự nhập nhật ký.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Trước tiên, hãy tải nhật ký nonce"
+  },
+  "nfcCracking": {
+    "message": "Đang bẻ khóa $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Đã khôi phục $COUNT$ khóa:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Đã khôi phục $COUNT$ khóa:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Không khôi phục được khóa nào."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Đã thêm các khóa khôi phục vào từ điển người dùng Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "Bản kết xuất NFC hợp lệ"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Loại tệp phải là “Flipper NFC device”.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Bản kết xuất không có UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ chứa giá trị hex không hợp lệ.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Đã lưu $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ mẫu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ mẫu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ mẫu · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ mẫu · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Không thể so sánh phiên bản chương trình cơ sở."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Có bản cập nhật mới."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Chương trình cơ sở đã cài đặt mới hơn bản phát hành được chọn."
+  },
+  "firmwareUpToDate": {
+    "message": "Chương trình cơ sở của bạn đã được cập nhật."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Cài đặt từ tệp"
+  },
+  "firmwareReinstall": {
+    "message": "Cài đặt lại chương trình cơ sở"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Đang chờ Flipper khởi động lại."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Kết nối Flipper để cài đặt chương trình cơ sở."
+  },
+  "firmwareChecking": {
+    "message": "Đang kiểm tra bản cập nhật…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Không thể kiểm tra bản cập nhật: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Kiểm tra bản cập nhật chương trình cơ sở."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Không xác định được đích thiết bị. Không thể chọn chương trình cơ sở từ xa."
+  },
+  "firmwareNoRelease": {
+    "message": "Không có bản phát hành tương thích trong kênh này."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Kiểm tra chương trình cơ sở thất bại: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Không thể kiểm tra quyền truy cập chương trình cơ sở: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Chọn gói chương trình cơ sở .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Không thể kiểm tra chương trình cơ sở"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Không có tệp chương trình cơ sở tương thích"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Dừng quy trình Flipper đang chạy và cài đặt chương trình cơ sở này?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Kết nối Flipper đã thay đổi trước khi bắt đầu cập nhật"
+  },
+  "firmwareStaging": {
+    "message": "Đang chuẩn bị bản cập nhật…"
+  },
+  "firmwarePreparing": {
+    "message": "Đang chuẩn bị bản cập nhật…"
+  },
+  "firmwareUpdating": {
+    "message": "Đang cập nhật chương trình cơ sở…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Đang cập nhật chương trình cơ sở… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Đang khởi động lại vào chế độ cập nhật…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Đã bắt đầu cập nhật chương trình cơ sở. FlipperDock sẽ kết nối lại sau khi khởi động lại."
+  },
+  "firmwareStartedManual": {
+    "message": "Đã bắt đầu cập nhật chương trình cơ sở. Hãy kết nối lại thủ công sau khi khởi động lại."
+  },
+  "firmwareInstallFailed": {
+    "message": "Không thể cài đặt chương trình cơ sở"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Cần có quyền truy cập máy chủ chương trình cơ sở"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Thư mục chương trình cơ sở trả về $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Checksum của gói chương trình cơ sở không khớp"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Không xác định được đích Flipper"
+  },
+  "firmwareNoManifest": {
+    "message": "Gói chương trình cơ sở không có tệp kê khai cập nhật"
+  },
+  "firmwareRejected": {
+    "message": "Flipper từ chối bản cập nhật: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Tải chương trình cơ sở xuống trả về $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Trình duyệt này không hỗ trợ tệp nén Gzip"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Đường dẫn không an toàn trong gói chương trình cơ sở: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Kết nối thất bại"
+  },
+  "alertPlayed": {
+    "message": "Đã phát cảnh báo trên Flipper"
+  },
+  "alertFailed": {
+    "message": "Không thể phát cảnh báo"
+  },
+  "detailsDevice": {
+    "message": "Thiết bị Flipper"
+  },
+  "detailsTransport": {
+    "message": "Phương thức kết nối"
+  },
+  "detailsSerial": {
+    "message": "nối tiếp"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Ngăn xếp vô tuyến"
+  },
+  "detailsStorage": {
+    "message": "Bộ nhớ"
+  },
+  "detailsPower": {
+    "message": "Nguồn điện"
+  },
+  "detailsOther": {
+    "message": "Khác"
+  },
+  "detailsProtobufVersion": {
+    "message": "Phiên bản Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Không thể lưu cài đặt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Không thể khởi tạo tính năng tự động kết nối lại: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Hồng ngoại"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Gửi"
+  },
+  "archiveSending": {
+    "message": "Đang gửi…"
+  },
+  "archiveEmulate": {
+    "message": "Mô phỏng"
+  },
+  "archiveEmulating": {
+    "message": "Đang mô phỏng…"
+  },
+  "archiveOpenRemote": {
+    "message": "Mở điều khiển từ xa"
+  },
+  "archiveRemoteOpen": {
+    "message": "Đang mở điều khiển từ xa…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Tín hiệu Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Thẻ NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Khóa RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "Khóa iButton"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ nút",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ nút",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ nút · bố cục điều khiển từ xa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ nút · bố cục điều khiển từ xa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Xóa $NAME$ khỏi mục yêu thích",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Thêm $NAME$ vào mục yêu thích",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Tất cả"
+  },
+  "archiveDeleted": {
+    "message": "Đã xóa"
+  },
+  "archiveSyncProgress": {
+    "message": "Đang đồng bộ $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Đang đồng bộ với Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · bản sao ngoại tuyến",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Chưa kết nối"
+  },
+  "archiveSyncTitle": {
+    "message": "Đồng bộ khóa với Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Kết nối Flipper để đồng bộ"
+  },
+  "archiveSyncing": {
+    "message": "Đang đồng bộ"
+  },
+  "archiveSync": {
+    "message": "Đồng bộ"
+  },
+  "archiveAllKeys": {
+    "message": "Tất cả khóa"
+  },
+  "archiveDeletedKeys": {
+    "message": "Khóa đã xóa"
+  },
+  "archiveDetailsFor": {
+    "message": "Chi tiết của $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Chi tiết khóa"
+  },
+  "archiveSearchEmpty": {
+    "message": "Không có khóa nào khớp với nội dung tìm kiếm"
+  },
+  "archiveEmpty": {
+    "message": "Kho lưu trữ của bạn đang trống"
+  },
+  "archiveConnect": {
+    "message": "Kết nối Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Chưa có mục yêu thích"
+  },
+  "archiveNothingDeleted": {
+    "message": "Không có gì bị xóa"
+  },
+  "archiveNoKeys": {
+    "message": "Chưa có khóa nào ở đây"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Thử tên, giao thức hoặc ghi chú khác."
+  },
+  "archiveEmptyHint": {
+    "message": "Đồng bộ để tải các khóa đã lưu từ Flipper về."
+  },
+  "archiveConnectHint": {
+    "message": "Kết nối để tải các khóa đã lưu xuống. Chúng được lưu trong trình duyệt này để xem ngoại tuyến."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Nhấn vào ngôi sao trên khóa để ghim khóa vào đây."
+  },
+  "archiveNoKeysHint": {
+    "message": "Các khóa bạn lưu trên Flipper sẽ xuất hiện ở đây sau khi đồng bộ."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper đang bận với một thao tác lưu trữ khác"
+  },
+  "archiveNeverSynced": {
+    "message": "Chưa từng đồng bộ"
+  },
+  "archiveSyncedNow": {
+    "message": "Vừa đồng bộ"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Đồng bộ $COUNT$ phút trước",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Đồng bộ $COUNT$ giờ trước",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Đồng bộ $COUNT$ ngày trước",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ chưa được xác định trong điều khiển từ xa này",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Không thể chia sẻ trong trình duyệt này. Thay vào đó, khóa đã được tải xuống."
+  },
+  "archiveShareCancelled": {
+    "message": "Đã hủy chia sẻ hoặc không có đích chia sẻ nào."
+  },
+  "archiveShareFailed": {
+    "message": "Không thể chia sẻ: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Đã tải khóa xuống."
+  },
+  "archiveDownloadFailed": {
+    "message": "Không thể tải xuống: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Xóa khỏi mục yêu thích"
+  },
+  "archiveAddFavorite": {
+    "message": "Thêm vào mục yêu thích"
+  },
+  "archiveRestoreKey": {
+    "message": "Khôi phục khóa"
+  },
+  "archiveChangesSaved": {
+    "message": "Các thay đổi được lưu tại đây và sẽ tải lên trong lần đồng bộ tiếp theo."
+  },
+  "archiveConnectToSend": {
+    "message": "Kết nối Flipper để gửi khóa này."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Kết nối Flipper để mô phỏng khóa này."
+  },
+  "archiveConnectedClose": {
+    "message": "Đã kết nối · Đóng"
+  },
+  "archiveStarting": {
+    "message": "Đang khởi chạy…"
+  },
+  "archiveStopping": {
+    "message": "Đang dừng…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper đang bận"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Tần số không được phép"
+  },
+  "archiveActionFailed": {
+    "message": "Không thể hoàn tất thao tác"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Một ứng dụng khác đang chạy trên Flipper. Hãy đóng ứng dụng đó rồi thử lại."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Không thể truyền tần số này ở khu vực của Flipper."
+  },
+  "archiveInvalidPath": {
+    "message": "Không phải đường dẫn lưu trữ: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Không tìm thấy khóa"
+  },
+  "archiveNameEmpty": {
+    "message": "Tên không được để trống"
+  },
+  "archiveNameExists": {
+    "message": "Đã có khóa tên “$NAME$”",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Tệp hồng ngoại không đọc được"
+  },
+  "infraredEditHint": {
+    "message": "Đổi tên, xóa hoặc sắp xếp lại các nút."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Khối $BLOCK$ cần đúng $COUNT$ byte hex (ví dụ: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Khối $BLOCK$ cần đúng $COUNT$ byte hex (ví dụ: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Chỉnh sửa bản kết xuất $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "khối"
+  },
+  "nfcRaw": {
+    "message": "thô"
+  },
+  "nfcSector": {
+    "message": "Phân khu $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Khối $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Nút"
+  },
+  "infraredShutter": {
+    "message": "Cửa trập"
+  },
+  "directionUp": {
+    "message": "Lên"
+  },
+  "directionDown": {
+    "message": "Xuống"
+  },
+  "directionLeft": {
+    "message": "Trái"
+  },
+  "directionRight": {
+    "message": "Phải"
+  },
+  "infraredVolumeUp": {
+    "message": "Tăng âm lượng"
+  },
+  "infraredVolumeDown": {
+    "message": "Giảm âm lượng"
+  },
+  "infraredChannelUp": {
+    "message": "Tăng kênh"
+  },
+  "infraredChannelDown": {
+    "message": "Giảm kênh"
+  },
+  "infraredVolumeShort": {
+    "message": "Âm lượng"
+  },
+  "infraredChannelShort": {
+    "message": "Kênh"
+  },
+  "infraredPage": {
+    "message": "Trang $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Danh mục"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Thiếu cấp danh mục hồng ngoại"
+  },
+  "infraredDiscardChanges": {
+    "message": "Hủy các thay đổi chưa lưu đối với điều khiển từ xa này?"
+  },
+  "infraredBusy": {
+    "message": "Một thao tác hồng ngoại khác đang được tiến hành"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ nút · Thay đổi chưa lưu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ nút · Thay đổi chưa lưu",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Hoàn tất chỉnh sửa"
+  },
+  "infraredEditingHint": {
+    "message": "Đổi tên, xóa hoặc di chuyển nút. Các thay đổi chỉ được lưu cục bộ cho đến khi bạn lưu."
+  },
+  "infraredSendHint": {
+    "message": "Chọn một nút để gửi từ Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Kết nối Flipper để gửi tín hiệu hoặc lưu điều khiển từ xa này."
+  },
+  "infraredConnectFirst": {
+    "message": "Trước tiên, hãy kết nối Flipper"
+  },
+  "infraredSent": {
+    "message": "Đã gửi $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Thay thế $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Đã lưu vào Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Đã bắt đầu tải xuống."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Đây không phải là tệp hồng ngoại Flipper được hỗ trợ"
+  },
+  "infraredNoButtons": {
+    "message": "Tệp hồng ngoại này không có nút nào"
+  },
+  "infraredInvalidButton": {
+    "message": "Tệp hồng ngoại này chứa nút không hợp lệ"
+  },
+  "pulseNoRawData": {
+    "message": "Không tìm thấy mẫu RAW_Data trong tệp này",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Không hỗ trợ canvas"
+  },
+  "infraredCatalogStatus": {
+    "message": "Danh mục hồng ngoại trả về $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Phản hồi danh mục hồng ngoại không hợp lệ"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Danh sách danh mục hồng ngoại không hợp lệ"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Mục danh mục hồng ngoại không hợp lệ"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Nội dung điều khiển từ xa hồng ngoại không hợp lệ"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Không xác định được phiên bản RPC của Flipper"
+  },
+  "infraredTemporaryExists": {
+    "message": "Tệp hồng ngoại tạm thời đã tồn tại"
+  },
+  "infraredCloseFailed": {
+    "message": "Không thể đóng Hồng ngoại: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Không thể xóa $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Giao thức"
+  },
+  "fieldFrequency": {
+    "message": "Tần số"
+  },
+  "fieldPreset": {
+    "message": "Cài đặt sẵn"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Khóa"
+  },
+  "fieldDuration": {
+    "message": "Thời lượng"
+  },
+  "fieldKeyType": {
+    "message": "Loại khóa"
+  },
+  "fieldData": {
+    "message": "Dữ liệu"
+  },
+  "fieldDeviceType": {
+    "message": "Loại thiết bị"
+  },
+  "fieldMifareClassicType": {
+    "message": "Loại Mifare Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Các nút"
+  },
+  "fieldProtocols": {
+    "message": "Các giao thức"
+  },
+  "deviceUnknown": {
+    "message": "Không xác định"
+  },
+  "deviceUnavailable": {
+    "message": "Không khả dụng"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ đã dùng / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "được kết nối qua $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Dữ liệu nonce MFKey không hợp lệ"
+  },
+  "mfkeyNoKey": {
+    "message": "Không khôi phục được khóa nào"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 đã hết thời gian chờ"
+  },
+  "appsLoadCatalog": {
+    "message": "Tải danh mục"
+  },
+  "appsRefresh": {
+    "message": "Làm mới"
+  },
+  "appsUpdate": {
+    "message": "Cập nhật"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Không thể kiểm tra quyền truy cập danh mục: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Không thể kiểm tra bản cập nhật: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Đang tải ứng dụng đã cài đặt…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Đang tải ứng dụng đã cài đặt… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Không thể đọc ứng dụng đã cài đặt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Kết nối thiết bị đã thay đổi"
+  },
+  "appsInstalling": {
+    "message": "Đang cài đặt $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Đã cài đặt xong $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Đã cài đặt xong $NAME$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Cài đặt $NAME$ thất bại: $ERROR$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Đang cập nhật $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Đã cập nhật xong $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Đã cập nhật xong $NAME$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Cập nhật $NAME$ thất bại: $ERROR$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Đang gỡ cài đặt $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Đã gỡ cài đặt xong $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Đã gỡ cài đặt xong $NAME$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Gỡ cài đặt $NAME$ thất bại: $ERROR$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách."
+  },
+  "appsMayHaveChanged": {
+    "message": "Các ứng dụng đã cài đặt có thể đã thay đổi. Làm mới để đồng bộ danh sách."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Danh mục ứng dụng không khả dụng"
+  },
+  "appsUpdatingProgress": {
+    "message": "Đang cập nhật $CURRENT$/$TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Đã cập nhật $UPDATED$/$TOTAL$ ứng dụng.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Đã cập nhật $UPDATED$/$TOTAL$ ứng dụng.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Đã cập nhật $UPDATED$/$TOTAL$ ứng dụng. Thất bại: $FAILURES$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Đã cập nhật $UPDATED$/$TOTAL$ ứng dụng. Thất bại: $FAILURES$. Làm mới danh sách ứng dụng đã cài đặt để đồng bộ danh sách.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Danh mục không xác định"
+  },
+  "appsLoadingCatalog": {
+    "message": "Đang tải danh mục…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Tải danh mục chính thức để duyệt ứng dụng."
+  },
+  "appsConnectToView": {
+    "message": "Kết nối Flipper Zero để xem các ứng dụng đã cài đặt."
+  },
+  "appsLoadForUpdates": {
+    "message": "Tải danh mục để kiểm tra bản cập nhật."
+  },
+  "appsConfirmUninstall": {
+    "message": "Gỡ cài đặt $NAME$? Dữ liệu ứng dụng sẽ được giữ lại.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Không thể mở $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Phản hồi danh mục ứng dụng không hợp lệ"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Phản hồi danh mục ứng dụng chưa đầy đủ"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Nguồn gốc tài nguyên trong danh mục không mong đợi"
+  },
+  "catalogRequestFailed": {
+    "message": "Yêu cầu danh mục ứng dụng thất bại ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Danh sách danh mục ứng dụng không hợp lệ"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Không có thông tin đích/API chương trình cơ sở của thiết bị; không thể kiểm tra bản cập nhật"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Đường dẫn tệp kê khai cài đặt không hợp lệ"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Nhiều tệp kê khai cùng tham chiếu đến $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Còn lại $COUNT$ ứng dụng: kết nối thiết bị đã thay đổi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Còn lại $COUNT$ ứng dụng: kết nối thiết bị đã thay đổi",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Tên tệp ứng dụng không hợp lệ"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Giá trị tệp kê khai không hợp lệ"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Thiết bị đã kết nối thiếu thông tin đích/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Đường dẫn cài đặt không hợp lệ"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Yêu cầu tạo bản dựng ứng dụng thất bại ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Bản dựng ứng dụng không phải là tệp nhị phân FAP hợp lệ"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Yêu cầu biểu tượng ứng dụng thất bại ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Quá trình cài đặt sẽ ghi đè lên $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Khôi phục $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Dọn dẹp $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; khôi phục thất bại: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Đã cài đặt ứng dụng nhưng không thể dọn dẹp bản sao lưu: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Đường dẫn ứng dụng đã cài đặt không hợp lệ"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Đã xóa ứng dụng nhưng không thể xóa tệp kê khai: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Mở"
+  },
+  "appsInstall": {
+    "message": "Cài đặt"
+  },
+  "appsAll": {
+    "message": "Tất cả ứng dụng"
+  },
+  "appsUpdateAll": {
+    "message": "Cập nhật tất cả ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Phiên bản $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Không rõ phiên bản"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Không có thông tin cập nhật",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock cho Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Quản lý, khám phá, cập nhật và điều khiển Flipper Zero từ Chrome và ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Mở FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Mở Điều khiển từ xa trong cửa sổ"
+  },
+  "menuOpenConsole": {
+    "message": "Mở Bảng điều khiển trong cửa sổ"
+  },
+  "menuMountStorage": {
+    "message": "Gắn bộ nhớ Flipper trong ứng dụng Tệp"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome không tạo cửa sổ"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Kết nối Flipper trong FlipperDock trước khi gắn bộ nhớ"
+  },
+  "menuMounted": {
+    "message": "Đã gắn $STORAGE$ trong ứng dụng Tệp ChromeOS",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Không thể gắn bộ nhớ: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Không thể mở cửa sổ: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Kết nối"
+  },
+  "disconnect": {
+    "message": "Ngắt kết nối"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "connecting": {
+    "message": "Đang kết nối…"
+  },
+  "disconnected": {
+    "message": "Đã ngắt kết nối"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Không có trạng thái kết nối"
+  },
+  "connectionStatusFailed": {
+    "message": "Không thể lấy trạng thái kết nối: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Phương thức kết nối"
+  },
+  "chooseDevice": {
+    "message": "Chọn thiết bị"
+  },
+  "remoteControlTitle": {
+    "message": "Điều khiển từ xa"
+  },
+  "deviceConsoleTitle": {
+    "message": "Bảng điều khiển thiết bị"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Lưu trữ",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Tìm khóa",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Tìm khóa, ghi chú, giao thức",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Danh mục khóa",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Khóa",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Yêu thích",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Xóa bộ lọc",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Đồng bộ ngay",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Các trang điều khiển từ xa",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Có ghi chú",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Chưa đồng bộ",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Đóng phần chi tiết",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Tên khóa",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Đổi tên khóa",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Khóa này đã bị xóa. Khóa sẽ bị xóa khỏi Flipper của bạn trong lần đồng bộ tiếp theo.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Đưa Flipper lại gần đầu đọc. Nhấn Dừng khi bạn hoàn tất.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Điều khiển từ xa",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Đang mở trên Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Kết nối Flipper để sử dụng điều khiển từ xa này.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Chi tiết",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Sao chép",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Ghi chú",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Thêm ghi chú. Ghi chú chỉ được lưu trong trình duyệt này.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Hủy",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Xóa khóa",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Thay vào đó, hãy tải xuống",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Dữ liệu đã ghi",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Bỏ qua",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Chỉnh sửa bản kết xuất",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Đóng trình chỉnh sửa",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Bản kết xuất thô",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Nhấn vào một khối để chỉnh sửa",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Khôi phục",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Hủy",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Lưu thay đổi",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Hủy",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Lưu",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Chỉnh sửa nút",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Điều khiển từ xa cần ít nhất một nút có tên duy nhất và không để trống.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Tiện ích đồng hành Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Kết nối Flipper Zero qua USB hoặc Bluetooth để bắt đầu.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Mở Điều khiển từ xa",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Kết nối Flipper để xem màn hình thiết bị.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Thử lại màn hình",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Phát cảnh báo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Gắn trong ứng dụng Tệp",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Thông tin thiết bị",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Thông tin chi tiết nâng cao",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Chương trình cơ sở",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Ngày tạo bản dựng",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "Thẻ SD",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Phần cứng",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Vô tuyến",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Pin",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Cập nhật chương trình cơ sở",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Chưa tải",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Kiểm tra bản cập nhật chương trình cơ sở.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Đang chuẩn bị…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Kiểm tra bản cập nhật",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Cài đặt chương trình cơ sở",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Cài đặt từ tệp",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Tùy chọn nâng cao",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Ổn định (được đề xuất)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (bản phát hành trước)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Phát triển (không ổn định)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Kiểm tra gói cục bộ",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Tệp Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Làm mới",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Thư mục cha",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Đồng bộ thư mục vào thiết bị",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Tệp đã lưu vào bộ nhớ đệm",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Gắn trong ứng dụng Tệp ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Đường dẫn Flipper hiện tại",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Tên",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Loại",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Kích thước",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Thao tác",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Bảng điều khiển thiết bị",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Thiết bị đầu cuối Flipper CLI",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Phím Tab được gửi đến thiết bị. Nhấn Shift+Tab để chuyển tiêu điểm ra khỏi thiết bị đầu cuối.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Sao chép đầu ra",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Toàn màn hình",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Điều khiển từ xa",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Nhập liệu bằng bàn phím trong Điều khiển từ xa",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Màn hình Flipper trực tiếp",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Điều khiển hướng",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Lên",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Trái",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Phải",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Xuống",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Quay lại",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Lưu ảnh chụp màn hình",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Mở khóa Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Thử lại luồng truyền",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Phím mũi tên, Enter và Escape hoặc Backspace · Nhấn giữ để thao tác nhấn lâu",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Tiện ích NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Bẻ khóa nonce MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Tải từ Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Khôi phục khóa",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Chưa tải nhật ký nonce.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Chỉnh sửa bản kết xuất NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Xác thực",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Lưu vào Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Mô phỏng",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Trình chỉnh sửa bản kết xuất NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Đồ thị xung",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Vừa khung",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Nhập tệp RAW Sub-GHz của Flipper để xem chuỗi xung.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Chuyển đến nội dung chính",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Chính",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Hoạt động",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Cài đặt",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Đang xử lý",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Đóng",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Xóa",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Tiếp tục thử kết nối khi đóng các cửa sổ FlipperDock. Khả năng kết nối lại có thể bị giới hạn bởi trạng thái của trình duyệt và thiết bị.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Gắn bộ nhớ ưu tiên khi thiết bị kết nối.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Ứng dụng",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Danh sách ứng dụng",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Tất cả ứng dụng",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Đã cài đặt",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Tìm ứng dụng",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Sắp xếp ứng dụng",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Bản cập nhật mới",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Bản phát hành mới",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Bản cập nhật cũ",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Bản phát hành cũ",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Danh mục ứng dụng",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Không tìm thấy ứng dụng nào.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Cập nhật",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Mở",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Gỡ cài đặt",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Không tìm thấy ứng dụng nào đã cài đặt.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Tải thêm",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Xóa",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Tải xuống",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Chia sẻ",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Chạy",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Đổi tên",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Xóa",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Điều khiển từ xa hồng ngoại",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Duyệt điều khiển từ xa hoặc mở tệp .ir của bạn.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Thư viện điều khiển từ xa",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Quay lại",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Tìm điều khiển từ xa trong danh mục hồng ngoại chính thức của Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Duyệt thư viện",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Lọc tên",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Đang tải…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Thử lại",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Không có mục nào phù hợp.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Điều khiển từ xa của bạn",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Chọn điều khiển từ xa trong thư viện hoặc mở tệp .ir để xem các nút.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Điều khiển từ xa cần ít nhất một nút có tên duy nhất và không để trống.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Lưu vào Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Tải .ir xuống",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Chia sẻ",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Chỉnh sửa bản kết xuất",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Xóa",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Keys A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Access bits",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Kênh cập nhật",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Bản phát hành",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Tải lên",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Nhập nhật ký",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Mở bản kết xuất",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Mở .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Tự động kết nối lại thiết bị USB và Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Kết nối lại trong nền",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Tự động gắn bộ nhớ trên ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Mở .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Không có canvas màn hình",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Đang khởi chạy luồng màn hình…"
+  },
+  "screenConnectionClosed": {
+    "message": "Kết nối màn hình đã đóng"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Đang chờ khung hình đầu tiên…"
+  },
+  "screenNoFrame": {
+    "message": "Chưa nhận được khung hình nào."
+  },
+  "screenFullscreen": {
+    "message": "Toàn màn hình"
+  },
+  "screenExitFullscreen": {
+    "message": "Thoát toàn màn hình"
+  },
+  "remoteConnectionClosed": {
+    "message": "Kết nối điều khiển từ xa đã đóng"
+  },
+  "remoteNoFrame": {
+    "message": "Chưa nhận được khung hình nào. Thử lại luồng truyền hoặc kiểm tra kết nối Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Không thể tạo ảnh chụp màn hình"
+  },
+  "screenInvalidFrame": {
+    "message": "Khung hình màn hình không hợp lệ"
+  },
+  "screenInvalidFrameData": {
+    "message": "Dữ liệu khung hình màn hình không hợp lệ"
+  },
+  "screenInvalidOrientation": {
+    "message": "Hướng màn hình không hợp lệ"
+  },
+  "consoleConnectUsb": {
+    "message": "Kết nối Flipper qua USB để sử dụng bảng điều khiển."
+  },
+  "consoleOpening": {
+    "message": "Đang chờ các thao tác hiện tại kết thúc và mở bảng điều khiển…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Kết nối bảng điều khiển đã đóng"
+  },
+  "consoleActive": {
+    "message": "CLI đang hoạt động. Không thể dùng các thao tác Flipper khác cho đến khi bạn rời khỏi trang này."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Không thể rời khỏi điều khiển từ xa khi chế độ toàn màn hình đang bật."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Không thể bắt phím Escape. Hãy dùng Backspace hoặc nút Quay lại."
+  },
+  "screenEscapeInstructions": {
+    "message": "Giữ Escape để thoát toàn màn hình; dùng Backspace để nhấn giữ nút Quay lại."
+  },
+  "screenEscapeFailed": {
+    "message": "Không bắt được phím Escape: $ERROR$. Hãy dùng Backspace hoặc nút Quay lại.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Không thể vào chế độ toàn màn hình: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Không thể thoát chế độ toàn màn hình: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Máy chủ kết nối Flipper không phản hồi"
+  },
+  "bridgePermissionRequired": {
+    "message": "Cần quyền truy cập vào $ORIGIN$ để thực hiện thao tác này",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Trình duyệt này không hỗ trợ Web Serial"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome không lưu lại cổng nối tiếp đã chọn"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Ghép nối cổng nối tiếp đã bị hủy hoặc thất bại: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Trình duyệt này không hỗ trợ Web Bluetooth"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Chọn Flipper trong hộp thoại chọn thiết bị. Giữ thiết bị luôn bật và xác nhận cùng một mã số trên ChromeOS và Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS không cung cấp máy chủ GATT cho thiết bị này"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Đang kết nối. Xác nhận mã số hiển thị trên ChromeOS và Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS không thể ghép nối an toàn với $DEVICE$. Hãy giữ Flipper luôn bật và xác nhận mã số khi lời nhắc ChromeOS xuất hiện.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Đã ghép nối. Đang kết nối với dịch vụ RPC của Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Không có API thiết bị của trình duyệt"
+  },
+  "hostConnectFirst": {
+    "message": "Trước tiên, hãy kết nối Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Đã hủy kết nối"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Đang chờ Flipper được cấp quyền…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Đang chờ Flipper được cấp quyền… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Thiết bị không khả dụng khi bảng điều khiển đang hoạt động"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Đóng các màn hình trực tiếp khác trước khi cài đặt chương trình cơ sở"
+  },
+  "hostUpdateBusy": {
+    "message": "Một bản cập nhật chương trình cơ sở đang được tiến hành"
+  },
+  "hostConsoleBusy": {
+    "message": "Bảng điều khiển đang được một thẻ khác sử dụng"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Dịch vụ Bluetooth của Flipper hỗ trợ RPC, không hỗ trợ CLI tương tác. Hãy kết nối qua USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper đã ngắt kết nối trong khi chờ RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Dừng luồng màn hình trước khi mở bảng điều khiển"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper đã ngắt kết nối"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper đã ngắt kết nối khi đang mở bảng điều khiển"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Không thể mở CLI: $ERROR$; khôi phục RPC thất bại: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Khung hình màn hình Flipper không hợp lệ"
+  },
+  "hostCliNotActive": {
+    "message": "Phiên CLI không hoạt động trong thẻ này"
+  },
+  "hostInvalidCliInput": {
+    "message": "Đầu vào CLI không hợp lệ"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Đóng bảng điều khiển để sử dụng các tính năng RPC của Flipper"
+  },
+  "hostUnknownCommand": {
+    "message": "Lệnh Flipper không xác định: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Không thể truyền màn hình trong khi cập nhật chương trình cơ sở"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Đóng bảng điều khiển để sử dụng điều khiển từ xa"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Máy chủ Flipper chạy nền không phản hồi. Tải lại tiện ích rồi mở lại FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Không thể đăng ký menu tiện ích: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Không thể tự động gắn bộ nhớ Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Thiếu chủ sở hữu hoạt động chương trình cơ sở"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Thiếu chủ sở hữu hoạt động"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Cấu hình tự động kết nối lại không hợp lệ"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Cài đặt tự động kết nối lại phải là giá trị boolean"
+  },
+  "offscreenConsoleGone": {
+    "message": "Tab bảng điều khiển không còn khả dụng"
+  },
+  "offscreenRemoteGone": {
+    "message": "Tab điều khiển từ xa không còn khả dụng"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Không có thiết bị Bluetooth Flipper được cấp quyền. Trước tiên, hãy ghép nối Bluetooth từ mục Kết nối."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "Flipper này"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS không thiết lập được kết nối Bluetooth an toàn với $DEVICE$. Web Bluetooth không thể tự nhập mật khẩu của Flipper. Mở cài đặt Bluetooth của ChromeOS, xóa ghép nối Flipper này nếu cần, bắt đầu ghép nối từ Flipper, xác nhận mã PIN hiển thị trong cài đặt ChromeOS, rồi kết nối lại tại đây.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Thiết bị đã ghép nối không cung cấp dịch vụ nối tiếp của Flipper. Xóa ghép nối trong ChromeOS rồi ghép nối lại với Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Thiết bị Bluetooth chưa kết nối"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Ghi Bluetooth thất bại"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Không có cổng nối tiếp Flipper nào được cấp quyền. Dùng Kết nối để cấp quyền truy cập."
+  },
+  "serialOpenFailed": {
+    "message": "Không thể mở cổng nối tiếp Flipper"
+  },
+  "serialNoStreams": {
+    "message": "Cổng nối tiếp không có luồng đọc hoặc ghi"
+  },
+  "serialNotOpen": {
+    "message": "Cổng nối tiếp chưa mở"
+  },
+  "serialWriteFailed": {
+    "message": "Ghi nối tiếp thất bại"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Kết nối hoạt động của thiết bị đã đóng"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Không có thư mục gốc bộ nhớ Flipper nào có thể gắn"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper không trả về thông tin thiết bị hợp lệ"
+  },
+  "deviceSdCard": {
+    "message": "Thẻ SD"
+  },
+  "deviceInternal": {
+    "message": "Bộ nhớ trong"
+  },
+  "providerMountUnavailable": {
+    "message": "Nền tảng này không hỗ trợ gắn bộ nhớ vào ứng dụng Tệp ChromeOS"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Kết nối Flipper trước khi gắn bộ nhớ"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Mất kết nối Flipper"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper không xác nhận start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Máy khách RPC đã đóng"
+  },
+  "rpcClientIsClosed": {
+    "message": "Máy khách RPC đã đóng"
+  },
+  "rpcCommandTimeout": {
+    "message": "Hết thời gian chờ RPC cho lệnh $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Phiên CLI đã đóng"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Tìm kiếm trong danh sách này",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

@@ -20,9 +20,9 @@ after building, or create the distributable archive with `npm run package`.
 
 Extension-authored interface text, accessibility labels, notifications and
 user-facing errors use Chrome's `_locales/en/messages.json` catalog. English
-is the only included locale. To add a translation, create
-`_locales/<locale>/messages.json` using Chrome's locale names, translate the
-messages, and set `documentLanguage` to the translation's BCP 47 language
+is the default locale, with translations in the requested locale directories
+under `_locales/`. Each locale uses Chrome's locale name, translates the
+messages, and sets `documentLanguage` to the translation's BCP 47 language
 tag and `documentDirection` to `ltr` or `rtl`. Chrome falls back to English
 for missing translations; a missing key in the default catalog is an error.
 Keep named placeholders and their positional definitions intact, but reorder

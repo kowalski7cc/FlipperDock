@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "da",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Oversigt"
+  },
+  "navArchive": {
+    "message": "Arkiv"
+  },
+  "navFiles": {
+    "message": "Filer"
+  },
+  "navConsole": {
+    "message": "Konsol"
+  },
+  "navRemote": {
+    "message": "Fjernbetjening"
+  },
+  "navNfc": {
+    "message": "NFC-værktøjer"
+  },
+  "navPulse": {
+    "message": "Pulsgraf"
+  },
+  "navInfrared": {
+    "message": "Infrarød"
+  },
+  "navApps": {
+    "message": "Apps"
+  },
+  "fileTypeFile": {
+    "message": "fil"
+  },
+  "fileTypeDirectory": {
+    "message": "mappe"
+  },
+  "fileOpenFolder": {
+    "message": "Åbn mappe $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Download $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Del $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Kør $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Omdøb $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Slet $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Navn på knap $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Flyt $NAME$ op",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Flyt $NAME$ ned",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Slet $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Tilslut først en Flipper Zero"
+  },
+  "activityError": {
+    "message": "Fejl: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Forbundet til $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Lagerets filliste kunne ikke vises"
+  },
+  "filesConfirmDelete": {
+    "message": "Slet $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Nyt navn"
+  },
+  "filesReadFailed": {
+    "message": "Kunne ikke læse $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "$COUNT$ fil blev uploadet",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "$COUNT$ filer blev uploadet",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ fil blev synkroniseret til browserens lager",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ filer blev synkroniseret til browserens lager",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Der er ingen filer i cachen."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nVil du rydde browserens cache?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Browserens cache er ryddet"
+  },
+  "filesMountFailed": {
+    "message": "Flippers lager kunne ikke tilsluttes"
+  },
+  "filesNoRemoteApp": {
+    "message": "Der er ingen fjernbetjeningsapp tilgængelig for .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ blev indlæst i $APP$. Brug fjernbetjeningsvisningen til at styre enheden.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ nonce-optagelse er klar.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ nonce-optagelser er klar.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Der blev ikke fundet gyldige cuid-/nonce-poster."
+  },
+  "nfcLogInstructions": {
+    "message": "Læs Flipper-loggen på /ext/nfc/.mfkey32.log, eller importér den manuelt.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Indlæs først en nonce-log"
+  },
+  "nfcCracking": {
+    "message": "Knækker $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "$COUNT$ nøgle gendannet:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "$COUNT$ nøgler gendannet:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Ingen nøgler blev gendannet."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "De gendannede nøgler blev føjet til Flippers brugerdictionary"
+  },
+  "nfcDumpValid": {
+    "message": "NFC-dumpet er gyldigt"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Filtypen skal være 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Dumpet indeholder ingen UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ indeholder ugyldig hexadecimal data.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Gemt $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ prøve",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ prøver",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ prøve · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ prøver · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Firmwareversionen kan ikke sammenlignes."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Der er en opdatering tilgængelig."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Den installerede firmware er nyere end den valgte version."
+  },
+  "firmwareUpToDate": {
+    "message": "Firmwaren er opdateret."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Installér fra fil"
+  },
+  "firmwareReinstall": {
+    "message": "Geninstaller firmware"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Venter på, at Flipper genstarter."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Tilslut en Flipper for at installere firmwaren."
+  },
+  "firmwareChecking": {
+    "message": "Kontrollerer for opdateringer…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Kunne ikke søge efter opdateringer: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Søg efter firmwareopdateringer."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Enhedens mål er ukendt. Fjernfirmware kan ikke vælges."
+  },
+  "firmwareNoRelease": {
+    "message": "Der er ingen kompatibel version tilgængelig i denne kanal."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Firmwarekontrollen mislykkedes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Kunne ikke kontrollere tilladelsen til firmware: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Vælg en .tgz-firmwarepakke"
+  },
+  "firmwareInspectFailed": {
+    "message": "Firmwaren kunne ikke undersøges"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Der er ingen kompatibel firmwarefil tilgængelig"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Stop den aktive Flipper-proces, og installér denne firmware?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Flipper-forbindelsen blev ændret, før opdateringen startede"
+  },
+  "firmwareStaging": {
+    "message": "Klargør opdatering…"
+  },
+  "firmwarePreparing": {
+    "message": "Forbereder opdatering…"
+  },
+  "firmwareUpdating": {
+    "message": "Opdaterer firmware…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Opdaterer firmware… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Genstarter i opdateringstilstand…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Firmwareopdateringen er startet. FlipperDock opretter forbindelse igen efter genstart."
+  },
+  "firmwareStartedManual": {
+    "message": "Firmwareopdateringen er startet. Opret forbindelse igen manuelt efter genstart."
+  },
+  "firmwareInstallFailed": {
+    "message": "Firmwaren kunne ikke installeres"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Der kræves tilladelse til at få adgang til firmwareserveren"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Firmwaremappen returnerede $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Kontrolsummen for firmwarearkivet stemmer ikke"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipper-målet er ukendt"
+  },
+  "firmwareNoManifest": {
+    "message": "Firmwarearkivet indeholder ikke noget opdateringsmanifest"
+  },
+  "firmwareRejected": {
+    "message": "Flipper afviste opdateringen: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Firmwareoverførslen returnerede $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Gzip-arkiver understøttes ikke af denne browser"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Usikker sti i firmwarearkiv: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Forbindelsen mislykkedes"
+  },
+  "alertPlayed": {
+    "message": "Alarmen blev afspillet på Flipper"
+  },
+  "alertFailed": {
+    "message": "Kan ikke play alert"
+  },
+  "detailsDevice": {
+    "message": "Flipper-enhed"
+  },
+  "detailsTransport": {
+    "message": "Forbindelse"
+  },
+  "detailsSerial": {
+    "message": "Seriel"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Radiostak"
+  },
+  "detailsStorage": {
+    "message": "Lager"
+  },
+  "detailsPower": {
+    "message": "Strøm"
+  },
+  "detailsOther": {
+    "message": "Andet"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf-version"
+  },
+  "settingsSaveFailed": {
+    "message": "Indstillingen kunne ikke gemmes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Automatisk gentilslutning kunne ikke konfigureres: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infrarød"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Send"
+  },
+  "archiveSending": {
+    "message": "Sender…"
+  },
+  "archiveEmulate": {
+    "message": "Emulér"
+  },
+  "archiveEmulating": {
+    "message": "Emulerer…"
+  },
+  "archiveOpenRemote": {
+    "message": "Åbn fjernbetjening"
+  },
+  "archiveRemoteOpen": {
+    "message": "Fjernbetjening åben…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz-signal"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC-kort"
+  },
+  "archiveRfidKey": {
+    "message": "RFID-nøgle"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton-nøgle"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ knap",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ knapper",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ knap · fjernbetjeningslayout",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ knapper · fjernbetjeningslayout",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Fjern $NAME$ fra favoritter",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Føj $NAME$ til favoritter",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Alle"
+  },
+  "archiveDeleted": {
+    "message": "Slettet"
+  },
+  "archiveSyncProgress": {
+    "message": "Synkroniserer $CURRENT$ af $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Synkroniserer med din Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · offlinekopi",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Ikke forbundet"
+  },
+  "archiveSyncTitle": {
+    "message": "Synkroniser nøgler med din Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Tilslut din Flipper for at synkronisere"
+  },
+  "archiveSyncing": {
+    "message": "Synkroniserer"
+  },
+  "archiveSync": {
+    "message": "Synkroniser"
+  },
+  "archiveAllKeys": {
+    "message": "Alle nøgler"
+  },
+  "archiveDeletedKeys": {
+    "message": "Slettede nøgler"
+  },
+  "archiveDetailsFor": {
+    "message": "Oplysninger om $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Nøgleoplysninger"
+  },
+  "archiveSearchEmpty": {
+    "message": "Ingen nøgler matcher din søgning"
+  },
+  "archiveEmpty": {
+    "message": "Dit arkiv er tomt"
+  },
+  "archiveConnect": {
+    "message": "Tilslut din Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Ingen favoritter endnu"
+  },
+  "archiveNothingDeleted": {
+    "message": "Intet er slettet"
+  },
+  "archiveNoKeys": {
+    "message": "Ingen nøgler her endnu"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Prøv et andet navn, en anden protokol eller et andet notat."
+  },
+  "archiveEmptyHint": {
+    "message": "Synkroniser for at hente dine gemte nøgler fra Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Tilslut for at hente dine gemte nøgler. De gemmes i denne browser, så du kan se dem offline."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Tryk på stjernen ved en nøgle for at fastgøre den her."
+  },
+  "archiveNoKeysHint": {
+    "message": "Nøgler, du gemmer på Flipper, vises her efter en synkronisering."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper er optaget af en anden arkivhandling"
+  },
+  "archiveNeverSynced": {
+    "message": "Aldrig synkroniseret"
+  },
+  "archiveSyncedNow": {
+    "message": "Synkroniseret lige nu"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Synkroniseret for $COUNT$ min. siden",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Synkroniseret for $COUNT$ t. siden",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Synkroniseret for $COUNT$ dage siden",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ er ikke defineret i denne fjernbetjening",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Deling er ikke tilgængelig i denne browser. Nøglen blev downloadet i stedet."
+  },
+  "archiveShareCancelled": {
+    "message": "Deling blev annulleret, eller der var ingen tilgængelig delingsdestination."
+  },
+  "archiveShareFailed": {
+    "message": "Kunne ikke dele: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Nøglen blev downloadet."
+  },
+  "archiveDownloadFailed": {
+    "message": "Kunne ikke downloade: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Fjern fra favoritter"
+  },
+  "archiveAddFavorite": {
+    "message": "Føj til favoritter"
+  },
+  "archiveRestoreKey": {
+    "message": "Gendan nøgle"
+  },
+  "archiveChangesSaved": {
+    "message": "Ændringerne gemmes her og uploades ved næste synkronisering."
+  },
+  "archiveConnectToSend": {
+    "message": "Tilslut din Flipper for at sende denne nøgle."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Tilslut din Flipper for at emulere denne nøgle."
+  },
+  "archiveConnectedClose": {
+    "message": "Forbundet · Luk"
+  },
+  "archiveStarting": {
+    "message": "Starter…"
+  },
+  "archiveStopping": {
+    "message": "Stopper…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper er optaget"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Frekvensen er ikke tilladt"
+  },
+  "archiveActionFailed": {
+    "message": "Handlingen kunne ikke fuldføres"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "En anden app kører på Flipper. Luk den, og prøv igen."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Denne frekvens må ikke sendes i den region, din Flipper er indstillet til."
+  },
+  "archiveInvalidPath": {
+    "message": "Ikke en arkivsti: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Nøglen blev ikke fundet"
+  },
+  "archiveNameEmpty": {
+    "message": "Navnet må ikke være tomt"
+  },
+  "archiveNameExists": {
+    "message": "Der findes allerede en nøgle med navnet \"$NAME$\"",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Den infrarøde fil kan ikke læses"
+  },
+  "infraredEditHint": {
+    "message": "Omdøb, fjern eller omarrangér knapper."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Blok $BLOCK$ skal indeholde præcis $COUNT$ hex-byte (f.eks. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Blok $BLOCK$ skal indeholde præcis $COUNT$ hex-bytes (f.eks. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Rediger dumpet $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blokke"
+  },
+  "nfcRaw": {
+    "message": "rådata"
+  },
+  "nfcSector": {
+    "message": "Sektor $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Blok $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Knap"
+  },
+  "infraredShutter": {
+    "message": "Lukker"
+  },
+  "directionUp": {
+    "message": "Op"
+  },
+  "directionDown": {
+    "message": "Ned"
+  },
+  "directionLeft": {
+    "message": "Venstre"
+  },
+  "directionRight": {
+    "message": "Højre"
+  },
+  "infraredVolumeUp": {
+    "message": "Lydstyrke op"
+  },
+  "infraredVolumeDown": {
+    "message": "Lydstyrke ned"
+  },
+  "infraredChannelUp": {
+    "message": "Kanal op"
+  },
+  "infraredChannelDown": {
+    "message": "Kanal ned"
+  },
+  "infraredVolumeShort": {
+    "message": "Lyd"
+  },
+  "infraredChannelShort": {
+    "message": "Kanal"
+  },
+  "infraredPage": {
+    "message": "Side $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Kategorier"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Niveauet for det infrarøde katalog mangler"
+  },
+  "infraredDiscardChanges": {
+    "message": "Vil du kassere de ikke-gemte ændringer til denne fjernbetjening?"
+  },
+  "infraredBusy": {
+    "message": "En anden infrarød handling er allerede i gang"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ knap · Ikke-gemte ændringer",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ knapper · Ikke-gemte ændringer",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Færdig med at redigere"
+  },
+  "infraredEditingHint": {
+    "message": "Omdøb, fjern eller flyt knapper. Ændringerne gemmes lokalt, indtil du gemmer dem."
+  },
+  "infraredSendHint": {
+    "message": "Vælg en knap for at sende signalet fra din Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Tilslut en Flipper for at sende signaler eller gemme denne fjernbetjening."
+  },
+  "infraredConnectFirst": {
+    "message": "Tilslut først en Flipper"
+  },
+  "infraredSent": {
+    "message": "$NAME$ blev sendt.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Erstat $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Gemt på Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Overførslen er startet."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Det er ikke en understøttet infrarød Flipper-fil"
+  },
+  "infraredNoButtons": {
+    "message": "Denne infrarøde fil indeholder ingen knapper"
+  },
+  "infraredInvalidButton": {
+    "message": "Denne infrarøde fil indeholder en ugyldig knap"
+  },
+  "pulseNoRawData": {
+    "message": "Der blev ikke fundet RAW_Data-prøver i denne fil",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas understøttes ikke"
+  },
+  "infraredCatalogStatus": {
+    "message": "Det infrarøde katalog returnerede $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Ugyldigt svar fra det infrarøde katalog"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Ugyldig liste fra det infrarøde katalog"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Ugyldig post i det infrarøde katalog"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Ugyldigt indhold i den infrarøde fjernbetjening"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Flippers RPC-version kan ikke bestemmes"
+  },
+  "infraredTemporaryExists": {
+    "message": "Den midlertidige infrarøde fil findes allerede"
+  },
+  "infraredCloseFailed": {
+    "message": "Den infrarøde enhed kunne ikke lukkes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "$PATH$ kunne ikke fjernes: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protokol"
+  },
+  "fieldFrequency": {
+    "message": "Frekvens"
+  },
+  "fieldPreset": {
+    "message": "Forudindstilling"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Nøgle"
+  },
+  "fieldDuration": {
+    "message": "Varighed"
+  },
+  "fieldKeyType": {
+    "message": "Nøgletype"
+  },
+  "fieldData": {
+    "message": "Data"
+  },
+  "fieldDeviceType": {
+    "message": "Enhedstype"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic-type"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Knaps"
+  },
+  "fieldProtocols": {
+    "message": "Protokoller"
+  },
+  "deviceUnknown": {
+    "message": "Ukendt"
+  },
+  "deviceUnavailable": {
+    "message": "Ikke tilgængelig"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ brugt / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "er forbundet via $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Ugyldige MFKey-nonce-data"
+  },
+  "mfkeyNoKey": {
+    "message": "Ingen nøgle blev gendannet"
+  },
+  "mfkeyTimeout": {
+    "message": "Tidsgrænsen for mfkey32 blev overskredet"
+  },
+  "appsLoadCatalog": {
+    "message": "Indlæs katalog"
+  },
+  "appsRefresh": {
+    "message": "Opdatér"
+  },
+  "appsUpdate": {
+    "message": "Opdatér"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Katalogets adgangstilladelse kunne ikke kontrolleres: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Søgning efter opdateringer er ikke tilgængelig: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Indlæser installerede apps…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Indlæser installerede apps… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Kunne ikke læse installerede apps: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Enhedsforbindelsen blev ændret"
+  },
+  "appsInstalling": {
+    "message": "Installerer $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Installationen af $NAME$ er fuldført",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Installationen af $NAME$ er fuldført. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Installationen af $NAME$ mislykkedes: $ERROR$. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Opdaterer $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Opdateringen af $NAME$ er fuldført",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Opdateringen af $NAME$ er fuldført. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Opdateringen af $NAME$ mislykkedes: $ERROR$. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Afinstallerer $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Afinstallationen af $NAME$ er fuldført",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Afinstallationen af $NAME$ er fuldført. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Afinstallationen af $NAME$ mislykkedes: $ERROR$. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Opdatér listen over installerede apps."
+  },
+  "appsMayHaveChanged": {
+    "message": "De installerede apps kan være ændret. Opdatér listen."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Appkategorien er ikke tilgængelig"
+  },
+  "appsUpdatingProgress": {
+    "message": "Opdaterer $CURRENT$ af $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$UPDATED$ af $TOTAL$ apps blev opdateret.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$UPDATED$ af $TOTAL$ apps blev opdateret.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$UPDATED$ af $TOTAL$ apps blev opdateret. Mislykkedes: $FAILURES$. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$UPDATED$ af $TOTAL$ apps blev opdateret. Mislykkedes: $FAILURES$. Opdatér listen over installerede apps.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Ukendt kategori"
+  },
+  "appsLoadingCatalog": {
+    "message": "Indlæser katalog…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Indlæs det officielle katalog for at gennemse apps."
+  },
+  "appsConnectToView": {
+    "message": "Tilslut en Flipper Zero for at se installerede apps."
+  },
+  "appsLoadForUpdates": {
+    "message": "Indlæs kataloget for at søge efter opdateringer."
+  },
+  "appsConfirmUninstall": {
+    "message": "Afinstallér $NAME$? Appdata bevares.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Kunne ikke åbne $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Ugyldigt svar fra appkataloget"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Ufuldstændigt svar fra appkataloget"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Uventet oprindelse for katalogressource"
+  },
+  "catalogRequestFailed": {
+    "message": "Anmodningen om appkataloget mislykkedes ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Ugyldig liste fra appkataloget"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Enhedens firmwaremål/API er ikke tilgængeligt; der kan ikke søges efter opdateringer"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Ugyldig sti til installationsmanifest"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Flere manifests henviser til $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "$COUNT$ app er tilbage: enhedsforbindelsen blev ændret",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "$COUNT$ apps er tilbage: enhedsforbindelsen blev ændret",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Ugyldigt appfilnavn"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Ugyldig manifestværdi"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Den tilsluttede enhed mangler mål-/API-metadata"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Ugyldig installationssti"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Anmodningen om appbygning mislykkedes ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Appbygningen er ikke en gyldig FAP-binærfil"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Anmodningen om appikon mislykkedes ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Installationen ville overskrive $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Gendannelse af $PATH$ mislykkedes: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Oprydning af $PATH$ mislykkedes: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; gendannelse mislykkedes: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Appen blev installeret, men oprydning af sikkerhedskopien mislykkedes: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Ugyldig sti til installeret app"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Appen blev fjernet, men dens manifest kunne ikke fjernes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Åbn"
+  },
+  "appsInstall": {
+    "message": "Installér"
+  },
+  "appsAll": {
+    "message": "Alle apps"
+  },
+  "appsUpdateAll": {
+    "message": "Opdatér alle ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Version $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Ukendt version"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Opdateringer er ikke tilgængelige",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock til Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Administrér, udforsk, opdatér og styr din Flipper Zero fra Chrome og ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Åbn FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Åbn fjernbetjening i vindue"
+  },
+  "menuOpenConsole": {
+    "message": "Åbn konsol i vindue"
+  },
+  "menuMountStorage": {
+    "message": "Montér Flipper-lager i Filer"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome oprettede ikke vinduet"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Tilslut en Flipper i FlipperDock, før du monterer lageret"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$ blev monteret i ChromeOS Filer",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Lageret kunne ikke monteres: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Vinduet kunne ikke åbnes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Tilslut"
+  },
+  "disconnect": {
+    "message": "Afbryd forbindelsen"
+  },
+  "cancel": {
+    "message": "Annuller"
+  },
+  "connecting": {
+    "message": "Opretter forbindelse…"
+  },
+  "disconnected": {
+    "message": "Forbindelsen er afbrudt"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Forbindelsesstatus er ikke tilgængelig"
+  },
+  "connectionStatusFailed": {
+    "message": "Kunne ikke hente forbindelsesstatus: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Forbindelsestype"
+  },
+  "chooseDevice": {
+    "message": "Vælg enhed"
+  },
+  "remoteControlTitle": {
+    "message": "Fjernbetjening"
+  },
+  "deviceConsoleTitle": {
+    "message": "Enhedskonsol"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Arkiv",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Søg efter nøgler",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Søg efter nøgler, noter og protokoller",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Nøglekategorier",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Nøgler",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Favoritter",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Ryd filtre",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Synkroniser nu",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Fjernbetjeningssider",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Har en note",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Ikke synkroniseret endnu",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Luk detaljer",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Nøglenavn",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Omdøb nøgle",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Denne nøgle er slettet. Den fjernes fra din Flipper ved næste synkronisering.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Hold Flipper hen til læseren. Tryk på stop, når du er færdig.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Fjernbetjening",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Åbner på Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Tilslut din Flipper for at bruge denne fjernbetjening.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Oplysninger",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Kopiér",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Note",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Tilføj en note. Den gemmes i denne browser.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Annuller",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Slet nøgle",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Download i stedet",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Optagede data",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Afvis",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Rediger dump",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Luk redigeringsværktøj",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Rådump",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Tryk på en blok for at redigere den",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Fortryd",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Annuller",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Gem ændringer",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Annuller",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Gem",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Rediger knapper",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "En fjernbetjening skal have mindst én knap med et unikt, ikke-tomt navn.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome-ledsager",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Tilslut en Flipper Zero via USB eller Bluetooth for at komme i gang.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Åbn fjernbetjening",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Tilslut en Flipper for at se dens skærm.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Prøv skærmen igen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Afspil alarm",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Montér i Filer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Enhedsoplysninger",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Avancerede oplysninger",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Byggedato",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD-kort",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Batteri",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Firmwareopdatering",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Ikke indlæst",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Søg efter firmwareopdateringer.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Forbereder…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Søg efter opdateringer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Installér firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Installér fra fil",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Avancerede indstillinger",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabil (anbefalet)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (prøveversion)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Udvikling (ustabil)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Undersøg lokal pakke",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper-filer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Opdatér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Overordnet mappe",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Synkroniser mappe lokalt",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Cachelagrede filer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Montér i ChromeOS Filer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Aktuel Flipper-sti",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Navn",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Type",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Størrelse",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Handlinger",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Enhedskonsol",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI-terminal",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab sendes til enheden. Tryk på Shift+Tab for at flytte fokus ud af terminalen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Kopiér output",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Fuld skærm",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Fjernbetjening",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Tastaturinput til fjernbetjening",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Live-skærm fra Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Retningsknapper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Op",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Venstre",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Højre",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Ned",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Tilbage",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Gem skærmbillede",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Lås Flipper op",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Prøv datastrømmen igen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Piletaster, Enter og Escape eller Backspace · Hold nede for langt tryk",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC-værktøjer",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Knæk MFKey32-nonces",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Indlæs fra Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Gendan nøgler",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Der er ikke indlæst nogen nonce-log.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Rediger NFC-dump",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Validér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Gem på Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emulér",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC-dumpeditor",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Pulsgraf",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Tilpas",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Importér en Flipper Sub-GHz RAW-fil for at undersøge dens pulsrække.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Spring til hovedindhold",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Primær",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Aktivitet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Indstillinger",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Arbejder",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Luk",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Ryd",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Bliv ved med at prøve, når FlipperDock-vinduer er lukkede. Browserens og enhedens tilgængelighed kan begrænse gentilslutning.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Montér det foretrukne lager, når en enhed tilsluttes.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Applister",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Alle apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Installeret",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Søg efter apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Sortér apps",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Nye opdateringer",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Nye versioner",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Ældre opdateringer",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Ældre versioner",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Appkategorier",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Der blev ikke fundet nogen apps.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Opdatér",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Åbn",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Afinstallér",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Der blev ikke fundet nogen installerede apps.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Indlæs flere",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Slet",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Download",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Del",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Kør",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Omdøb",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Slet",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infrarøde fjernbetjeninger",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Gennemse en fjernbetjening, eller åbn din egen .ir-fil.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Fjernbetjeningsbibliotek",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Tilbage",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Find en fjernbetjening i Flippers officielle infrarøde katalog.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Gennemse bibliotek",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Filtrér navne",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Indlæser…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Prøv igen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Ingen matchende poster.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Din fjernbetjening",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Vælg en fjernbetjening fra biblioteket, eller åbn en .ir-fil for at se dens knapper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "En fjernbetjening skal have mindst én knap med et unikt, ikke-tomt navn.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Gem på Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Download .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Del",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Rediger dump",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Slet",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Nøgler A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Adgangsbits",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Opdateringskanal",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Version",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Upload",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Importér log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Åbn dump",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Åbn .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Tilslut automatisk USB- og Bluetooth-enheder igen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Opret forbindelse igen i baggrunden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Montér automatisk lager på ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Åbn .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Skærmcanvas er ikke tilgængeligt",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Starter skærmstream…"
+  },
+  "screenConnectionClosed": {
+    "message": "Skærmforbindelsen blev afbrudt"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Venter på det første skærmbillede…"
+  },
+  "screenNoFrame": {
+    "message": "Der blev ikke modtaget noget skærmbillede."
+  },
+  "screenFullscreen": {
+    "message": "Fuld skærm"
+  },
+  "screenExitFullscreen": {
+    "message": "Afslut fuld skærm"
+  },
+  "remoteConnectionClosed": {
+    "message": "Fjernbetjeningsforbindelsen blev afbrudt"
+  },
+  "remoteNoFrame": {
+    "message": "Der blev ikke modtaget noget skærmbillede. Prøv streamen igen, eller kontrollér Flipper-forbindelsen."
+  },
+  "screenScreenshotFailed": {
+    "message": "Skærmbilledet kunne ikke oprettes"
+  },
+  "screenInvalidFrame": {
+    "message": "Ugyldigt skærmbillede"
+  },
+  "screenInvalidFrameData": {
+    "message": "Ugyldige skærmbilleddata"
+  },
+  "screenInvalidOrientation": {
+    "message": "Ugyldig skærmretning"
+  },
+  "consoleConnectUsb": {
+    "message": "Tilslut en Flipper via USB for at bruge konsollen."
+  },
+  "consoleOpening": {
+    "message": "Venter på aktive handlinger og åbner konsollen…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Konsolforbindelsen blev afbrudt"
+  },
+  "consoleActive": {
+    "message": "CLI er aktiv. Andre Flipper-handlinger er ikke tilgængelige, før du forlader denne side."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Du kan ikke forlade fjernbetjeningen, mens fuld skærm er aktiv."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Escape kan ikke registreres. Brug Backspace eller knappen Tilbage."
+  },
+  "screenEscapeInstructions": {
+    "message": "Hold Escape nede for at afslutte fuld skærm; brug Backspace til et langt tryk på Tilbage."
+  },
+  "screenEscapeFailed": {
+    "message": "Registrering af Escape mislykkedes: $ERROR$. Brug Backspace eller knappen Tilbage.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Kunne ikke skifte til fuld skærm: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Kunne ikke afslutte fuld skærm: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flippers forbindelsesvært svarede ikke"
+  },
+  "bridgePermissionRequired": {
+    "message": "Adgang til $ORIGIN$ er nødvendig for denne handling",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial er ikke tilgængelig i denne browser"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome har ikke gemt den valgte serielle port"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Seriel parring blev annulleret eller mislykkedes: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth er ikke tilgængelig i denne browser"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Vælg din Flipper i valgdialogen. Hold den aktiv, og bekræft den samme talkode på ChromeOS og Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS stillede ikke en GATT-server til rådighed for denne enhed"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Opretter forbindelse. Bekræft talkoden, der vises på ChromeOS og Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS kunne ikke fuldføre sikker parring med $DEVICE$. Hold Flipper aktiv, og bekræft koden, når ChromeOS viser en prompt.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Parring fuldført. Opretter forbindelse til Flippers RPC-tjeneste."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Browserens enheds-API'er er ikke tilgængelige"
+  },
+  "hostConnectFirst": {
+    "message": "Tilslut først en Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Forbindelsen blev annulleret"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Venter på en autoriseret Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Venter på en autoriseret Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Enheden er ikke tilgængelig, mens konsollen er aktiv"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Luk andre aktive skærmvisninger, før du installerer firmware"
+  },
+  "hostUpdateBusy": {
+    "message": "En firmwareopdatering er allerede i gang"
+  },
+  "hostConsoleBusy": {
+    "message": "Konsollen bruges allerede af en anden fane"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flippers Bluetooth-tjeneste understøtter RPC, ikke interaktiv CLI. Tilslut via USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper blev afbrudt, mens der blev ventet på RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Stop skærmstreamen, før du åbner konsollen"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper blev afbrudt"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper blev afbrudt, mens konsollen blev åbnet"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Kunne ikke åbne CLI: $ERROR$; RPC-gendannelse mislykkedes: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Ugyldigt skærmbillede fra Flipper"
+  },
+  "hostCliNotActive": {
+    "message": "CLI-sessionen er ikke aktiv i denne fane"
+  },
+  "hostInvalidCliInput": {
+    "message": "Ugyldigt CLI-input"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Luk konsollen for at bruge Flippers RPC-funktioner"
+  },
+  "hostUnknownCommand": {
+    "message": "Ukendt Flipper-kommando: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Skærmstreaming er ikke tilgængelig under en firmwareopdatering"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Luk konsollen for at bruge fjernbetjeningen"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flippers offscreen-vært svarede ikke. Genindlæs udvidelsen, og åbn FlipperDock igen."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Udvidelsesmenuen kunne ikke registreres: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flippers lager kunne ikke tilsluttes automatisk: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Der mangler en ejer af firmwareaktiviteten"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Der mangler en ejer af aktiviteten"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Ugyldig konfiguration af gentilslutning"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Indstillingen for automatisk gentilslutning skal være en boolesk værdi"
+  },
+  "offscreenConsoleGone": {
+    "message": "Konsolfanen er ikke længere tilgængelig"
+  },
+  "offscreenRemoteGone": {
+    "message": "Fjernbetjeningsfanen er ikke længere tilgængelig"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Ingen autoriseret Flipper Bluetooth-enhed. Par via Bluetooth fra Tilslut først."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "denne Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS oprettede ikke en sikker parring med $DEVICE$. Web Bluetooth kan ikke indtaste Flippers adgangsnøgle. Åbn Bluetooth-indstillingerne i ChromeOS, fjern eventuelt denne Flipper, start parringen fra Flipper, bekræft den viste pinkode i ChromeOS-indstillingerne, og opret derefter forbindelse her igen.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Den parrede enhed stiller ikke Flippers serielle tjeneste til rådighed. Fjern parringen i ChromeOS, og par igen med en Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth-enheden er ikke tilsluttet"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Skrivning via Bluetooth mislykkedes"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Ingen autoriseret seriel Flipper-port. Brug Tilslut for at give adgang."
+  },
+  "serialOpenFailed": {
+    "message": "Flippers serielle port kunne ikke åbnes"
+  },
+  "serialNoStreams": {
+    "message": "Den serielle port har ingen læsbar eller skrivbar stream"
+  },
+  "serialNotOpen": {
+    "message": "Den serielle port er ikke åben"
+  },
+  "serialWriteFailed": {
+    "message": "Skrivning via seriel port mislykkedes"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Forbindelsen til enhedsaktiviteten blev afbrudt"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Der er ingen tilgængelig Flipper-lagerrod, som kan monteres"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper returnerede ingen brugbare enhedsoplysninger"
+  },
+  "deviceSdCard": {
+    "message": "SD-kort"
+  },
+  "deviceInternal": {
+    "message": "Intern"
+  },
+  "providerMountUnavailable": {
+    "message": "Montering i ChromeOS Filer er ikke tilgængelig på denne platform"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Tilslut en Flipper, før du monterer lageret"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Forbindelsen til Flipper gik tabt"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper bekræftede ikke start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC-klienten blev lukket"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC-klienten er lukket"
+  },
+  "rpcCommandTimeout": {
+    "message": "RPC-tidsgrænse overskredet for kommandoen $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI-sessionen er lukket"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Søg på listen",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

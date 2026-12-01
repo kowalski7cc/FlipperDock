@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "nl",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Overzicht"
+  },
+  "navArchive": {
+    "message": "Archief"
+  },
+  "navFiles": {
+    "message": "Bestanden"
+  },
+  "navConsole": {
+    "message": "Console"
+  },
+  "navRemote": {
+    "message": "Afstandsbediening"
+  },
+  "navNfc": {
+    "message": "NFC-hulpmiddelen"
+  },
+  "navPulse": {
+    "message": "Pulsgrafiek"
+  },
+  "navInfrared": {
+    "message": "Infrarood"
+  },
+  "navApps": {
+    "message": "Apps"
+  },
+  "fileTypeFile": {
+    "message": "bestand"
+  },
+  "fileTypeDirectory": {
+    "message": "map"
+  },
+  "fileOpenFolder": {
+    "message": "Map openen: $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "$NAME$ downloaden",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "$NAME$ delen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "$NAME$ uitvoeren",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Naam van $NAME$ wijzigen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "$NAME$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Naam van knop $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "$NAME$ omhoog verplaatsen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "$NAME$ omlaag verplaatsen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "$NAME$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Verbind eerst een Flipper Zero"
+  },
+  "activityError": {
+    "message": "Fout: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Verbonden met $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Opslag kan niet worden weergegeven"
+  },
+  "filesConfirmDelete": {
+    "message": "$NAME$ verwijderen?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Nieuwe naam"
+  },
+  "filesReadFailed": {
+    "message": "Kan $PATH$ niet lezen",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "$COUNT$ bestand geüpload",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "$COUNT$ bestanden geüpload",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ bestand gesynchroniseerd met de browseropslag",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ bestanden gesynchroniseerd met de browseropslag",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Er zijn geen bestanden in de cache."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nDe browsercache wissen?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Browsercache gewist"
+  },
+  "filesMountFailed": {
+    "message": "Flipper-opslag kan niet worden gekoppeld"
+  },
+  "filesNoRemoteApp": {
+    "message": "Er is geen externe app beschikbaar voor .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ geladen in $APP$. Gebruik de weergave voor bediening op afstand om ermee te werken.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ nonce-opname gereed.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ nonce-opnamen gereed.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Geen geldige cuid-/nonce-records gevonden."
+  },
+  "nfcLogInstructions": {
+    "message": "Lees het Flipper-logboek op /ext/nfc/.mfkey32.log of importeer het handmatig.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Laad eerst een nonce-logboek"
+  },
+  "nfcCracking": {
+    "message": "Kraken: $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "$COUNT$ sleutel hersteld:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "$COUNT$ sleutels hersteld:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Er zijn geen sleutels hersteld."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Herstelde sleutels toegevoegd aan de gebruikerswoordenlijst van Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "NFC-dump is geldig"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Bestandstype moet 'Flipper NFC device' zijn.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "De dump bevat geen UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ bevat ongeldige hexadecimale tekens.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ opgeslagen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ sample",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ samples",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ sample · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ samples · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Firmwareversies kunnen niet worden vergeleken."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Er is een update beschikbaar."
+  },
+  "firmwareInstalledNewer": {
+    "message": "De geïnstalleerde firmware is nieuwer dan de geselecteerde release."
+  },
+  "firmwareUpToDate": {
+    "message": "Je firmware is up-to-date."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Installeren vanuit bestand"
+  },
+  "firmwareReinstall": {
+    "message": "Firmware opnieuw installeren"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Wachten tot Flipper opnieuw is opgestart."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Verbind een Flipper om firmware te installeren."
+  },
+  "firmwareChecking": {
+    "message": "Controleren op updates…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Controleren op updates mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Controleer of er firmware-updates zijn."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Apparaatdoel onbekend. Firmware op afstand kan niet worden geselecteerd."
+  },
+  "firmwareNoRelease": {
+    "message": "Er is geen compatibele release beschikbaar in dit kanaal."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Firmwarecontrole mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Firmwaremachtigingen kunnen niet worden gecontroleerd: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Kies een .tgz-firmwarebundel"
+  },
+  "firmwareInspectFailed": {
+    "message": "Firmware kan niet worden gecontroleerd"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Er is geen compatibel firmwarebestand beschikbaar"
+  },
+  "firmwareConfirmInstall": {
+    "message": "De actieve Flipper-workflow stoppen en deze firmware installeren?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "De Flipper-verbinding is gewijzigd voordat de update is gestart"
+  },
+  "firmwareStaging": {
+    "message": "Update klaarzetten…"
+  },
+  "firmwarePreparing": {
+    "message": "Update voorbereiden…"
+  },
+  "firmwareUpdating": {
+    "message": "Firmware bijwerken…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Firmware bijwerken… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Opnieuw opstarten in de updatemodus…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Firmware-update gestart. FlipperDock maakt na het opnieuw opstarten opnieuw verbinding."
+  },
+  "firmwareStartedManual": {
+    "message": "Firmware-update gestart. Maak na het opnieuw opstarten handmatig opnieuw verbinding."
+  },
+  "firmwareInstallFailed": {
+    "message": "Firmware kan niet worden geïnstalleerd"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Toestemming voor toegang tot de firmwareserver is vereist"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Firmwaremap retourneerde $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Controlesom van firmwarearchief komt niet overeen"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Het Flipper-doel is onbekend"
+  },
+  "firmwareNoManifest": {
+    "message": "Het firmwarearchief bevat geen updatemanifest"
+  },
+  "firmwareRejected": {
+    "message": "Flipper heeft de update afgewezen: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Firmwaredownload retourneerde $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Gzip-archieven worden niet ondersteund door deze browser"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Onveilig pad in firmwarearchief: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Verbinding mislukt"
+  },
+  "alertPlayed": {
+    "message": "Signaal afgespeeld op Flipper"
+  },
+  "alertFailed": {
+    "message": "Signaal kan niet worden afgespeeld"
+  },
+  "detailsDevice": {
+    "message": "Flipper-apparaat"
+  },
+  "detailsTransport": {
+    "message": "Transport"
+  },
+  "detailsSerial": {
+    "message": "serieel"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Radio-stack"
+  },
+  "detailsStorage": {
+    "message": "Opslag"
+  },
+  "detailsPower": {
+    "message": "Voeding"
+  },
+  "detailsOther": {
+    "message": "Overig"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf-versie"
+  },
+  "settingsSaveFailed": {
+    "message": "Instelling kan niet worden opgeslagen: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Automatisch opnieuw verbinden kan niet worden geïnitialiseerd: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infrarood"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Verzenden"
+  },
+  "archiveSending": {
+    "message": "Verzenden…"
+  },
+  "archiveEmulate": {
+    "message": "Emuleren"
+  },
+  "archiveEmulating": {
+    "message": "Emuleren…"
+  },
+  "archiveOpenRemote": {
+    "message": "Afstandsbediening openen"
+  },
+  "archiveRemoteOpen": {
+    "message": "Afstandsbediening wordt geopend…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz-signaal"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC-kaart"
+  },
+  "archiveRfidKey": {
+    "message": "RFID-sleutel"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton-sleutel"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ knop",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ knoppen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ knop · indeling afstandsbediening",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ knoppen · indeling afstandsbediening",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "$NAME$ uit favorieten verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "$NAME$ aan favorieten toevoegen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Alles"
+  },
+  "archiveDeleted": {
+    "message": "Verwijderd"
+  },
+  "archiveSyncProgress": {
+    "message": "$CURRENT$ van $TOTAL$ synchroniseren",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Synchroniseren met je Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · offlinekopie",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Niet verbonden"
+  },
+  "archiveSyncTitle": {
+    "message": "Sleutels synchroniseren met je Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Verbind je Flipper om te synchroniseren"
+  },
+  "archiveSyncing": {
+    "message": "Synchroniseren"
+  },
+  "archiveSync": {
+    "message": "Synchroniseren"
+  },
+  "archiveAllKeys": {
+    "message": "Alle sleutels"
+  },
+  "archiveDeletedKeys": {
+    "message": "Verwijderde sleutels"
+  },
+  "archiveDetailsFor": {
+    "message": "Details van $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Sleuteldetails"
+  },
+  "archiveSearchEmpty": {
+    "message": "Geen sleutels gevonden voor deze zoekopdracht"
+  },
+  "archiveEmpty": {
+    "message": "Je archief is leeg"
+  },
+  "archiveConnect": {
+    "message": "Verbind je Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Nog geen favorieten"
+  },
+  "archiveNothingDeleted": {
+    "message": "Er is niets verwijderd"
+  },
+  "archiveNoKeys": {
+    "message": "Hier staan nog geen sleutels"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Probeer een andere naam, een ander protocol of een andere notitie."
+  },
+  "archiveEmptyHint": {
+    "message": "Synchroniseer om je opgeslagen sleutels van Flipper op te halen."
+  },
+  "archiveConnectHint": {
+    "message": "Maak verbinding om je opgeslagen sleutels te downloaden. Ze worden in deze browser bewaard zodat je ze offline kunt bekijken."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Tik op de ster bij een sleutel om deze hier vast te zetten."
+  },
+  "archiveNoKeysHint": {
+    "message": "Sleutels die je op Flipper opslaat, verschijnen hier na het synchroniseren."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper is bezig met een andere archiefbewerking"
+  },
+  "archiveNeverSynced": {
+    "message": "Nooit gesynchroniseerd"
+  },
+  "archiveSyncedNow": {
+    "message": "Zojuist gesynchroniseerd"
+  },
+  "archiveSyncedMinutes": {
+    "message": "$COUNT$ min geleden gesynchroniseerd",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "$COUNT$ uur geleden gesynchroniseerd",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "$COUNT$ dagen geleden gesynchroniseerd",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ is niet gedefinieerd op deze afstandsbediening",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Delen is niet beschikbaar in deze browser. De sleutel is in plaats daarvan gedownload."
+  },
+  "archiveShareCancelled": {
+    "message": "Delen is geannuleerd of er was geen beschikbare bestemming om mee te delen."
+  },
+  "archiveShareFailed": {
+    "message": "Delen mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "De sleutel is gedownload."
+  },
+  "archiveDownloadFailed": {
+    "message": "Downloaden mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Uit favorieten verwijderen"
+  },
+  "archiveAddFavorite": {
+    "message": "Aan favorieten toevoegen"
+  },
+  "archiveRestoreKey": {
+    "message": "Sleutel herstellen"
+  },
+  "archiveChangesSaved": {
+    "message": "Wijzigingen zijn hier opgeslagen en worden bij de volgende synchronisatie geüpload."
+  },
+  "archiveConnectToSend": {
+    "message": "Verbind je Flipper om deze sleutel te verzenden."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Verbind je Flipper om deze sleutel te emuleren."
+  },
+  "archiveConnectedClose": {
+    "message": "Verbonden · Sluiten"
+  },
+  "archiveStarting": {
+    "message": "Starten…"
+  },
+  "archiveStopping": {
+    "message": "Stoppen…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper is bezig"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Frequentie niet toegestaan"
+  },
+  "archiveActionFailed": {
+    "message": "Deze actie kon niet worden voltooid"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Er wordt een andere app uitgevoerd op Flipper. Sluit deze app en probeer het opnieuw."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Deze frequentie mag niet worden uitgezonden in de regio van je Flipper."
+  },
+  "archiveInvalidPath": {
+    "message": "Geen archiefpad: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Sleutel niet gevonden"
+  },
+  "archiveNameEmpty": {
+    "message": "Naam mag niet leeg zijn"
+  },
+  "archiveNameExists": {
+    "message": "Er bestaat al een sleutel met de naam \"$NAME$\"",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Onleesbaar infraroodbestand"
+  },
+  "infraredEditHint": {
+    "message": "Hernoem, verwijder of verplaats knoppen."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Blok $BLOCK$ moet precies $COUNT$ hex-byte bevatten (bijv. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Blok $BLOCK$ moet precies $COUNT$ hex-bytes bevatten (bijv. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Dump van $NAME$ bewerken",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blokken"
+  },
+  "nfcRaw": {
+    "message": "ruw"
+  },
+  "nfcSector": {
+    "message": "Sector $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Blok $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Knop"
+  },
+  "infraredShutter": {
+    "message": "Sluiter"
+  },
+  "directionUp": {
+    "message": "Omhoog"
+  },
+  "directionDown": {
+    "message": "Omlaag"
+  },
+  "directionLeft": {
+    "message": "Links"
+  },
+  "directionRight": {
+    "message": "Rechts"
+  },
+  "infraredVolumeUp": {
+    "message": "volume omhoog"
+  },
+  "infraredVolumeDown": {
+    "message": "volume omlaag"
+  },
+  "infraredChannelUp": {
+    "message": "kanaal omhoog"
+  },
+  "infraredChannelDown": {
+    "message": "kanaal omlaag"
+  },
+  "infraredVolumeShort": {
+    "message": "Vol"
+  },
+  "infraredChannelShort": {
+    "message": "Kan"
+  },
+  "infraredPage": {
+    "message": "Pagina $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Categorieën"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Infraroodcatalogusniveau ontbreekt"
+  },
+  "infraredDiscardChanges": {
+    "message": "Niet-opgeslagen wijzigingen aan deze afstandsbediening verwerpen?"
+  },
+  "infraredBusy": {
+    "message": "Er wordt al een andere infraroodbewerking uitgevoerd"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ knop · Niet-opgeslagen wijzigingen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ knoppen · Niet-opgeslagen wijzigingen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Bewerken voltooien"
+  },
+  "infraredEditingHint": {
+    "message": "Hernoem, verwijder of verplaats knoppen. Wijzigingen blijven lokaal totdat je ze opslaat."
+  },
+  "infraredSendHint": {
+    "message": "Selecteer een knop om deze vanaf je Flipper te verzenden."
+  },
+  "infraredConnectHint": {
+    "message": "Verbind een Flipper om signalen te verzenden of deze afstandsbediening op te slaan."
+  },
+  "infraredConnectFirst": {
+    "message": "Verbind eerst een Flipper"
+  },
+  "infraredSent": {
+    "message": "$NAME$ verzonden.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "$PATH$ vervangen?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Opgeslagen op Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Download gestart."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Geen ondersteund Flipper-infraroodbestand"
+  },
+  "infraredNoButtons": {
+    "message": "Dit infraroodbestand bevat geen knoppen"
+  },
+  "infraredInvalidButton": {
+    "message": "Dit infraroodbestand bevat een ongeldige knop"
+  },
+  "pulseNoRawData": {
+    "message": "Geen RAW_Data-samples gevonden in dit bestand",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas wordt niet ondersteund"
+  },
+  "infraredCatalogStatus": {
+    "message": "Infraroodcatalogus retourneerde $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Ongeldig antwoord van infraroodcatalogus"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Ongeldige infraroodcataloguslijst"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Ongeldige vermelding in infraroodcatalogus"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Ongeldige inhoud van infraroodafstandsbediening"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Kan de Flipper RPC-versie niet bepalen"
+  },
+  "infraredTemporaryExists": {
+    "message": "Tijdelijk infraroodbestand bestaat al"
+  },
+  "infraredCloseFailed": {
+    "message": "Infrarood kan niet worden gesloten: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "$PATH$ kan niet worden verwijderd: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protocol"
+  },
+  "fieldFrequency": {
+    "message": "Frequentie"
+  },
+  "fieldPreset": {
+    "message": "Preset"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Sleutel"
+  },
+  "fieldDuration": {
+    "message": "Duur"
+  },
+  "fieldKeyType": {
+    "message": "Sleuteltype"
+  },
+  "fieldData": {
+    "message": "Gegevens"
+  },
+  "fieldDeviceType": {
+    "message": "Apparaattype"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic-type"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Knoppen"
+  },
+  "fieldProtocols": {
+    "message": "Protocollen"
+  },
+  "deviceUnknown": {
+    "message": "Onbekend"
+  },
+  "deviceUnavailable": {
+    "message": "Niet beschikbaar"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ gebruikt / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "is verbonden via $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Ongeldige MFKey-noncegegevens"
+  },
+  "mfkeyNoKey": {
+    "message": "Er is geen sleutel hersteld"
+  },
+  "mfkeyTimeout": {
+    "message": "Time-out van mfkey32"
+  },
+  "appsLoadCatalog": {
+    "message": "Catalogus laden"
+  },
+  "appsRefresh": {
+    "message": "Vernieuwen"
+  },
+  "appsUpdate": {
+    "message": "Bijwerken"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Catalogusmachtigingen kunnen niet worden gecontroleerd: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Updatecontrole niet beschikbaar: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Geïnstalleerde apps laden…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Geïnstalleerde apps laden… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Geïnstalleerde apps kunnen niet worden gelezen: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Apparaatverbinding gewijzigd"
+  },
+  "appsInstalling": {
+    "message": "$NAME$ installeren",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Installatie van $NAME$ voltooid",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Installatie van $NAME$ voltooid. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Installatie van $NAME$ mislukt: $ERROR$. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "$NAME$ bijwerken",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Bijwerken van $NAME$ voltooid",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Bijwerken van $NAME$ voltooid. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Bijwerken van $NAME$ mislukt: $ERROR$. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "$NAME$ verwijderen",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Verwijderen van $NAME$ voltooid",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Verwijderen van $NAME$ voltooid. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Verwijderen van $NAME$ mislukt: $ERROR$. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Vernieuw de geïnstalleerde apps om de lijst bij te werken."
+  },
+  "appsMayHaveChanged": {
+    "message": "Geïnstalleerde apps zijn mogelijk gewijzigd. Vernieuw de lijst om deze bij te werken."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Appcategorie niet beschikbaar"
+  },
+  "appsUpdatingProgress": {
+    "message": "$CURRENT$ van $TOTAL$ bijwerken: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$UPDATED$ van $TOTAL$ app bijgewerkt.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$UPDATED$ van $TOTAL$ apps bijgewerkt.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$UPDATED$ van $TOTAL$ app bijgewerkt. Mislukt: $FAILURES$. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$UPDATED$ van $TOTAL$ apps bijgewerkt. Mislukt: $FAILURES$. Vernieuw de geïnstalleerde apps om de lijst bij te werken.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Onbekende categorie"
+  },
+  "appsLoadingCatalog": {
+    "message": "Catalogus laden…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Laad de officiële catalogus om apps te bekijken."
+  },
+  "appsConnectToView": {
+    "message": "Verbind een Flipper Zero om geïnstalleerde apps te bekijken."
+  },
+  "appsLoadForUpdates": {
+    "message": "Laad de catalogus om op updates te controleren."
+  },
+  "appsConfirmUninstall": {
+    "message": "$NAME$ verwijderen? App-gegevens blijven behouden.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "$NAME$ kan niet worden geopend: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Ongeldig antwoord van appcatalogus"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Onvolledig antwoord van appcatalogus"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Onverwachte oorsprong van catalogusasset"
+  },
+  "catalogRequestFailed": {
+    "message": "Appcatalogusverzoek mislukt ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Ongeldige appcataloguslijst"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Firmwaredoel/API van apparaat niet beschikbaar; updates kunnen niet worden gecontroleerd"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Ongeldig pad in installatiemanifest"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Meerdere manifesten verwijzen naar $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Nog $COUNT$ app: apparaatverbinding gewijzigd",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Nog $COUNT$ apps: apparaatverbinding gewijzigd",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Ongeldige appbestandsnaam"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Ongeldige manifestwaarde"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Verbonden apparaat mist doel/API-metadata"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Ongeldig installatiepad"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Appbouwaanvraag mislukt ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Appbuild is geen geldig FAP-binair bestand"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Aanvraag van app-pictogram mislukt ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Installatie zou $PATH$ overschrijven",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "$PATH$ herstellen: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "$PATH$ opruimen: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; herstel mislukt: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "App geïnstalleerd, maar opschonen van back-up mislukt: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Ongeldig pad naar geïnstalleerde app"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "App verwijderd, maar het manifest kon niet worden verwijderd: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Openen"
+  },
+  "appsInstall": {
+    "message": "Installeren"
+  },
+  "appsAll": {
+    "message": "Alle apps"
+  },
+  "appsUpdateAll": {
+    "message": "Alles bijwerken ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Versie $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Versie onbekend"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Updates niet beschikbaar",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock voor Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Beheer, ontdek, werk bij en bedien je Flipper Zero vanuit Chrome en ChromeOS."
+  },
+  "actionTitle": {
+    "message": "FlipperDock openen"
+  },
+  "menuOpenRemote": {
+    "message": "Afstandsbediening in venster openen"
+  },
+  "menuOpenConsole": {
+    "message": "Console in venster openen"
+  },
+  "menuMountStorage": {
+    "message": "Flipper-opslag koppelen in Bestanden"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome heeft het venster niet gemaakt"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Verbind een Flipper in FlipperDock voordat je de opslag koppelt"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$ gekoppeld in ChromeOS Bestanden",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Opslag kan niet worden gekoppeld: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Venster kan niet worden geopend: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Verbinden"
+  },
+  "disconnect": {
+    "message": "Verbinding verbreken"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "connecting": {
+    "message": "Verbinden…"
+  },
+  "disconnected": {
+    "message": "Verbinding verbroken"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Verbindingsstatus niet beschikbaar"
+  },
+  "connectionStatusFailed": {
+    "message": "Verbindingsstatus kan niet worden opgehaald: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Verbindingstransport"
+  },
+  "chooseDevice": {
+    "message": "Apparaat kiezen"
+  },
+  "remoteControlTitle": {
+    "message": "Afstandsbediening"
+  },
+  "deviceConsoleTitle": {
+    "message": "Apparaatconsole"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Archief",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Sleutels zoeken",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Sleutels, notities en protocollen zoeken",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Sleutelcategorieën",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Sleutels",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Favorieten",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Filters wissen",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Nu synchroniseren",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Pagina’s van de afstandsbediening",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Heeft een notitie",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Nog niet gesynchroniseerd",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Details sluiten",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Naam van sleutel",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Sleutel hernoemen",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Deze sleutel is verwijderd. Bij de volgende synchronisatie wordt deze van je Flipper verwijderd.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Houd de Flipper bij de lezer. Tik op Stop wanneer je klaar bent.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Afstandsbediening",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Wordt geopend op Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Verbind je Flipper om deze afstandsbediening te gebruiken.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Details",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Kopiëren",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Notitie",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Voeg een notitie toe. Deze blijft in deze browser.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Annuleren",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Sleutel verwijderen",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "In plaats daarvan downloaden",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Opgenomen gegevens",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Sluiten",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Dump bewerken",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Editor sluiten",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Ruwe dump",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Tik op een blok om het te bewerken",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Ongedaan maken",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Annuleren",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Wijzigingen opslaan",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Annuleren",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Opslaan",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Knoppen bewerken",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Een afstandsbediening heeft minstens één knop nodig met een unieke, niet-lege naam.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome-hulpapp",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Verbind een Flipper Zero via USB of Bluetooth om te beginnen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Afstandsbediening openen",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Verbind een Flipper om het scherm ervan te bekijken.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Scherm opnieuw proberen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Signaal afspelen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Koppelen in Bestanden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Apparaatgegevens",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Geavanceerde details",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Builddatum",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD-kaart",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Batterij",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Firmware-update",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Niet geladen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Controleer of er firmware-updates zijn.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Voorbereiden…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Controleren op updates",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Firmware installeren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Installeren vanuit bestand",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Geavanceerde opties",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabiel (aanbevolen)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (pre-release)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Ontwikkeling (instabiel)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Lokale bundel controleren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper-bestanden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Vernieuwen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Bovenliggende map",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Map lokaal synchroniseren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Bestanden in cache",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Koppelen in ChromeOS Bestanden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Huidig Flipper-pad",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Naam",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Type",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Grootte",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Acties",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Apparaatconsole",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI-terminal",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab wordt naar het apparaat gestuurd. Druk op Shift+Tab om de focus buiten de terminal te verplaatsen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Uitvoer kopiëren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Volledig scherm",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Afstandsbediening",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Toetsenbordinvoer afstandsbediening",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Live Flipper-scherm",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Navigatieknoppen",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Omhoog",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Links",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Rechts",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Omlaag",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Terug",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Schermafbeelding opslaan",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Flipper ontgrendelen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Stream opnieuw proberen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Pijltoetsen, Enter en Escape of Backspace · Houd ingedrukt voor lang indrukken",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC-hulpmiddelen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "MFKey32-nonces kraken",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Laden vanaf Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Sleutels herstellen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Geen nonce-logboek geladen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "NFC-dump bewerken",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Valideren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Opslaan op Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emuleren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC-dumpeditor",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Pulsgrafiek",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Passend maken",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Importeer een Flipper Sub-GHz RAW-bestand om de pulstrein te bekijken.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Naar hoofdinhoud springen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Primair",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Activiteit",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Instellingen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Bezig",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Sluiten",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Wissen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Blijf opnieuw proberen wanneer FlipperDock-vensters gesloten zijn. De beschikbaarheid van de browser en het apparaat kan het opnieuw verbinden beperken.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Koppel de voorkeursopslag wanneer een apparaat verbinding maakt.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Applijsten",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Alle apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Geïnstalleerd",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Apps zoeken",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Apps sorteren",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Nieuwe updates",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Nieuwe releases",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Oudere updates",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Oudere releases",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Appcategorieën",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Geen apps gevonden.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Bijwerken",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Openen",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Verwijderen",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Geen geïnstalleerde apps gevonden.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Meer laden",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Verwijderen",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Downloaden",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Delen",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Uitvoeren",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Naam wijzigen",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Verwijderen",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infraroodafstandsbedieningen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Blader door een afstandsbediening of open je eigen .ir-bestand.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Bibliotheek met afstandsbedieningen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Terug",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Zoek een afstandsbediening in de officiële infraroodcatalogus van Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Bibliotheek doorbladeren",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Namen filteren",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Laden…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Opnieuw proberen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Geen overeenkomende items.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Je afstandsbediening",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Kies een afstandsbediening uit de bibliotheek of open een .ir-bestand om de knoppen te bekijken.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Een afstandsbediening heeft minstens één knop nodig met een unieke, niet-lege naam.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Opslaan op Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": ".ir downloaden",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Delen",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Dump bewerken",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Verwijderen",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Sleutels A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Toegangbits",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Updatekanaal",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Release",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Uploaden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Logboek importeren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Dump openen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": ".sub openen",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " USB- en Bluetooth-apparaten automatisch opnieuw verbinden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Op de achtergrond opnieuw verbinden",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Opslag automatisch koppelen in ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": ".ir openen",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Schermcanvas niet beschikbaar",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Schermstream starten…"
+  },
+  "screenConnectionClosed": {
+    "message": "Schermverbinding gesloten"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Wachten op het eerste schermbeeld…"
+  },
+  "screenNoFrame": {
+    "message": "Geen schermbeeld ontvangen."
+  },
+  "screenFullscreen": {
+    "message": "Volledig scherm"
+  },
+  "screenExitFullscreen": {
+    "message": "Volledig scherm afsluiten"
+  },
+  "remoteConnectionClosed": {
+    "message": "Verbinding met afstandsbediening gesloten"
+  },
+  "remoteNoFrame": {
+    "message": "Geen schermbeeld ontvangen. Probeer de stream opnieuw of controleer de Flipper-verbinding."
+  },
+  "screenScreenshotFailed": {
+    "message": "Schermafbeelding kan niet worden gemaakt"
+  },
+  "screenInvalidFrame": {
+    "message": "Ongeldig schermbeeld"
+  },
+  "screenInvalidFrameData": {
+    "message": "Ongeldige gegevens voor schermbeeld"
+  },
+  "screenInvalidOrientation": {
+    "message": "Ongeldige schermoriëntatie"
+  },
+  "consoleConnectUsb": {
+    "message": "Verbind een Flipper via USB om de console te gebruiken."
+  },
+  "consoleOpening": {
+    "message": "Wachten tot actieve bewerkingen zijn voltooid en de console wordt geopend…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Consoleverbinding gesloten"
+  },
+  "consoleActive": {
+    "message": "CLI actief. Andere Flipper-bewerkingen zijn niet beschikbaar zolang je deze pagina niet verlaat."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Kan de afstandsbediening niet verlaten zolang volledig scherm actief is."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Het opvangen van de Escape-toets is niet beschikbaar. Gebruik Backspace of de knop Terug."
+  },
+  "screenEscapeInstructions": {
+    "message": "Houd Escape ingedrukt om het volledige scherm te verlaten; gebruik Backspace om Terug lang ingedrukt te houden."
+  },
+  "screenEscapeFailed": {
+    "message": "Escape-registratie mislukt: $ERROR$. Gebruik Backspace of de knop Terug.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Kan de modus Volledig scherm niet inschakelen: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Kan de modus Volledig scherm niet afsluiten: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "De Flipper-verbindingshost reageert niet"
+  },
+  "bridgePermissionRequired": {
+    "message": "Voor deze bewerking is toegang tot $ORIGIN$ vereist",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial is niet beschikbaar in deze browser"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome heeft de geselecteerde seriële poort niet onthouden"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Serieel koppelen geannuleerd of mislukt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth is niet beschikbaar in deze browser"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Selecteer je Flipper in de keuzelijst. Houd het apparaat wakker en bevestig dezelfde numerieke code op ChromeOS en de Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS heeft geen GATT-server beschikbaar gemaakt voor dit apparaat"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Verbinden. Bevestig de numerieke code die door ChromeOS en de Flipper wordt weergegeven."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "de Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS kon de beveiligde koppeling met $DEVICE$ niet voltooien. Houd de Flipper wakker en bevestig de numerieke code wanneer de ChromeOS-prompt verschijnt.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Koppelen voltooid. Verbinding maken met de Flipper RPC-service."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Browser-API’s voor apparaten zijn niet beschikbaar"
+  },
+  "hostConnectFirst": {
+    "message": "Verbind eerst een Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Verbinding geannuleerd"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Wachten op een geautoriseerde Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Wachten op een geautoriseerde Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Apparaat niet beschikbaar zolang de console actief is"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Sluit andere actieve schermen voordat je firmware installeert"
+  },
+  "hostUpdateBusy": {
+    "message": "Er is al een firmware-update bezig"
+  },
+  "hostConsoleBusy": {
+    "message": "De console is al in gebruik door een ander tabblad"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "De Flipper-Bluetooth-service ondersteunt RPC, niet de interactieve CLI. Verbind via USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper is verbroken tijdens het wachten op RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Stop de schermstream voordat je de console opent"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper is niet verbonden"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper is niet verbonden terwijl de console werd geopend"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI kan niet worden geopend: $ERROR$; RPC-herstel mislukt: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Ongeldig Flipper-schermbeeld"
+  },
+  "hostCliNotActive": {
+    "message": "CLI-sessie is niet actief in dit tabblad"
+  },
+  "hostInvalidCliInput": {
+    "message": "Ongeldige CLI-invoer"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Sluit de console om Flipper RPC-functies te gebruiken"
+  },
+  "hostUnknownCommand": {
+    "message": "Onbekende Flipper-opdracht: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Schermstreaming is niet beschikbaar tijdens een firmware-update"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Sluit de console om de afstandsbediening te gebruiken"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "De offscreen-host van Flipper reageert niet. Herlaad de extensie en open FlipperDock opnieuw."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Extensiemenu kan niet worden geregistreerd: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Flipper-opslag kan niet automatisch worden gekoppeld: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Eigenaar van firmwareactiviteit ontbreekt"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Eigenaar van activiteit ontbreekt"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Ongeldige configuratie voor opnieuw verbinden"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "De instelling voor automatisch opnieuw verbinden moet een booleaanse waarde zijn"
+  },
+  "offscreenConsoleGone": {
+    "message": "Consoletabblad is niet meer beschikbaar"
+  },
+  "offscreenRemoteGone": {
+    "message": "Tabblad van de afstandsbediening is niet meer beschikbaar"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Geen geautoriseerd Flipper-Bluetooth-apparaat. Koppel Bluetooth eerst via Verbinden."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "deze Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS heeft geen beveiligde koppeling met $DEVICE$ gemaakt. Web Bluetooth kan de Flipper-toegangscode niet zelf invoeren. Open de Bluetooth-instellingen van ChromeOS, verwijder indien nodig de koppeling met deze Flipper, start het koppelen vanaf de Flipper, bevestig de weergegeven pincode in de ChromeOS-instellingen en maak hier opnieuw verbinding.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Het gekoppelde apparaat biedt de Flipper-seriële service niet aan. Verwijder de koppeling in ChromeOS en koppel opnieuw met een Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth-apparaat is niet verbonden"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Schrijven via Bluetooth mislukt"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Geen geautoriseerde Flipper-seriële poort. Gebruik Verbinden om toegang te verlenen."
+  },
+  "serialOpenFailed": {
+    "message": "De Flipper-seriële poort kan niet worden geopend"
+  },
+  "serialNoStreams": {
+    "message": "De seriële poort heeft geen lees- of schrijfstream"
+  },
+  "serialNotOpen": {
+    "message": "Seriële poort is niet geopend"
+  },
+  "serialWriteFailed": {
+    "message": "Schrijven via serieel mislukt"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Verbinding met apparaatactiviteit gesloten"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Er is geen koppelbare hoofdmap van Flipper-opslag beschikbaar"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper heeft geen bruikbare apparaatgegevens geretourneerd"
+  },
+  "deviceSdCard": {
+    "message": "SD-kaart"
+  },
+  "deviceInternal": {
+    "message": "Intern"
+  },
+  "providerMountUnavailable": {
+    "message": "Koppelen in ChromeOS Bestanden is niet beschikbaar op dit platform"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Verbind een Flipper voordat je de opslag koppelt"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper-verbinding is verbroken"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper heeft start_rpc_session niet bevestigd",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC-clientverbinding gesloten"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC-client is gesloten"
+  },
+  "rpcCommandTimeout": {
+    "message": "RPC-time-out voor opdracht $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI-sessie is gesloten"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Deze lijst doorzoeken",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

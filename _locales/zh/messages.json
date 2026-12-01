@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "zh",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "概览"
+  },
+  "navArchive": {
+    "message": "存档"
+  },
+  "navFiles": {
+    "message": "文件"
+  },
+  "navConsole": {
+    "message": "控制台"
+  },
+  "navRemote": {
+    "message": "遥控"
+  },
+  "navNfc": {
+    "message": "NFC 工具"
+  },
+  "navPulse": {
+    "message": "脉冲绘图器"
+  },
+  "navInfrared": {
+    "message": "红外"
+  },
+  "navApps": {
+    "message": "应用"
+  },
+  "fileTypeFile": {
+    "message": "文件"
+  },
+  "fileTypeDirectory": {
+    "message": "目录"
+  },
+  "fileOpenFolder": {
+    "message": "打开文件夹 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "下载 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "分享 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "运行 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "重命名 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "删除 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "按钮 $NUMBER$ 的名称",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "将 $NAME$ 上移",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "将 $NAME$ 下移",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "删除 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "请先连接 Flipper Zero"
+  },
+  "activityError": {
+    "message": "错误：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "已连接到 $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "无法列出存储内容"
+  },
+  "filesConfirmDelete": {
+    "message": "要删除 $NAME$ 吗？",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "新名称"
+  },
+  "filesReadFailed": {
+    "message": "无法读取 $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "已上传 $COUNT$ 个文件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "已上传 $COUNT$ 个文件",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "已将 $COUNT$ 个文件同步到浏览器存储",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "已将 $COUNT$ 个文件同步到浏览器存储",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "没有缓存的文件。"
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\n要清除浏览器缓存吗？",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "浏览器缓存已清除"
+  },
+  "filesMountFailed": {
+    "message": "无法挂载 Flipper 存储"
+  },
+  "filesNoRemoteApp": {
+    "message": "没有可用于 .$EXTENSION$ 的远程应用",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "已在 $APP$ 中加载 $FILE$。请使用遥控视图进行操作。",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "已准备好 $COUNT$ 条 nonce 捕获记录。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "已准备好 $COUNT$ 条 nonce 捕获记录。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "未找到有效的 cuid/nonce 记录。"
+  },
+  "nfcLogInstructions": {
+    "message": "请读取 Flipper 日志 /ext/nfc/.mfkey32.log，或手动导入。",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "请先加载 nonce 日志"
+  },
+  "nfcCracking": {
+    "message": "正在破解 $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "已恢复 $COUNT$ 个密钥：\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "已恢复 $COUNT$ 个密钥：\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "未能恢复任何密钥。"
+  },
+  "nfcDictionaryUpdated": {
+    "message": "已将恢复的密钥添加到 Flipper 用户字典"
+  },
+  "nfcDumpValid": {
+    "message": "NFC 转储有效"
+  },
+  "nfcInvalidFiletype": {
+    "message": "文件类型必须为“Flipper NFC device”。",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "转储文件中没有 UID。"
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ 包含无效的十六进制内容。",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "已保存 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ 个样本",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ 个样本",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ 个样本 · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ 个样本 · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "无法比较固件版本。"
+  },
+  "firmwareUpdateAvailable": {
+    "message": "有可用更新。"
+  },
+  "firmwareInstalledNewer": {
+    "message": "已安装的固件比所选版本更新。"
+  },
+  "firmwareUpToDate": {
+    "message": "固件已是最新版本。"
+  },
+  "firmwareInstallFromFile": {
+    "message": "从文件安装"
+  },
+  "firmwareReinstall": {
+    "message": "重新安装固件"
+  },
+  "firmwareWaitingReboot": {
+    "message": "正在等待 Flipper 重启。"
+  },
+  "firmwareConnectToInstall": {
+    "message": "连接 Flipper 以安装固件。"
+  },
+  "firmwareChecking": {
+    "message": "正在检查更新…"
+  },
+  "firmwareCheckFailed": {
+    "message": "无法检查更新：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "检查固件更新。"
+  },
+  "firmwareTargetUnknown": {
+    "message": "设备目标未知。无法选择远程固件。"
+  },
+  "firmwareNoRelease": {
+    "message": "此频道没有兼容的版本。"
+  },
+  "firmwareCheckLogFailed": {
+    "message": "固件检查失败：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "无法检查固件权限：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "选择 .tgz 固件包"
+  },
+  "firmwareInspectFailed": {
+    "message": "无法检查固件"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "没有可用的兼容固件文件"
+  },
+  "firmwareConfirmInstall": {
+    "message": "要停止当前 Flipper 工作流并安装此固件吗？"
+  },
+  "firmwareConnectionChanged": {
+    "message": "更新开始前，Flipper 连接已更改"
+  },
+  "firmwareStaging": {
+    "message": "正在暂存更新…"
+  },
+  "firmwarePreparing": {
+    "message": "正在准备更新…"
+  },
+  "firmwareUpdating": {
+    "message": "正在更新固件…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "正在更新固件… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "正在重启并进入更新模式…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "固件更新已开始。FlipperDock 将在重启后重新连接。"
+  },
+  "firmwareStartedManual": {
+    "message": "固件更新已开始。请在重启后手动重新连接。"
+  },
+  "firmwareInstallFailed": {
+    "message": "无法安装固件"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "需要获得访问固件服务器的权限"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "固件目录返回状态 $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "固件压缩包校验和不匹配"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Flipper 目标未知"
+  },
+  "firmwareNoManifest": {
+    "message": "固件压缩包中没有更新清单"
+  },
+  "firmwareRejected": {
+    "message": "Flipper 拒绝了此次更新：$RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "固件下载返回状态 $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "此浏览器不支持 Gzip 压缩包"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "固件压缩包中包含不安全的路径：$PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "连接失败"
+  },
+  "alertPlayed": {
+    "message": "已在 Flipper 上播放提示音"
+  },
+  "alertFailed": {
+    "message": "无法播放提示音"
+  },
+  "detailsDevice": {
+    "message": "Flipper 设备"
+  },
+  "detailsTransport": {
+    "message": "传输方式"
+  },
+  "detailsSerial": {
+    "message": "串行"
+  },
+  "detailsBluetooth": {
+    "message": "蓝牙"
+  },
+  "detailsRadio": {
+    "message": "无线电协议栈"
+  },
+  "detailsStorage": {
+    "message": "存储"
+  },
+  "detailsPower": {
+    "message": "电源"
+  },
+  "detailsOther": {
+    "message": "其他"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf 版本"
+  },
+  "settingsSaveFailed": {
+    "message": "无法保存设置：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "无法初始化自动重连：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "红外"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "发送"
+  },
+  "archiveSending": {
+    "message": "正在发送…"
+  },
+  "archiveEmulate": {
+    "message": "模拟"
+  },
+  "archiveEmulating": {
+    "message": "正在模拟…"
+  },
+  "archiveOpenRemote": {
+    "message": "打开遥控"
+  },
+  "archiveRemoteOpen": {
+    "message": "遥控已打开…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz 信号"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC 卡"
+  },
+  "archiveRfidKey": {
+    "message": "RFID 密钥"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton 密钥"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ 个按钮",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ 个按钮",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ 个按钮 · 遥控布局",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ 个按钮 · 遥控布局",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "从收藏夹中移除 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "将 $NAME$ 添加到收藏夹",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "全部"
+  },
+  "archiveDeleted": {
+    "message": "已删除"
+  },
+  "archiveSyncProgress": {
+    "message": "正在同步：$CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "正在与 Flipper 同步…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · 离线副本",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "未连接"
+  },
+  "archiveSyncTitle": {
+    "message": "与 Flipper 同步密钥"
+  },
+  "archiveConnectToSync": {
+    "message": "连接 Flipper 以同步"
+  },
+  "archiveSyncing": {
+    "message": "正在同步"
+  },
+  "archiveSync": {
+    "message": "同步"
+  },
+  "archiveAllKeys": {
+    "message": "所有密钥"
+  },
+  "archiveDeletedKeys": {
+    "message": "已删除的密钥"
+  },
+  "archiveDetailsFor": {
+    "message": "$NAME$ 的详细信息",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "密钥详情"
+  },
+  "archiveSearchEmpty": {
+    "message": "没有符合搜索条件的密钥"
+  },
+  "archiveEmpty": {
+    "message": "存档为空"
+  },
+  "archiveConnect": {
+    "message": "连接 Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "暂无收藏"
+  },
+  "archiveNothingDeleted": {
+    "message": "没有已删除的内容"
+  },
+  "archiveNoKeys": {
+    "message": "这里还没有密钥"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "试试其他名称、协议或备注。"
+  },
+  "archiveEmptyHint": {
+    "message": "同步即可从 Flipper 导入已保存的密钥。"
+  },
+  "archiveConnectHint": {
+    "message": "连接后即可下载已保存的密钥。它们会保存在此浏览器中，供离线查看。"
+  },
+  "archiveNoFavoritesHint": {
+    "message": "点击密钥旁的星标，即可将其固定在这里。"
+  },
+  "archiveNoKeysHint": {
+    "message": "在 Flipper 上保存的密钥会在同步后显示在这里。"
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper 正在执行其他存档操作"
+  },
+  "archiveNeverSynced": {
+    "message": "从未同步"
+  },
+  "archiveSyncedNow": {
+    "message": "刚刚同步"
+  },
+  "archiveSyncedMinutes": {
+    "message": "$COUNT$ 分钟前同步",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "$COUNT$ 小时前同步",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "$COUNT$ 天前同步",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "此遥控中未定义 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "此浏览器不支持分享。密钥已改为下载。"
+  },
+  "archiveShareCancelled": {
+    "message": "分享已取消，或没有可用的分享目标。"
+  },
+  "archiveShareFailed": {
+    "message": "无法分享：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "密钥已下载。"
+  },
+  "archiveDownloadFailed": {
+    "message": "无法下载：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "从收藏夹中移除"
+  },
+  "archiveAddFavorite": {
+    "message": "添加到收藏夹"
+  },
+  "archiveRestoreKey": {
+    "message": "恢复密钥"
+  },
+  "archiveChangesSaved": {
+    "message": "更改已保存在此处，并会在下次同步时上传。"
+  },
+  "archiveConnectToSend": {
+    "message": "连接 Flipper 以发送此密钥。"
+  },
+  "archiveConnectToEmulate": {
+    "message": "连接 Flipper 以模拟此密钥。"
+  },
+  "archiveConnectedClose": {
+    "message": "已连接 · 关闭"
+  },
+  "archiveStarting": {
+    "message": "正在启动…"
+  },
+  "archiveStopping": {
+    "message": "正在停止…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper 正忙"
+  },
+  "archiveFrequencyDenied": {
+    "message": "不允许使用此频率"
+  },
+  "archiveActionFailed": {
+    "message": "无法完成此操作"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Flipper 上正在运行另一个应用。请将其关闭后重试。"
+  },
+  "archiveFrequencyForbidden": {
+    "message": "在 Flipper 所在地区，不能使用此频率进行发射。"
+  },
+  "archiveInvalidPath": {
+    "message": "不是存档路径：$PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "未找到密钥"
+  },
+  "archiveNameEmpty": {
+    "message": "名称不能为空"
+  },
+  "archiveNameExists": {
+    "message": "名为“$NAME$”的密钥已存在",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "无法读取红外文件"
+  },
+  "infraredEditHint": {
+    "message": "可重命名、移除或重新排列按钮。"
+  },
+  "nfcBlockLengthOne": {
+    "message": "区块 $BLOCK$ 必须恰好包含 $COUNT$ 个十六进制字节（例如 $EXAMPLE$）。",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "区块 $BLOCK$ 必须恰好包含 $COUNT$ 个十六进制字节（例如 $EXAMPLE$）。",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "编辑 $NAME$ 转储",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "区块"
+  },
+  "nfcRaw": {
+    "message": "原始数据"
+  },
+  "nfcSector": {
+    "message": "扇区 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "区块 $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "按钮"
+  },
+  "infraredShutter": {
+    "message": "快门"
+  },
+  "directionUp": {
+    "message": "上"
+  },
+  "directionDown": {
+    "message": "下"
+  },
+  "directionLeft": {
+    "message": "左"
+  },
+  "directionRight": {
+    "message": "右"
+  },
+  "infraredVolumeUp": {
+    "message": "音量增大"
+  },
+  "infraredVolumeDown": {
+    "message": "音量减小"
+  },
+  "infraredChannelUp": {
+    "message": "频道增大"
+  },
+  "infraredChannelDown": {
+    "message": "频道减小"
+  },
+  "infraredVolumeShort": {
+    "message": "音量"
+  },
+  "infraredChannelShort": {
+    "message": "频道"
+  },
+  "infraredPage": {
+    "message": "第 $NUMBER$ 页",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "类别"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "红外目录层级缺失"
+  },
+  "infraredDiscardChanges": {
+    "message": "要放弃对该遥控器的未保存更改吗？"
+  },
+  "infraredBusy": {
+    "message": "另一个红外操作正在进行"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ 个按钮 · 有未保存的更改",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ 个按钮 · 有未保存的更改",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "完成编辑"
+  },
+  "infraredEditingHint": {
+    "message": "可重命名、移除或移动按钮。更改会保留在本地，直到保存。"
+  },
+  "infraredSendHint": {
+    "message": "选择一个按钮，即可通过 Flipper 发送信号。"
+  },
+  "infraredConnectHint": {
+    "message": "连接 Flipper 以发送信号或保存此遥控器。"
+  },
+  "infraredConnectFirst": {
+    "message": "请先连接 Flipper"
+  },
+  "infraredSent": {
+    "message": "已发送 $NAME$。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "要替换 $PATH$ 吗？",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "已保存到 Flipper。"
+  },
+  "infraredDownloadStarted": {
+    "message": "已开始下载。"
+  },
+  "infraredUnsupportedFile": {
+    "message": "这不是受支持的 Flipper 红外文件"
+  },
+  "infraredNoButtons": {
+    "message": "此红外文件不包含按钮"
+  },
+  "infraredInvalidButton": {
+    "message": "此红外文件包含无效按钮"
+  },
+  "pulseNoRawData": {
+    "message": "此文件中未找到 RAW_Data 样本",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "不支持 Canvas"
+  },
+  "infraredCatalogStatus": {
+    "message": "红外目录返回状态 $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "红外目录响应无效"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "红外目录列表无效"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "红外目录条目无效"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "红外遥控内容无效"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "无法确定 Flipper RPC 版本"
+  },
+  "infraredTemporaryExists": {
+    "message": "红外临时文件已存在"
+  },
+  "infraredCloseFailed": {
+    "message": "无法关闭红外：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "无法移除 $PATH$：$ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "协议"
+  },
+  "fieldFrequency": {
+    "message": "频率"
+  },
+  "fieldPreset": {
+    "message": "预设"
+  },
+  "fieldBit": {
+    "message": "位"
+  },
+  "fieldKey": {
+    "message": "密钥"
+  },
+  "fieldDuration": {
+    "message": "时长"
+  },
+  "fieldKeyType": {
+    "message": "密钥类型"
+  },
+  "fieldData": {
+    "message": "数据"
+  },
+  "fieldDeviceType": {
+    "message": "设备类型"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic 类型"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "按钮"
+  },
+  "fieldProtocols": {
+    "message": "协议"
+  },
+  "deviceUnknown": {
+    "message": "未知"
+  },
+  "deviceUnavailable": {
+    "message": "不可用"
+  },
+  "deviceStorageUsed": {
+    "message": "已用 $USED$ / 共 $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "通过 $TRANSPORT$ 连接。",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "MFKey nonce 数据无效"
+  },
+  "mfkeyNoKey": {
+    "message": "未能恢复密钥"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 运行超时"
+  },
+  "appsLoadCatalog": {
+    "message": "加载目录"
+  },
+  "appsRefresh": {
+    "message": "刷新"
+  },
+  "appsUpdate": {
+    "message": "更新"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "无法检查目录权限：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "无法检查更新：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "正在加载已安装的应用…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "正在加载已安装的应用… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "无法读取已安装的应用：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "设备连接已更改"
+  },
+  "appsInstalling": {
+    "message": "正在安装 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "$NAME$ 安装完成",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "$NAME$ 安装完成。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "$NAME$ 安装失败：$ERROR$。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "正在更新 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "$NAME$ 更新完成",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "$NAME$ 更新完成。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "$NAME$ 更新失败：$ERROR$。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "正在卸载 $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ 卸载完成",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ 卸载完成。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "$NAME$ 卸载失败：$ERROR$。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "请刷新已安装的应用列表以同步状态。"
+  },
+  "appsMayHaveChanged": {
+    "message": "已安装的应用可能已发生变化。请刷新列表以同步状态。"
+  },
+  "appsCategoryUnavailable": {
+    "message": "应用类别不可用"
+  },
+  "appsUpdatingProgress": {
+    "message": "正在更新 $CURRENT$/$TOTAL$：$NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "已更新 $UPDATED$/$TOTAL$ 个应用。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "已更新 $UPDATED$/$TOTAL$ 个应用。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "已更新 $UPDATED$/$TOTAL$ 个应用。失败：$FAILURES$。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "已更新 $UPDATED$/$TOTAL$ 个应用。失败：$FAILURES$。请刷新已安装的应用列表以同步状态。",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "未知类别"
+  },
+  "appsLoadingCatalog": {
+    "message": "正在加载目录…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "加载官方目录以浏览应用。"
+  },
+  "appsConnectToView": {
+    "message": "连接 Flipper Zero 以查看已安装的应用。"
+  },
+  "appsLoadForUpdates": {
+    "message": "加载目录以检查更新。"
+  },
+  "appsConfirmUninstall": {
+    "message": "要卸载 $NAME$ 吗？应用数据将会保留。",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "无法打开 $NAME$：$ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "应用目录响应无效"
+  },
+  "catalogIncompleteResponse": {
+    "message": "应用目录响应不完整"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "目录资源来源异常"
+  },
+  "catalogRequestFailed": {
+    "message": "应用目录请求失败（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "应用目录列表无效"
+  },
+  "catalogNoDeviceApi": {
+    "message": "设备固件目标/API 不可用；无法检查更新"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "安装清单路径无效"
+  },
+  "catalogDuplicateManifest": {
+    "message": "多个清单引用了 $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "剩余 $COUNT$ 个应用：设备连接已更改",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "剩余 $COUNT$ 个应用：设备连接已更改",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$：$ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "应用文件名无效"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "清单值无效"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "已连接的设备缺少目标/API 元数据"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "安装路径无效"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "应用构建请求失败（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "应用构建结果不是有效的 FAP 二进制文件"
+  },
+  "catalogIconRequestFailed": {
+    "message": "应用图标请求失败（$STATUS$）",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "安装将覆盖 $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "恢复 $PATH$ 失败：$ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "清理 $PATH$ 失败：$ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$；恢复失败：$FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "应用已安装，但清理备份失败：$ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "已安装的应用路径无效"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "应用已移除，但无法删除其清单：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "打开"
+  },
+  "appsInstall": {
+    "message": "安装"
+  },
+  "appsAll": {
+    "message": "所有应用"
+  },
+  "appsUpdateAll": {
+    "message": "全部更新（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "版本 $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "版本未知"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · 无法获取更新",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "Flipper Zero 专用 FlipperDock"
+  },
+  "extensionDescription": {
+    "message": "通过 Chrome 和 ChromeOS 管理、探索、更新和控制 Flipper Zero。"
+  },
+  "actionTitle": {
+    "message": "打开 FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "在窗口中打开遥控"
+  },
+  "menuOpenConsole": {
+    "message": "在窗口中打开控制台"
+  },
+  "menuMountStorage": {
+    "message": "在“文件”中挂载 Flipper 存储"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome 未能创建窗口"
+  },
+  "menuConnectBeforeMount": {
+    "message": "挂载存储前，请先在 FlipperDock 中连接 Flipper"
+  },
+  "menuMounted": {
+    "message": "已在 ChromeOS“文件”中挂载 $STORAGE$",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "无法挂载存储：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "无法打开窗口：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "连接"
+  },
+  "disconnect": {
+    "message": "断开连接"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "connecting": {
+    "message": "正在连接…"
+  },
+  "disconnected": {
+    "message": "已断开连接"
+  },
+  "connectionStatusUnavailable": {
+    "message": "连接状态不可用"
+  },
+  "connectionStatusFailed": {
+    "message": "无法获取连接状态：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "连接传输方式"
+  },
+  "chooseDevice": {
+    "message": "选择设备"
+  },
+  "remoteControlTitle": {
+    "message": "遥控"
+  },
+  "deviceConsoleTitle": {
+    "message": "设备控制台"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "存档",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "搜索密钥",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "搜索密钥、备注和协议",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "密钥类别",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "密钥",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "收藏",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "清除筛选条件",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "立即同步",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "确定",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "遥控页面",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "有备注",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "尚未同步",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "关闭详情",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "密钥名称",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "重命名密钥",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "此密钥已删除。下次同步时会从 Flipper 中移除。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "将 Flipper 靠近读卡器。完成后点击“停止”。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "遥控",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "正在 Flipper 上打开…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "连接 Flipper 以使用此遥控。",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "详情",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "复制",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "备注",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "添加备注。备注会保存在此浏览器中。",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "取消",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "删除密钥",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "改为下载",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "录制的数据",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "关闭",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "编辑转储",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "关闭编辑器",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "原始转储",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "点击区块进行编辑",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "还原",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "取消",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "保存更改",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "取消",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "保存",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "编辑按钮",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "遥控至少需要一个名称唯一且非空的按钮。",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome 配套应用",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "蓝牙",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "通过 USB 或蓝牙连接 Flipper Zero 以开始使用。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "打开遥控",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "连接 Flipper 以查看其屏幕。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "重试屏幕",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "播放提示音",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "在“文件”中挂载",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "设备信息",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "高级详情",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "固件",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "构建日期",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD 卡",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "硬件",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "无线电",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "电池",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "固件更新",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "未加载",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "检查固件更新。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "正在准备…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "检查更新",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "安装固件",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "从文件安装",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "高级选项",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "稳定版（推荐）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC（预发布版）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "开发版（不稳定）",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "检查本地固件包",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper 文件",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "刷新",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "上级目录",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "将文件夹同步到本地",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "缓存的文件",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "在 ChromeOS“文件”中挂载",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "当前 Flipper 路径",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "名称",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "类型",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "大小",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "操作",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "设备控制台",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI 终端",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tab 键会发送到设备。按 Shift+Tab 将焦点移出终端。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "复制输出",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "全屏",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "遥控",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "遥控键盘输入",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Flipper 实时屏幕",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "方向控制",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "上",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "左",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "确定",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "右",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "下",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "返回",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "保存屏幕截图",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "解锁 Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "重试串流",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "方向键、Enter 和 Escape 或 Backspace · 长按可触发长按操作",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC 工具",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "破解 MFKey32 nonce",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "从 Flipper 加载",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "恢复密钥",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "未加载 nonce 日志。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "编辑 NFC 转储",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "验证",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "保存到 Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "模拟",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC 转储编辑器",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "脉冲绘图器",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "适应窗口",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "导入 Flipper Sub-GHz RAW 文件以查看其脉冲序列。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "跳转到主要内容",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "主要内容",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "活动",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "设置",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "正在处理",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "关闭",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "清除",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "关闭 FlipperDock 窗口后仍继续尝试重连。浏览器和设备的可用状态可能会影响重连。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "设备连接时挂载首选存储。",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "应用",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "应用列表",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "所有应用",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "已安装",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "搜索应用",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "排序应用",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "新更新",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "新版本",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "旧更新",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "旧版本",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "应用类别",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "未找到应用。",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "更新",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "打开",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "卸载",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "未找到已安装的应用。",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "加载更多",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "删除",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "下载",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "分享",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "运行",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "重命名",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "删除",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "红外遥控器",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "浏览遥控器，或打开自己的 .ir 文件。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "遥控器库",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "返回",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "在 Flipper 官方红外目录中查找遥控器。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "浏览库",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "筛选名称",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "正在加载…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "重试",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "没有匹配的条目。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "你的遥控器",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "选择遥控器库中的遥控器，或打开 .ir 文件以查看其按钮。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "遥控器至少需要一个名称唯一且非空的按钮。",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "保存到 Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "下载 .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "分享",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "编辑转储",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "删除",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": "密钥 A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": "访问位",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": "UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "更新频道",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "版本",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "上传",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "导入日志",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "打开转储",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "打开 .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": "自动重新连接 USB 和蓝牙设备",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": "在后台重新连接",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "在 ChromeOS 上自动挂载存储",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "打开 .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "屏幕画布不可用",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "正在启动屏幕串流…"
+  },
+  "screenConnectionClosed": {
+    "message": "屏幕连接已关闭"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "正在等待第一帧屏幕画面…"
+  },
+  "screenNoFrame": {
+    "message": "未收到屏幕画面。"
+  },
+  "screenFullscreen": {
+    "message": "全屏"
+  },
+  "screenExitFullscreen": {
+    "message": "退出全屏"
+  },
+  "remoteConnectionClosed": {
+    "message": "遥控连接已关闭"
+  },
+  "remoteNoFrame": {
+    "message": "未收到屏幕画面。请重试串流或检查 Flipper 连接。"
+  },
+  "screenScreenshotFailed": {
+    "message": "无法创建屏幕截图"
+  },
+  "screenInvalidFrame": {
+    "message": "屏幕帧无效"
+  },
+  "screenInvalidFrameData": {
+    "message": "屏幕帧数据无效"
+  },
+  "screenInvalidOrientation": {
+    "message": "屏幕方向无效"
+  },
+  "consoleConnectUsb": {
+    "message": "通过 USB 连接 Flipper 以使用控制台。"
+  },
+  "consoleOpening": {
+    "message": "正在等待当前操作完成并打开控制台…"
+  },
+  "consoleConnectionClosed": {
+    "message": "控制台连接已关闭"
+  },
+  "consoleActive": {
+    "message": "CLI 已启动。在离开此页面前，其他 Flipper 操作不可用。"
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "全屏模式下无法退出遥控。"
+  },
+  "screenEscapeUnavailable": {
+    "message": "无法捕获 Escape 键。请使用 Backspace 或“返回”按钮。"
+  },
+  "screenEscapeInstructions": {
+    "message": "长按 Escape 退出全屏；长按 Backspace 可触发“返回”长按操作。"
+  },
+  "screenEscapeFailed": {
+    "message": "捕获 Escape 键失败：$ERROR$。请使用 Backspace 或“返回”按钮。",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "无法进入全屏：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "无法退出全屏：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Flipper 连接主机未响应"
+  },
+  "bridgePermissionRequired": {
+    "message": "此操作需要访问 $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "此浏览器不支持 Web Serial"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome 未保留所选串行端口"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "串行配对已取消或失败：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "此浏览器不支持 Web Bluetooth"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "在选择器中选择 Flipper。保持设备唤醒，并确认 ChromeOS 与 Flipper 上显示的是同一数字代码。"
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS 未提供此设备的 GATT 服务器"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "正在连接。请确认 ChromeOS 和 Flipper 上显示的数字代码。"
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS 无法与 $DEVICE$ 完成安全配对。请保持 Flipper 唤醒，并在 ChromeOS 提示出现时确认数字代码。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "配对完成。正在连接 Flipper RPC 服务。"
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "浏览器设备 API 不可用"
+  },
+  "hostConnectFirst": {
+    "message": "请先连接 Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "连接已取消"
+  },
+  "hostWaitingForFlipper": {
+    "message": "正在等待已授权的 Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "正在等待已授权的 Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "控制台处于活动状态时设备不可用"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "安装固件前，请关闭其他实时屏幕"
+  },
+  "hostUpdateBusy": {
+    "message": "固件更新已在进行中"
+  },
+  "hostConsoleBusy": {
+    "message": "另一个标签页正在使用控制台"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Flipper 蓝牙服务支持 RPC，不支持交互式 CLI。请通过 USB 连接。"
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "等待 RPC 时 Flipper 已断开连接"
+  },
+  "hostStopScreenForConsole": {
+    "message": "打开控制台前，请停止屏幕串流"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper 已断开连接"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "打开控制台时 Flipper 已断开连接"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "无法打开 CLI：$ERROR$；RPC 恢复失败：$RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Flipper 屏幕帧无效"
+  },
+  "hostCliNotActive": {
+    "message": "此标签页中的 CLI 会话未启动"
+  },
+  "hostInvalidCliInput": {
+    "message": "CLI 输入无效"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "关闭控制台以使用 Flipper RPC 功能"
+  },
+  "hostUnknownCommand": {
+    "message": "未知的 Flipper 命令：$METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "固件更新期间无法进行屏幕串流"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "关闭控制台以使用遥控"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Flipper 离屏主机未响应。请重新加载扩展程序并重新打开 FlipperDock。"
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "无法注册扩展程序菜单：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "无法自动挂载 Flipper 存储：$ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "缺少固件活动所有者"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "缺少活动所有者"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "重连配置无效"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "自动重连设置必须为布尔值"
+  },
+  "offscreenConsoleGone": {
+    "message": "控制台标签页已不可用"
+  },
+  "offscreenRemoteGone": {
+    "message": "遥控标签页已不可用"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "没有已授权的 Flipper 蓝牙设备。请先通过“连接”进行蓝牙配对。"
+  },
+  "bluetoothDefaultDevice": {
+    "message": "此 Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS 未能与 $DEVICE$ 建立安全配对。Web Bluetooth 无法输入 Flipper 自身的通行密钥。请打开 ChromeOS 蓝牙设置；如有需要，先忘记此 Flipper，然后从 Flipper 发起配对，在 ChromeOS 设置中确认显示的 PIN，最后在此处重新连接。",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "已配对的设备未提供 Flipper 串行服务。请在 ChromeOS 中删除此配对，然后重新与 Flipper Zero 配对。"
+  },
+  "bluetoothNotConnected": {
+    "message": "蓝牙设备未连接"
+  },
+  "bluetoothWriteFailed": {
+    "message": "蓝牙写入失败"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "没有已授权的 Flipper 串行端口。请使用“连接”授予访问权限。"
+  },
+  "serialOpenFailed": {
+    "message": "无法打开 Flipper 串行端口"
+  },
+  "serialNoStreams": {
+    "message": "串行端口没有可读或可写的数据流"
+  },
+  "serialNotOpen": {
+    "message": "串行端口未打开"
+  },
+  "serialWriteFailed": {
+    "message": "串行写入失败"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "设备活动连接已关闭"
+  },
+  "deviceNoMountableRoot": {
+    "message": "没有可挂载的 Flipper 存储根目录"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper 未返回可用的设备信息"
+  },
+  "deviceSdCard": {
+    "message": "SD 卡"
+  },
+  "deviceInternal": {
+    "message": "内部存储"
+  },
+  "providerMountUnavailable": {
+    "message": "此平台不支持在 ChromeOS“文件”中挂载存储"
+  },
+  "providerConnectBeforeMount": {
+    "message": "挂载存储前请先连接 Flipper"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Flipper 连接已丢失"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper 未确认 start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC 客户端已关闭"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC 客户端已关闭"
+  },
+  "rpcCommandTimeout": {
+    "message": "命令 $ID$ 的 RPC 请求超时",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI 会话已关闭"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "搜索此列表",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

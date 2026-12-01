@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "hu",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Áttekintés"
+  },
+  "navArchive": {
+    "message": "Archívum"
+  },
+  "navFiles": {
+    "message": "Fájlok"
+  },
+  "navConsole": {
+    "message": "Konzol"
+  },
+  "navRemote": {
+    "message": "Távirányító"
+  },
+  "navNfc": {
+    "message": "NFC-eszközök"
+  },
+  "navPulse": {
+    "message": "Impulzusábra"
+  },
+  "navInfrared": {
+    "message": "Infravörös"
+  },
+  "navApps": {
+    "message": "Alkalmazások"
+  },
+  "fileTypeFile": {
+    "message": "fájl"
+  },
+  "fileTypeDirectory": {
+    "message": "mappa"
+  },
+  "fileOpenFolder": {
+    "message": "A(z) $NAME$ mappa megnyitása",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "$NAME$ letöltése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "$NAME$ megosztása",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "$NAME$ futtatása",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "$NAME$ átnevezése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "$NAME$ törlése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "$NUMBER$. gomb neve",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "$NAME$ feljebb helyezése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "$NAME$ lejjebb helyezése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "$NAME$ törlése",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Először csatlakoztass egy Flipper Zero eszközt"
+  },
+  "activityError": {
+    "message": "Hiba: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Csatlakoztatva ehhez: $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey-hiba: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Nem sikerült listázni a tárhely tartalmát"
+  },
+  "filesConfirmDelete": {
+    "message": "Törlöd ezt: $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Új név"
+  },
+  "filesReadFailed": {
+    "message": "Nem sikerült beolvasni: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "$COUNT$ fájl feltöltve",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "$COUNT$ fájl feltöltve",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ fájl szinkronizálva a böngésző tárhelyére",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ fájl szinkronizálva a böngésző tárhelyére",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Nincsenek gyorsítótárazott fájlok."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nTörlöd a böngésző gyorsítótárát?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "A böngésző gyorsítótára törölve"
+  },
+  "filesMountFailed": {
+    "message": "Nem sikerült csatlakoztatni a Flipper tárhelyét"
+  },
+  "filesNoRemoteApp": {
+    "message": "Nincs távirányító-alkalmazás ehhez a kiterjesztéshez: .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "A(z) $FILE$ betöltve ebbe: $APP$. A használathoz nyisd meg a távirányító nézetet.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ nonce-felvétel készen áll.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ nonce-felvétel készen áll.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Nem található érvényes CUID/nonce rekord."
+  },
+  "nfcLogInstructions": {
+    "message": "Olvasd be a Flipper naplóját innen: /ext/nfc/.mfkey32.log, vagy importáld kézzel.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Először tölts be egy nonce-naplót"
+  },
+  "nfcCracking": {
+    "message": "Kulcsok visszafejtése: $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "$COUNT$ kulcs visszafejtve:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "$COUNT$ kulcs visszafejtve:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Egyetlen kulcsot sem sikerült visszafejteni."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "A visszafejtett kulcsok hozzáadva a Flipper felhasználói szótárához"
+  },
+  "nfcDumpValid": {
+    "message": "Az NFC-dump érvényes"
+  },
+  "nfcInvalidFiletype": {
+    "message": "A fájltípusnak 'Flipper NFC device' értékűnek kell lennie.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "A dump nem tartalmaz UID-t."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "A(z) $BLOCK$ érvénytelen hexadecimális adatot tartalmaz.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ mentve",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ minta",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ minta",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ minta · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ minta · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "A firmware-verzió nem hasonlítható össze."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Frissítés érhető el."
+  },
+  "firmwareInstalledNewer": {
+    "message": "A telepített firmware újabb a kiválasztott kiadásnál."
+  },
+  "firmwareUpToDate": {
+    "message": "A firmware naprakész."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Telepítés fájlból"
+  },
+  "firmwareReinstall": {
+    "message": "Firmware újratelepítése"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Várakozás a Flipper újraindulására."
+  },
+  "firmwareConnectToInstall": {
+    "message": "A firmware telepítéséhez csatlakoztass egy Flipper eszközt."
+  },
+  "firmwareChecking": {
+    "message": "Frissítések keresése…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Nem sikerült frissítéseket keresni: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Firmware-frissítések keresése."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Az eszköz célplatformja ismeretlen. Távoli firmware nem választható ki."
+  },
+  "firmwareNoRelease": {
+    "message": "Ebben a csatornában nincs kompatibilis kiadás."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "A firmware ellenőrzése nem sikerült: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Nem sikerült ellenőrizni a firmware-hozzáférési engedélyt: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Válassz egy .tgz firmware-csomagot"
+  },
+  "firmwareInspectFailed": {
+    "message": "Nem sikerült ellenőrizni a firmware-t"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Nem érhető el kompatibilis firmware-fájl"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Leállítod az aktív Flipper-műveletet, és telepíted ezt a firmware-t?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "A Flipper-kapcsolat megváltozott, mielőtt a frissítés elindult volna"
+  },
+  "firmwareStaging": {
+    "message": "Frissítés előkészítése…"
+  },
+  "firmwarePreparing": {
+    "message": "Frissítés előkészítése…"
+  },
+  "firmwareUpdating": {
+    "message": "Firmware frissítése…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Firmware frissítése… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Újraindítás frissítési módba…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "A firmware-frissítés elindult. A FlipperDock újra csatlakozik az újraindítás után."
+  },
+  "firmwareStartedManual": {
+    "message": "A firmware-frissítés elindult. Az újraindítás után csatlakozz újra kézzel."
+  },
+  "firmwareInstallFailed": {
+    "message": "Nem sikerült telepíteni a firmware-t"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "A firmware-kiszolgáló eléréséhez engedély szükséges"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "A firmware-könyvtár válasza: $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "A firmware-archívum ellenőrzőösszege nem egyezik"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "A Flipper célplatformja ismeretlen"
+  },
+  "firmwareNoManifest": {
+    "message": "A firmware-archívum nem tartalmaz frissítési jegyzéket"
+  },
+  "firmwareRejected": {
+    "message": "A Flipper elutasította a frissítést: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "A firmware letöltésének válasza: $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Ez a böngésző nem támogatja a Gzip-archívumokat"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Nem biztonságos elérési út a firmware-archívumban: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "A csatlakozás nem sikerült"
+  },
+  "alertPlayed": {
+    "message": "A figyelmeztető hang lejátszva a Flipperen"
+  },
+  "alertFailed": {
+    "message": "Nem sikerült lejátszani a figyelmeztető hangot"
+  },
+  "detailsDevice": {
+    "message": "Flipper eszköz"
+  },
+  "detailsTransport": {
+    "message": "Kapcsolat típusa"
+  },
+  "detailsSerial": {
+    "message": "soros"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Rádiós rendszer"
+  },
+  "detailsStorage": {
+    "message": "Tárhely"
+  },
+  "detailsPower": {
+    "message": "Tápellátás"
+  },
+  "detailsOther": {
+    "message": "Egyéb"
+  },
+  "detailsProtobufVersion": {
+    "message": "Protobuf-verzió"
+  },
+  "settingsSaveFailed": {
+    "message": "Nem sikerült menteni a beállítást: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Nem sikerült elindítani az automatikus újracsatlakozást: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infravörös"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Küldés"
+  },
+  "archiveSending": {
+    "message": "Küldés…"
+  },
+  "archiveEmulate": {
+    "message": "Emulálás"
+  },
+  "archiveEmulating": {
+    "message": "Emulálás…"
+  },
+  "archiveOpenRemote": {
+    "message": "Távirányító megnyitása"
+  },
+  "archiveRemoteOpen": {
+    "message": "Távirányító megnyitása…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz-jel"
+  },
+  "archiveUid": {
+    "message": "UID: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC-kártya"
+  },
+  "archiveRfidKey": {
+    "message": "RFID-kulcs"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton-kulcs"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ gomb",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ gomb",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ gomb · távirányító-elrendezés",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ gomb · távirányító-elrendezés",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "$NAME$ eltávolítása a kedvencek közül",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "$NAME$ hozzáadása a kedvencekhez",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Összes"
+  },
+  "archiveDeleted": {
+    "message": "Törölve"
+  },
+  "archiveSyncProgress": {
+    "message": "Szinkronizálás: $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Szinkronizálás a Flipperrel…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · offline példány",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Nincs csatlakoztatva"
+  },
+  "archiveSyncTitle": {
+    "message": "Kulcsok szinkronizálása a Flipperrel"
+  },
+  "archiveConnectToSync": {
+    "message": "A szinkronizáláshoz csatlakoztasd a Flipperedet"
+  },
+  "archiveSyncing": {
+    "message": "Szinkronizálás"
+  },
+  "archiveSync": {
+    "message": "Szinkronizálás"
+  },
+  "archiveAllKeys": {
+    "message": "Összes kulcs"
+  },
+  "archiveDeletedKeys": {
+    "message": "Törölt kulcsok"
+  },
+  "archiveDetailsFor": {
+    "message": "$NAME$ adatai",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Kulcs adatai"
+  },
+  "archiveSearchEmpty": {
+    "message": "Nincs a keresésnek megfelelő kulcs"
+  },
+  "archiveEmpty": {
+    "message": "Az archívum üres"
+  },
+  "archiveConnect": {
+    "message": "Flipper csatlakoztatása"
+  },
+  "archiveNoFavorites": {
+    "message": "Még nincsenek kedvencek"
+  },
+  "archiveNothingDeleted": {
+    "message": "Nincs törölt elem"
+  },
+  "archiveNoKeys": {
+    "message": "Itt még nincsenek kulcsok"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Próbálj másik nevet, protokollt vagy megjegyzést."
+  },
+  "archiveEmptyHint": {
+    "message": "Szinkronizálj, hogy áthozd a Flipperen mentett kulcsokat."
+  },
+  "archiveConnectHint": {
+    "message": "Csatlakoztasd az eszközt a mentett kulcsok letöltéséhez. Ezek offline megtekintéshez a böngészőben maradnak."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Koppints egy kulcs csillagára, hogy kitűzd ide."
+  },
+  "archiveNoKeysHint": {
+    "message": "A Flipperre mentett kulcsok szinkronizálás után jelennek meg itt."
+  },
+  "archiveDeviceBusy": {
+    "message": "A Flipper egy másik archívumművelettel foglalt"
+  },
+  "archiveNeverSynced": {
+    "message": "Még nem volt szinkronizálva"
+  },
+  "archiveSyncedNow": {
+    "message": "Szinkronizálva épp most"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Szinkronizálva $COUNT$ perce",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Szinkronizálva $COUNT$ órája",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Szinkronizálva $COUNT$ napja",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "A(z) $NAME$ gomb nincs beállítva ezen a távirányítón",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "A megosztás nem érhető el ebben a böngészőben. A kulcsot ehelyett letöltöttük."
+  },
+  "archiveShareCancelled": {
+    "message": "A megosztás megszakadt, vagy nem volt elérhető megosztási cél."
+  },
+  "archiveShareFailed": {
+    "message": "Nem sikerült megosztani: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "A kulcs letöltve."
+  },
+  "archiveDownloadFailed": {
+    "message": "Nem sikerült letölteni: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Eltávolítás a kedvencek közül"
+  },
+  "archiveAddFavorite": {
+    "message": "Hozzáadás a kedvencekhez"
+  },
+  "archiveRestoreKey": {
+    "message": "Kulcs visszaállítása"
+  },
+  "archiveChangesSaved": {
+    "message": "A módosítások itt mentődnek, és a következő szinkronizáláskor feltöltődnek."
+  },
+  "archiveConnectToSend": {
+    "message": "A kulcs küldéséhez csatlakoztasd a Flipperedet."
+  },
+  "archiveConnectToEmulate": {
+    "message": "A kulcs emulálásához csatlakoztasd a Flipperedet."
+  },
+  "archiveConnectedClose": {
+    "message": "Csatlakoztatva · Bezárás"
+  },
+  "archiveStarting": {
+    "message": "Indítás…"
+  },
+  "archiveStopping": {
+    "message": "Leállítás…"
+  },
+  "archiveFlipperBusy": {
+    "message": "A Flipper foglalt"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Ez a frekvencia nem engedélyezett"
+  },
+  "archiveActionFailed": {
+    "message": "A művelet nem hajtható végre"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Másik alkalmazás fut a Flipperen. Zárd be, majd próbáld újra."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Ez a frekvencia nem használható a Flippered régiójában."
+  },
+  "archiveInvalidPath": {
+    "message": "Ez nem archívum-útvonal: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "A kulcs nem található"
+  },
+  "archiveNameEmpty": {
+    "message": "A név nem lehet üres"
+  },
+  "archiveNameExists": {
+    "message": "Már létezik „$NAME$” nevű kulcs",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Nem olvasható infravörös fájl"
+  },
+  "infraredEditHint": {
+    "message": "Nevezd át, távolítsd el vagy rendezd át a gombokat."
+  },
+  "nfcBlockLengthOne": {
+    "message": "A(z) $BLOCK$ blokkban pontosan $COUNT$ hexadecimális bájtnak kell lennie (például: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "A(z) $BLOCK$ blokkban pontosan $COUNT$ hexadecimális bájtnak kell lennie (például: $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "A(z) $NAME$ dump szerkesztése",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blokkok"
+  },
+  "nfcRaw": {
+    "message": "nyers"
+  },
+  "nfcSector": {
+    "message": "$NUMBER$. szektor",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "$NUMBER$. blokk",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Gomb"
+  },
+  "infraredShutter": {
+    "message": "Redőny"
+  },
+  "directionUp": {
+    "message": "Fel"
+  },
+  "directionDown": {
+    "message": "Le"
+  },
+  "directionLeft": {
+    "message": "Balra"
+  },
+  "directionRight": {
+    "message": "Jobbra"
+  },
+  "infraredVolumeUp": {
+    "message": "hangerő növelése"
+  },
+  "infraredVolumeDown": {
+    "message": "hangerő csökkentése"
+  },
+  "infraredChannelUp": {
+    "message": "csatorna fel"
+  },
+  "infraredChannelDown": {
+    "message": "csatorna le"
+  },
+  "infraredVolumeShort": {
+    "message": "Hangerő"
+  },
+  "infraredChannelShort": {
+    "message": "Csat."
+  },
+  "infraredPage": {
+    "message": "$NUMBER$. oldal",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Kategóriák"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Hiányzik az infravörös katalógus szintje"
+  },
+  "infraredDiscardChanges": {
+    "message": "Elveted a távirányító nem mentett módosításait?"
+  },
+  "infraredBusy": {
+    "message": "Már folyamatban van egy másik infravörös művelet"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ gomb · Nem mentett módosítások",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ gomb · Nem mentett módosítások",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Szerkesztés befejezése"
+  },
+  "infraredEditingHint": {
+    "message": "Nevezd át, távolítsd el vagy helyezd át a gombokat. A módosítások mentésig helyben maradnak."
+  },
+  "infraredSendHint": {
+    "message": "Válassz egy gombot, hogy a Flipper elküldje a jelet."
+  },
+  "infraredConnectHint": {
+    "message": "Csatlakoztass egy Flipper eszközt a jelek küldéséhez vagy a távirányító mentéséhez."
+  },
+  "infraredConnectFirst": {
+    "message": "Először csatlakoztass egy Flipper eszközt"
+  },
+  "infraredSent": {
+    "message": "Elküldve: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Lecseréled ezt: $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Mentve a Flipperre."
+  },
+  "infraredDownloadStarted": {
+    "message": "A letöltés elindult."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Nem támogatott Flipper infravörös fájl"
+  },
+  "infraredNoButtons": {
+    "message": "Ez az infravörös fájl nem tartalmaz gombokat"
+  },
+  "infraredInvalidButton": {
+    "message": "Ez az infravörös fájl érvénytelen gombot tartalmaz"
+  },
+  "pulseNoRawData": {
+    "message": "A fájlban nem találhatók RAW_Data minták",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "A vászon nem támogatott"
+  },
+  "infraredCatalogStatus": {
+    "message": "Az infravörös katalógus válasza: $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Érvénytelen infravörös katalógusválasz"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Érvénytelen infravörös katalóguslista"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Érvénytelen infravörös katalógusbejegyzés"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Érvénytelen infravörös távirányító-tartalom"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Nem állapítható meg a Flipper RPC-verziója"
+  },
+  "infraredTemporaryExists": {
+    "message": "Az ideiglenes infravörös fájl már létezik"
+  },
+  "infraredCloseFailed": {
+    "message": "Nem sikerült bezárni az Infravörös alkalmazást: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Nem sikerült eltávolítani ezt: $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protokoll"
+  },
+  "fieldFrequency": {
+    "message": "Frekvencia"
+  },
+  "fieldPreset": {
+    "message": "Előbeállítás"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Kulcs"
+  },
+  "fieldDuration": {
+    "message": "Időtartam"
+  },
+  "fieldKeyType": {
+    "message": "Kulcstípus"
+  },
+  "fieldData": {
+    "message": "Adat"
+  },
+  "fieldDeviceType": {
+    "message": "Eszköztípus"
+  },
+  "fieldMifareClassicType": {
+    "message": "Mifare Classic-típus"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Gombok"
+  },
+  "fieldProtocols": {
+    "message": "Protokollok"
+  },
+  "deviceUnknown": {
+    "message": "Ismeretlen"
+  },
+  "deviceUnavailable": {
+    "message": "Nem érhető el"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ használatban / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "$TRANSPORT$ kapcsolaton keresztül csatlakozik.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Érvénytelen MFKey nonce-adat"
+  },
+  "mfkeyNoKey": {
+    "message": "Egy kulcsot sem sikerült visszafejteni"
+  },
+  "mfkeyTimeout": {
+    "message": "Az mfkey32 időtúllépés miatt leállt"
+  },
+  "appsLoadCatalog": {
+    "message": "Katalógus betöltése"
+  },
+  "appsRefresh": {
+    "message": "Frissítés"
+  },
+  "appsUpdate": {
+    "message": "Frissítés"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Nem sikerült ellenőrizni a katalógus hozzáférési engedélyét: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "A frissítések ellenőrzése nem érhető el: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Telepített alkalmazások betöltése…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Telepített alkalmazások betöltése… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Nem sikerült beolvasni a telepített alkalmazásokat: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Az eszközkapcsolat megváltozott"
+  },
+  "appsInstalling": {
+    "message": "$NAME$ telepítése",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "$NAME$ telepítése befejeződött",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "$NAME$ telepítése befejeződött. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "$NAME$ telepítése nem sikerült: $ERROR$. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "$NAME$ frissítése",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "$NAME$ frissítése befejeződött",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "$NAME$ frissítése befejeződött. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "$NAME$ frissítése nem sikerült: $ERROR$. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "$NAME$ eltávolítása",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ eltávolítása befejeződött",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ eltávolítása befejeződött. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "$NAME$ eltávolítása nem sikerült: $ERROR$. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "A lista frissítéséhez töltsd be újra a telepített alkalmazásokat."
+  },
+  "appsMayHaveChanged": {
+    "message": "A telepített alkalmazások listája megváltozhatott. Frissítsd a listát."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Az alkalmazáskategória nem érhető el"
+  },
+  "appsUpdatingProgress": {
+    "message": "Frissítés: $CURRENT$/$TOTAL$ – $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "$TOTAL$ alkalmazásból $UPDATED$ frissítve.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "$TOTAL$ alkalmazásból $UPDATED$ frissítve.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "$TOTAL$ alkalmazásból $UPDATED$ frissítve. Sikertelen: $FAILURES$. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "$TOTAL$ alkalmazásból $UPDATED$ frissítve. Sikertelen: $FAILURES$. A lista frissítéséhez töltsd be újra a telepített alkalmazásokat.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Ismeretlen kategória"
+  },
+  "appsLoadingCatalog": {
+    "message": "Katalógus betöltése…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Az alkalmazások böngészéséhez töltsd be a hivatalos katalógust."
+  },
+  "appsConnectToView": {
+    "message": "A telepített alkalmazások megtekintéséhez csatlakoztass egy Flipper Zero eszközt."
+  },
+  "appsLoadForUpdates": {
+    "message": "A frissítések ellenőrzéséhez töltsd be a katalógust."
+  },
+  "appsConfirmUninstall": {
+    "message": "Eltávolítod a(z) $NAME$ alkalmazást? Az alkalmazás adatai megmaradnak.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Nem sikerült megnyitni ezt: $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Érvénytelen alkalmazáskatalógus-válasz"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Hiányos alkalmazáskatalógus-válasz"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Váratlan katalóguseszköz-eredet"
+  },
+  "catalogRequestFailed": {
+    "message": "Az alkalmazáskatalógus kérése sikertelen ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Érvénytelen alkalmazáskatalógus-lista"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Az eszköz firmware-célplatformja/API-ja nem érhető el; a frissítések nem ellenőrizhetők"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Érvénytelen telepítési jegyzékútvonal"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Több jegyzék is hivatkozik erre: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Még $COUNT$ alkalmazás hátravan: megváltozott az eszközkapcsolat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Még $COUNT$ alkalmazás hátravan: megváltozott az eszközkapcsolat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Érvénytelen alkalmazásfájlnév"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Érvénytelen jegyzékérték"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "A csatlakoztatott eszközből hiányzik a célplatform/API metaadata"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Érvénytelen telepítési útvonal"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Az alkalmazás buildelése sikertelen ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Az alkalmazás buildje nem érvényes FAP-bináris"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Az alkalmazás ikonjának lekérése sikertelen ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "A telepítés felülírná ezt: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Nem sikerült visszaállítani ezt: $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Nem sikerült törölni ezt: $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; a helyreállítás nem sikerült: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Az alkalmazás települt, de nem sikerült törölni a biztonsági másolatot: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Érvénytelen telepítettalkalmazás-útvonal"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Az alkalmazás eltávolítva, de a jegyzékét nem sikerült eltávolítani: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Megnyitás"
+  },
+  "appsInstall": {
+    "message": "Telepítés"
+  },
+  "appsAll": {
+    "message": "Összes alkalmazás"
+  },
+  "appsUpdateAll": {
+    "message": "Összes frissítése ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Verzió: $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Ismeretlen verzió"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Frissítések nem érhetők el",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock a Flipper Zero eszközhöz"
+  },
+  "extensionDescription": {
+    "message": "Kezeld, fedezd fel, frissítsd és irányítsd Flipper Zero eszközödet a Chrome-ból és a ChromeOS-ből."
+  },
+  "actionTitle": {
+    "message": "FlipperDock megnyitása"
+  },
+  "menuOpenRemote": {
+    "message": "Távirányító megnyitása ablakban"
+  },
+  "menuOpenConsole": {
+    "message": "Konzol megnyitása ablakban"
+  },
+  "menuMountStorage": {
+    "message": "Flipper tárhelyének csatlakoztatása a Fájlok alkalmazásban"
+  },
+  "menuWindowNotCreated": {
+    "message": "A Chrome nem hozta létre az ablakot"
+  },
+  "menuConnectBeforeMount": {
+    "message": "A tárhely csatlakoztatása előtt csatlakoztass egy Flipper eszközt a FlipperDockban"
+  },
+  "menuMounted": {
+    "message": "A(z) $STORAGE$ csatlakoztatva a ChromeOS Fájlok alkalmazásában",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Nem sikerült csatlakoztatni a tárhelyet: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Nem sikerült megnyitni az ablakot: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Csatlakozás"
+  },
+  "disconnect": {
+    "message": "Leválasztás"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "connecting": {
+    "message": "Csatlakozás…"
+  },
+  "disconnected": {
+    "message": "Leválasztva"
+  },
+  "connectionStatusUnavailable": {
+    "message": "A kapcsolat állapota nem érhető el"
+  },
+  "connectionStatusFailed": {
+    "message": "Nem sikerült lekérni a kapcsolat állapotát: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Kapcsolat típusa"
+  },
+  "chooseDevice": {
+    "message": "Eszköz kiválasztása"
+  },
+  "remoteControlTitle": {
+    "message": "Távirányító"
+  },
+  "deviceConsoleTitle": {
+    "message": "Eszközkonzol"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Archívum",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Kulcsok keresése",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Kulcsok, megjegyzések és protokollok keresése",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Kulcskategóriák",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Kulcsok",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Kedvencek",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Szűrők törlése",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Szinkronizálás most",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Távirányító-oldalak",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Megjegyzéssel rendelkezik",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Még nincs szinkronizálva",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Részletek bezárása",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Kulcs neve",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Kulcs átnevezése",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Ez a kulcs törölve van. A következő szinkronizáláskor eltávolítjuk a Flipperedről.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Tartsd a Flipper eszközt az olvasó közelébe. Ha végeztél, koppints a Leállítás gombra.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Távirányító",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Megnyitás a Flipperen…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "A távirányító használatához csatlakoztasd a Flipperedet.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Részletek",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Másolás",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Megjegyzés",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Írj megjegyzést. Ez a böngészőben marad.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Mégse",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Kulcs törlése",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Letöltés helyette",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Rögzített adatok",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Bezárás",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Dump szerkesztése",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Szerkesztő bezárása",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Nyers dump",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Koppints egy blokkra a szerkesztéséhez",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Visszaállítás",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Mégse",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Módosítások mentése",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Mégse",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Mentés",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Gombok szerkesztése",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "A távirányítónak legalább egy egyedi, nem üres nevű gombbal kell rendelkeznie.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Chrome-kiegészítő",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "A kezdéshez csatlakoztass egy Flipper Zero eszközt USB-n vagy Bluetoothon keresztül.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Távirányító megnyitása",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Csatlakoztass egy Flipper eszközt a képernyője megtekintéséhez.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Képernyő újrapróbálása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Figyelmeztető hang lejátszása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Csatlakoztatás a Fájlok alkalmazásban",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Eszközadatok",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Speciális adatok",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Build dátuma",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD-kártya",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardver",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Rádió",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Akkumulátor",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Firmware-frissítés",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Nincs betöltve",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Firmware-frissítések keresése.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Előkészítés…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Frissítések keresése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Firmware telepítése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Telepítés fájlból",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Speciális beállítások",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabil (ajánlott)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (kiadás előtti verzió)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Fejlesztői (instabil)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Helyi csomag ellenőrzése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper-fájlok",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Frissítés",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Szülőmappa",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Mappa szinkronizálása helyben",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Gyorsítótárazott fájlok",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Csatlakoztatás a ChromeOS Fájlok alkalmazásában",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Aktuális Flipper-útvonal",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Név",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Típus",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Méret",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Műveletek",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Eszközkonzol",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Flipper CLI-terminál",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "A Tab billentyűt az eszköz kapja meg. A terminál fókuszának elhagyásához nyomd meg a Shift+Tab billentyűkombinációt.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Kimenet másolása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Teljes képernyő",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Távirányító",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Távirányító billentyűzetes vezérlése",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Flipper élő képernyője",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Iránygombok",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Fel",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Balra",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Jobbra",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Le",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Vissza",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Képernyőkép mentése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Flipper feloldása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Adatfolyam újrapróbálása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Nyílbillentyűk, Enter és Escape vagy Backspace · Tartsd lenyomva a hosszú gombnyomáshoz",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC-eszközök",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "MFKey32 nonce-ok visszafejtése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Betöltés a Flipperről",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Kulcsok visszafejtése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Nincs betöltve nonce-napló.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "NFC-dump szerkesztése",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Ellenőrzés",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Mentés a Flipperre",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emulálás",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "NFC-dump szerkesztő",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Impulzusábra",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Igazítás",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Importálj egy Flipper Sub-GHz RAW-fájlt az impulzussorozat megtekintéséhez.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Ugrás a fő tartalomra",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Elsődleges",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Tevékenység",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Beállítások",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Folyamatban",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Bezárás",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Törlés",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Próbálkozz tovább akkor is, ha a FlipperDock ablakai be vannak zárva. A böngésző és az eszköz elérhetősége korlátozhatja az újracsatlakozást.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Eszköz csatlakozásakor csatlakoztasd az előnyben részesített tárhelyet.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Alkalmazások",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Alkalmazáslisták",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Összes alkalmazás",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Telepítve",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Alkalmazások keresése",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Alkalmazások rendezése",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Új frissítések",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Új kiadások",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Korábbi frissítések",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Korábbi kiadások",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Alkalmazáskategóriák",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Nem található alkalmazás.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Frissítés",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Megnyitás",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Eltávolítás",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Nem található telepített alkalmazás.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Továbbiak betöltése",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Törlés",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Letöltés",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Megosztás",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Futtatás",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Átnevezés",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Törlés",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infravörös távirányítók",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Böngéssz a távirányítók között, vagy nyisd meg a saját .ir fájlodat.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Távirányító-könyvtár",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Vissza",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Keress távirányítót a hivatalos Flipper infravörös katalógusában.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Könyvtár böngészése",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Nevek szűrése",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Betöltés…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Újrapróbálás",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Nincs egyező bejegyzés.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Saját távirányító",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Válassz távirányítót a könyvtárból, vagy nyiss meg egy .ir fájlt a gombok megjelenítéséhez.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "A távirányítónak legalább egy egyedi, nem üres nevű gombbal kell rendelkeznie.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Mentés a Flipperre",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": ".ir letöltése",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Megosztás",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Dump szerkesztése",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Törlés",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " A és B kulcs",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Hozzáférési bitek",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Frissítési csatorna",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Kiadás",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Feltöltés",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Napló importálása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Dump megnyitása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": ".sub megnyitása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " USB- és Bluetooth-eszközök automatikus újracsatlakoztatása",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Újracsatlakozás a háttérben",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Tárhely automatikus csatlakoztatása ChromeOS rendszeren",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": ".ir megnyitása",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "A képernyő megjelenítővászna nem érhető el",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Képernyő-adatfolyam indítása…"
+  },
+  "screenConnectionClosed": {
+    "message": "A képernyő kapcsolata megszakadt"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Várakozás az első képkockára…"
+  },
+  "screenNoFrame": {
+    "message": "Nem érkezett képkocka."
+  },
+  "screenFullscreen": {
+    "message": "Teljes képernyő"
+  },
+  "screenExitFullscreen": {
+    "message": "Kilépés a teljes képernyős módból"
+  },
+  "remoteConnectionClosed": {
+    "message": "A távirányító kapcsolata megszakadt"
+  },
+  "remoteNoFrame": {
+    "message": "Nem érkezett képkocka. Próbáld újra az adatfolyamot, vagy ellenőrizd a Flipper kapcsolatát."
+  },
+  "screenScreenshotFailed": {
+    "message": "Nem sikerült képernyőképet készíteni"
+  },
+  "screenInvalidFrame": {
+    "message": "Érvénytelen képkocka"
+  },
+  "screenInvalidFrameData": {
+    "message": "Érvénytelen képkockaadat"
+  },
+  "screenInvalidOrientation": {
+    "message": "Érvénytelen képernyőtájolás"
+  },
+  "consoleConnectUsb": {
+    "message": "A konzol használatához csatlakoztass egy Flipper eszközt USB-n keresztül."
+  },
+  "consoleOpening": {
+    "message": "Várakozás az aktív műveletek befejezésére, majd a konzol megnyitása…"
+  },
+  "consoleConnectionClosed": {
+    "message": "A konzol kapcsolata megszakadt"
+  },
+  "consoleActive": {
+    "message": "A CLI aktív. Az oldal elhagyásáig más Flipper-műveletek nem érhetők el."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "A távirányító nem zárható be, amíg a teljes képernyős mód aktív."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Az Escape billentyű érzékelése nem érhető el. Használd a Backspace billentyűt vagy a Vissza gombot."
+  },
+  "screenEscapeInstructions": {
+    "message": "Tartsd lenyomva az Escape billentyűt a teljes képernyős módból való kilépéshez; a Vissza gomb hosszú megnyomásához használd a Backspace billentyűt."
+  },
+  "screenEscapeFailed": {
+    "message": "Az Escape billentyű érzékelése nem sikerült: $ERROR$. Használd a Backspace billentyűt vagy a Vissza gombot.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Nem sikerült teljes képernyős módba lépni: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Nem sikerült kilépni a teljes képernyős módból: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "A Flipper-kapcsolat gazdagépe nem válaszolt"
+  },
+  "bridgePermissionRequired": {
+    "message": "A művelethez hozzáférés szükséges ehhez: $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Ebben a böngészőben nem érhető el a Web Serial API"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "A Chrome nem őrizte meg a kiválasztott soros portot"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "A soros port párosítása megszakadt vagy nem sikerült: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Ebben a böngészőben nem érhető el a Web Bluetooth API"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Válaszd ki a Flipper eszközt a listából. Tartsd ébren, és erősítsd meg ugyanazt a számkódot a ChromeOS-en és a Flipperen."
+  },
+  "bridgeNoGatt": {
+    "message": "A ChromeOS nem tett elérhetővé GATT-kiszolgálót ehhez az eszközhöz"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Csatlakozás. Erősítsd meg a ChromeOS-en és a Flipperen megjelenő számkódot."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "a Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "A ChromeOS nem tudta befejezni a biztonságos párosítást ezzel: $DEVICE$. Tartsd ébren a Flipper eszközt, és erősítsd meg a számkódot a ChromeOS-üzenet megjelenésekor.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Párosítás kész. Csatlakozás a Flipper RPC-szolgáltatásához."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "A böngésző eszközkezelő API-jai nem érhetők el"
+  },
+  "hostConnectFirst": {
+    "message": "Először csatlakoztass egy Flipper eszközt"
+  },
+  "hostConnectionCancelled": {
+    "message": "A csatlakozás megszakítva"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Várakozás egy engedélyezett Flipper eszközre…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Várakozás egy engedélyezett Flipper eszközre… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Az eszköz nem érhető el, amíg a konzol aktív"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "A firmware telepítése előtt zárd be a többi élő képernyőt"
+  },
+  "hostUpdateBusy": {
+    "message": "Már folyamatban van egy firmware-frissítés"
+  },
+  "hostConsoleBusy": {
+    "message": "A konzolt már használja egy másik lap"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "A Flipper Bluetooth-szolgáltatása az RPC-t támogatja, az interaktív CLI-t nem. Csatlakozz USB-n keresztül."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "A Flipper leválasztódott RPC-re várakozás közben"
+  },
+  "hostStopScreenForConsole": {
+    "message": "A konzol megnyitása előtt állítsd le a képernyő-adatfolyamot"
+  },
+  "hostFlipperDisconnected": {
+    "message": "A Flipper leválasztódott"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "A Flipper leválasztódott a konzol megnyitása közben"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Nem sikerült megnyitni a CLI-t: $ERROR$; az RPC helyreállítása nem sikerült: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Érvénytelen Flipper-képkocka"
+  },
+  "hostCliNotActive": {
+    "message": "Ebben a lapon nem aktív CLI-munkamenet"
+  },
+  "hostInvalidCliInput": {
+    "message": "Érvénytelen CLI-bemenet"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "A Flipper RPC-funkcióinak használatához zárd be a konzolt"
+  },
+  "hostUnknownCommand": {
+    "message": "Ismeretlen Flipper-parancs: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Firmware-frissítés közben nem érhető el a képernyő-adatfolyam"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "A távirányító használatához zárd be a konzolt"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "A Flipper háttérfolyamata nem válaszolt. Töltsd újra a bővítményt, majd nyisd meg újra a FlipperDockot."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Nem sikerült regisztrálni a bővítmény menüjét: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Nem sikerült automatikusan csatlakoztatni a Flipper tárhelyét: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Hiányzik a firmware-művelet tulajdonosa"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Hiányzik a művelet tulajdonosa"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Érvénytelen újracsatlakozási konfiguráció"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Az automatikus újracsatlakozás beállításának logikai értéknek kell lennie"
+  },
+  "offscreenConsoleGone": {
+    "message": "A konzollap már nem érhető el"
+  },
+  "offscreenRemoteGone": {
+    "message": "A távirányító lapja már nem érhető el"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Nincs engedélyezett Flipper Bluetooth-eszköz. Először a Csatlakozás menüben párosíts Bluetooth-eszközt."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "ez a Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "A ChromeOS nem hozott létre biztonságos párosítást ezzel: $DEVICE$. A Web Bluetooth nem tudja megadni a Flipper jelkódját. Nyisd meg a ChromeOS Bluetooth-beállításait, szükség esetén felejtesd el ezt a Flipper eszközt, indítsd el a párosítást a Flipperen, erősítsd meg a megjelenő PIN-kódot a ChromeOS beállításaiban, majd csatlakozz újra itt.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "A párosított eszköz nem biztosít Flipper soros szolgáltatást. Távolítsd el a párosítást a ChromeOS-en, majd párosíts újra egy Flipper Zero eszközzel."
+  },
+  "bluetoothNotConnected": {
+    "message": "A Bluetooth-eszköz nincs csatlakoztatva"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Nem sikerült adatot küldeni Bluetoothon keresztül"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Nincs engedélyezett Flipper soros port. A hozzáférés engedélyezéséhez válaszd a Csatlakozás lehetőséget."
+  },
+  "serialOpenFailed": {
+    "message": "Nem sikerült megnyitni a Flipper soros portját"
+  },
+  "serialNoStreams": {
+    "message": "A soros porton nincs olvasható vagy írható adatfolyam"
+  },
+  "serialNotOpen": {
+    "message": "A soros port nincs megnyitva"
+  },
+  "serialWriteFailed": {
+    "message": "Nem sikerült adatot írni a soros portra"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Az eszközművelet kapcsolata megszakadt"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Nem érhető el csatlakoztatható Flipper tárhely-gyökérmappa"
+  },
+  "deviceInvalidInfo": {
+    "message": "A Flipper nem adott használható eszközadatokat"
+  },
+  "deviceSdCard": {
+    "message": "SD-kártya"
+  },
+  "deviceInternal": {
+    "message": "Belső tárhely"
+  },
+  "providerMountUnavailable": {
+    "message": "Ezen a platformon nem érhető el a csatlakoztatás a ChromeOS Fájlok alkalmazásában"
+  },
+  "providerConnectBeforeMount": {
+    "message": "A tárhely csatlakoztatása előtt csatlakoztass egy Flipper eszközt"
+  },
+  "providerMountName": {
+    "message": "Flipper: $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "A Flipper-kapcsolat megszakadt"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "A Flipper nem nyugtázta a start_rpc_session indítását",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Az RPC-kliens bezárult"
+  },
+  "rpcClientIsClosed": {
+    "message": "Az RPC-kliens be van zárva"
+  },
+  "rpcCommandTimeout": {
+    "message": "RPC-időtúllépés ennél a parancsnál: $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "A CLI-munkamenet bezárult"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Lista keresése",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "bg",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Общ преглед"
+  },
+  "navArchive": {
+    "message": "Архив"
+  },
+  "navFiles": {
+    "message": "Файлове"
+  },
+  "navConsole": {
+    "message": "Конзола"
+  },
+  "navRemote": {
+    "message": "Дистанционно управление"
+  },
+  "navNfc": {
+    "message": "NFC инструменти"
+  },
+  "navPulse": {
+    "message": "Графика на импулсите"
+  },
+  "navInfrared": {
+    "message": "Инфрачервено"
+  },
+  "navApps": {
+    "message": "Приложения"
+  },
+  "fileTypeFile": {
+    "message": "файл"
+  },
+  "fileTypeDirectory": {
+    "message": "папка"
+  },
+  "fileOpenFolder": {
+    "message": "Отваряне на папката $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Изтегляне на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Споделяне на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Стартиране на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Преименуване на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Изтриване на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Име на бутон $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Преместване на $NAME$ нагоре",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Преместване на $NAME$ надолу",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Изтриване на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Първо свържете Flipper Zero"
+  },
+  "activityError": {
+    "message": "Грешка: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Свързано с $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Не може да се покаже съдържанието на хранилището"
+  },
+  "filesConfirmDelete": {
+    "message": "Да се изтрие ли $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Ново име"
+  },
+  "filesReadFailed": {
+    "message": "Не може да се прочете $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Качен е $COUNT$ файл",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Качени са $COUNT$ файла",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "Синхронизиран е $COUNT$ файл с хранилището на браузъра",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Синхронизирани са $COUNT$ файла с хранилището на браузъра",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Няма кеширани файлове."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nДа се изчисти ли кешът на браузъра?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Кешът на браузъра е изчистен"
+  },
+  "filesMountFailed": {
+    "message": "Не може да се монтира хранилището на Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Няма налично приложение за дистанционно управление на .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ е зареден в $APP$. Използвайте изгледа за дистанционно управление, за да го управлявате.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "Готов е $COUNT$ запис на nonce.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "Готови са $COUNT$ записа на nonce.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Не са намерени валидни записи за cuid/nonce."
+  },
+  "nfcLogInstructions": {
+    "message": "Прочетете журнала на Flipper от /ext/nfc/.mfkey32.log или го импортирайте ръчно.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Първо заредете журнал с nonce"
+  },
+  "nfcCracking": {
+    "message": "Разбиване $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Възстановен е $COUNT$ ключ:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Възстановени са $COUNT$ ключа:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Не бяха възстановени ключове."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Възстановените ключове са добавени в потребителския речник на Flipper."
+  },
+  "nfcDumpValid": {
+    "message": "NFC дампът е валиден"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Типът на файла трябва да е „Flipper NFC device“.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "В дампа липсва UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ съдържа невалидна шестнадесетична стойност.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "$NAME$ е запазен",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ проба",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ проби",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ проба · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ проби · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Версията на фърмуера не може да бъде сравнена."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Налична е актуализация."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Инсталираният фърмуер е по-нов от избраното издание."
+  },
+  "firmwareUpToDate": {
+    "message": "Фърмуерът ви е актуален."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Инсталиране от файл"
+  },
+  "firmwareReinstall": {
+    "message": "Преинсталиране на фърмуера"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Изчакване на рестартирането на Flipper."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Свържете Flipper, за да инсталирате фърмуера."
+  },
+  "firmwareChecking": {
+    "message": "Проверка за актуализации…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Не може да се провери за актуализации: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Проверете за актуализации на фърмуера."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Целевото устройство е неизвестно. Не може да се избере отдалечен фърмуер."
+  },
+  "firmwareNoRelease": {
+    "message": "В този канал няма съвместимо издание."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Проверката на фърмуера е неуспешна: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Не може да се провери разрешението за фърмуера: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Изберете пакет с фърмуер .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Не може да се провери фърмуерът"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Няма наличен съвместим файл с фърмуер"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Да се спре ли активният процес на Flipper и да се инсталира този фърмуер?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Връзката с Flipper се промени преди началото на актуализацията"
+  },
+  "firmwareStaging": {
+    "message": "Подготовка на актуализацията…"
+  },
+  "firmwarePreparing": {
+    "message": "Подготовка на актуализацията…"
+  },
+  "firmwareUpdating": {
+    "message": "Актуализиране на фърмуера…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Актуализиране на фърмуера… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Рестартиране в режим за актуализация…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Актуализацията на фърмуера започна. FlipperDock ще се свърже отново след рестартирането."
+  },
+  "firmwareStartedManual": {
+    "message": "Актуализацията на фърмуера започна. Свържете се ръчно отново след рестартирането."
+  },
+  "firmwareInstallFailed": {
+    "message": "Не може да се инсталира фърмуерът"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Необходимо е разрешение за достъп до сървъра за фърмуер"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Директорията с фърмуера върна статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Контролната сума на архива с фърмуер не съвпада"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Целта на Flipper е неизвестна"
+  },
+  "firmwareNoManifest": {
+    "message": "В архива с фърмуер няма манифест за актуализация"
+  },
+  "firmwareRejected": {
+    "message": "Flipper отхвърли актуализацията: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Изтеглянето на фърмуера върна статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Този браузър не поддържа Gzip архиви"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Небезопасен път в архива с фърмуер: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Връзката е неуспешна"
+  },
+  "alertPlayed": {
+    "message": "Сигналът прозвуча на Flipper"
+  },
+  "alertFailed": {
+    "message": "Сигналът не може да бъде възпроизведен"
+  },
+  "detailsDevice": {
+    "message": "Устройство Flipper"
+  },
+  "detailsTransport": {
+    "message": "Връзка"
+  },
+  "detailsSerial": {
+    "message": "сериен порт"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Радио стек"
+  },
+  "detailsStorage": {
+    "message": "Хранилище"
+  },
+  "detailsPower": {
+    "message": "Захранване"
+  },
+  "detailsOther": {
+    "message": "Друго"
+  },
+  "detailsProtobufVersion": {
+    "message": "Версия на Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Настройката не може да бъде запазена: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Автоматичното повторно свързване не може да бъде инициализирано: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Инфрачервено"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Изпращане"
+  },
+  "archiveSending": {
+    "message": "Изпращане…"
+  },
+  "archiveEmulate": {
+    "message": "Емулиране"
+  },
+  "archiveEmulating": {
+    "message": "Емулиране…"
+  },
+  "archiveOpenRemote": {
+    "message": "Отваряне на дистанционното"
+  },
+  "archiveRemoteOpen": {
+    "message": "Дистанционното е отворено…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Sub-GHz сигнал"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "NFC карта"
+  },
+  "archiveRfidKey": {
+    "message": "RFID ключ"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButton ключ"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ бутон",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ бутона",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ бутон · подредба на дистанционното",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ бутона · подредба на дистанционното",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Премахване на $NAME$ от предпочитаните",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Добавяне на $NAME$ към предпочитаните",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Всички"
+  },
+  "archiveDeleted": {
+    "message": "Изтрити"
+  },
+  "archiveSyncProgress": {
+    "message": "Синхронизиране: $CURRENT$ от $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Синхронизиране с Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · офлайн копие",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Няма връзка"
+  },
+  "archiveSyncTitle": {
+    "message": "Синхронизиране на ключовете с Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Свържете Flipper, за да синхронизирате"
+  },
+  "archiveSyncing": {
+    "message": "Синхронизиране"
+  },
+  "archiveSync": {
+    "message": "Синхронизиране"
+  },
+  "archiveAllKeys": {
+    "message": "Всички ключове"
+  },
+  "archiveDeletedKeys": {
+    "message": "Изтрити ключове"
+  },
+  "archiveDetailsFor": {
+    "message": "Подробности за $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Подробности за ключа"
+  },
+  "archiveSearchEmpty": {
+    "message": "Няма ключове, отговарящи на търсенето"
+  },
+  "archiveEmpty": {
+    "message": "Архивът ви е празен"
+  },
+  "archiveConnect": {
+    "message": "Свързване на Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Все още няма предпочитани"
+  },
+  "archiveNothingDeleted": {
+    "message": "Няма изтрити елементи"
+  },
+  "archiveNoKeys": {
+    "message": "Тук все още няма ключове"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Опитайте с друго име, протокол или бележка."
+  },
+  "archiveEmptyHint": {
+    "message": "Синхронизирайте, за да прехвърлите запазените ключове от Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Свържете устройството, за да изтеглите запазените ключове. Те ще останат в този браузър за офлайн преглед."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Натиснете звездата на ключ, за да го добавите тук."
+  },
+  "archiveNoKeysHint": {
+    "message": "Ключовете, запазени на Flipper, ще се появят тук след синхронизиране."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper изпълнява друга операция с архива"
+  },
+  "archiveNeverSynced": {
+    "message": "Никога не е синхронизирано"
+  },
+  "archiveSyncedNow": {
+    "message": "Току-що синхронизирано"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Синхронизирано преди $COUNT$ мин",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Синхронизирано преди $COUNT$ ч",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Синхронизирано преди $COUNT$ дни",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ не е зададен в това дистанционно",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Споделянето не е налично в този браузър. Вместо това ключът беше изтеглен."
+  },
+  "archiveShareCancelled": {
+    "message": "Споделянето беше отменено или няма налично приложение за споделяне."
+  },
+  "archiveShareFailed": {
+    "message": "Не може да се сподели: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Ключът беше изтеглен."
+  },
+  "archiveDownloadFailed": {
+    "message": "Не може да се изтегли: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Премахване от предпочитаните"
+  },
+  "archiveAddFavorite": {
+    "message": "Добавяне към предпочитаните"
+  },
+  "archiveRestoreKey": {
+    "message": "Възстановяване на ключа"
+  },
+  "archiveChangesSaved": {
+    "message": "Промените са запазени тук и ще бъдат качени при следващото синхронизиране."
+  },
+  "archiveConnectToSend": {
+    "message": "Свържете Flipper, за да изпратите този ключ."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Свържете Flipper, за да емулирате този ключ."
+  },
+  "archiveConnectedClose": {
+    "message": "Свързано · Затваряне"
+  },
+  "archiveStarting": {
+    "message": "Стартиране…"
+  },
+  "archiveStopping": {
+    "message": "Спиране…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper е зает"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Честотата не е разрешена"
+  },
+  "archiveActionFailed": {
+    "message": "Операцията не можа да бъде изпълнена"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "На Flipper работи друго приложение. Затворете го и опитайте отново."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Тази честота не може да се предава в региона на вашия Flipper."
+  },
+  "archiveInvalidPath": {
+    "message": "Това не е път до архив: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Ключът не е намерен"
+  },
+  "archiveNameEmpty": {
+    "message": "Името не може да е празно"
+  },
+  "archiveNameExists": {
+    "message": "Вече има ключ с име „$NAME$“",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Невалиден или нечетим инфрачервен файл"
+  },
+  "infraredEditHint": {
+    "message": "Преименувайте, премахнете или пренаредете бутоните."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Блок $BLOCK$ трябва да съдържа точно $COUNT$ байт в шестнадесетичен формат (напр. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Блок $BLOCK$ трябва да съдържа точно $COUNT$ байта в шестнадесетичен формат (напр. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Редактиране на дампа $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "блокове"
+  },
+  "nfcRaw": {
+    "message": "сурови данни"
+  },
+  "nfcSector": {
+    "message": "Сектор $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Блок $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Бутон"
+  },
+  "infraredShutter": {
+    "message": "Затвор"
+  },
+  "directionUp": {
+    "message": "Нагоре"
+  },
+  "directionDown": {
+    "message": "Надолу"
+  },
+  "directionLeft": {
+    "message": "Наляво"
+  },
+  "directionRight": {
+    "message": "Надясно"
+  },
+  "infraredVolumeUp": {
+    "message": "увеличаване на звука"
+  },
+  "infraredVolumeDown": {
+    "message": "намаляване на звука"
+  },
+  "infraredChannelUp": {
+    "message": "следващ канал"
+  },
+  "infraredChannelDown": {
+    "message": "предишен канал"
+  },
+  "infraredVolumeShort": {
+    "message": "Звук"
+  },
+  "infraredChannelShort": {
+    "message": "Канал"
+  },
+  "infraredPage": {
+    "message": "Страница $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Категории"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Липсва ниво в каталога с инфрачервени дистанционни"
+  },
+  "infraredDiscardChanges": {
+    "message": "Да се отхвърлят ли незаписаните промени в това дистанционно?"
+  },
+  "infraredBusy": {
+    "message": "Вече се изпълнява друга инфрачервена операция"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ бутон · Незапазени промени",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ бутона · Незапазени промени",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Край на редактирането"
+  },
+  "infraredEditingHint": {
+    "message": "Преименувайте, премахвайте или местете бутони. Промените остават локални, докато не ги запазите."
+  },
+  "infraredSendHint": {
+    "message": "Изберете бутон, за да изпратите сигнала от Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Свържете Flipper, за да изпращате сигнали или да запазите това дистанционно."
+  },
+  "infraredConnectFirst": {
+    "message": "Първо свържете Flipper"
+  },
+  "infraredSent": {
+    "message": "$NAME$ е изпратен.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Да се замени ли $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Запазено във Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Изтеглянето започна."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Това не е поддържан инфрачервен файл за Flipper"
+  },
+  "infraredNoButtons": {
+    "message": "Този инфрачервен файл няма бутони"
+  },
+  "infraredInvalidButton": {
+    "message": "Този инфрачервен файл съдържа невалиден бутон"
+  },
+  "pulseNoRawData": {
+    "message": "В този файл не са намерени проби RAW_Data",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas не се поддържа"
+  },
+  "infraredCatalogStatus": {
+    "message": "Каталогът с инфрачервени дистанционни върна статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Невалиден отговор от каталога с инфрачервени дистанционни"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Невалиден списък в каталога с инфрачервени дистанционни"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Невалиден запис в каталога с инфрачервени дистанционни"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Невалидно съдържание на инфрачервено дистанционно"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Версията на Flipper RPC не може да бъде установена"
+  },
+  "infraredTemporaryExists": {
+    "message": "Временният инфрачервен файл вече съществува"
+  },
+  "infraredCloseFailed": {
+    "message": "Не може да се затвори инфрачервеното управление: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Не може да се премахне $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Протокол"
+  },
+  "fieldFrequency": {
+    "message": "Честота"
+  },
+  "fieldPreset": {
+    "message": "Предварителна настройка"
+  },
+  "fieldBit": {
+    "message": "Бит"
+  },
+  "fieldKey": {
+    "message": "Ключ"
+  },
+  "fieldDuration": {
+    "message": "Продължителност"
+  },
+  "fieldKeyType": {
+    "message": "Тип ключ"
+  },
+  "fieldData": {
+    "message": "Данни"
+  },
+  "fieldDeviceType": {
+    "message": "Тип устройство"
+  },
+  "fieldMifareClassicType": {
+    "message": "Тип Mifare Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Бутони"
+  },
+  "fieldProtocols": {
+    "message": "Протоколи"
+  },
+  "deviceUnknown": {
+    "message": "Неизвестно"
+  },
+  "deviceUnavailable": {
+    "message": "Недостъпно"
+  },
+  "deviceStorageUsed": {
+    "message": "Използвани $USED$ / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "е свързано чрез $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Невалидни данни за nonce на MFKey"
+  },
+  "mfkeyNoKey": {
+    "message": "Не беше възстановен ключ"
+  },
+  "mfkeyTimeout": {
+    "message": "Времето за изпълнение на mfkey32 изтече"
+  },
+  "appsLoadCatalog": {
+    "message": "Зареждане на каталога"
+  },
+  "appsRefresh": {
+    "message": "Обновяване"
+  },
+  "appsUpdate": {
+    "message": "Актуализиране"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Не може да се провери разрешението за каталога: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Проверката за актуализации не е налична: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Зареждане на инсталираните приложения…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Зареждане на инсталираните приложения… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Не може да се прочетат инсталираните приложения: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Връзката с устройството се промени"
+  },
+  "appsInstalling": {
+    "message": "Инсталиране на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Инсталирането на $NAME$ завърши",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Инсталирането на $NAME$ завърши. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Инсталирането на $NAME$ е неуспешно: $ERROR$. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Актуализиране на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Актуализирането на $NAME$ завърши",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Актуализирането на $NAME$ завърши. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Актуализирането на $NAME$ е неуспешно: $ERROR$. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Деинсталиране на $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Деинсталирането на $NAME$ завърши",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Деинсталирането на $NAME$ завърши. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Деинсталирането на $NAME$ е неуспешно: $ERROR$. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Обновете списъка с инсталирани приложения, за да го синхронизирате."
+  },
+  "appsMayHaveChanged": {
+    "message": "Инсталираните приложения може да са се променили. Обновете списъка, за да го синхронизирате."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Категорията на приложението не е налична"
+  },
+  "appsUpdatingProgress": {
+    "message": "Актуализиране на $CURRENT$ от $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Актуализирано е $UPDATED$ от $TOTAL$ приложение.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Актуализирани са $UPDATED$ от $TOTAL$ приложения.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Актуализирано е $UPDATED$ от $TOTAL$ приложение. Неуспешни: $FAILURES$. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Актуализирани са $UPDATED$ от $TOTAL$ приложения. Неуспешни: $FAILURES$. Обновете списъка с инсталирани приложения, за да го синхронизирате.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Неизвестна категория"
+  },
+  "appsLoadingCatalog": {
+    "message": "Зареждане на каталога…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Заредете официалния каталог, за да разгледате приложенията."
+  },
+  "appsConnectToView": {
+    "message": "Свържете Flipper Zero, за да видите инсталираните приложения."
+  },
+  "appsLoadForUpdates": {
+    "message": "Заредете каталога, за да проверите за актуализации."
+  },
+  "appsConfirmUninstall": {
+    "message": "Да се деинсталира ли $NAME$? Данните на приложението ще бъдат запазени.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Не може да се отвори $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Невалиден отговор от каталога с приложения"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Непълен отговор от каталога с приложения"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Неочакван източник на ресурс от каталога"
+  },
+  "catalogRequestFailed": {
+    "message": "Заявката към каталога с приложения е неуспешна ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Невалиден списък с приложения"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Целта/API на фърмуера на устройството не са налични; актуализациите не могат да бъдат проверени"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Невалиден път в манифеста за инсталиране"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Няколко манифеста сочат към $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Остава $COUNT$ приложение: връзката с устройството се промени",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Остават $COUNT$ приложения: връзката с устройството се промени",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Невалидно име на файл на приложение"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Невалидна стойност в манифеста"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "В свързаното устройство липсват метаданни за целта/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Невалиден път за инсталиране"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Заявката за изграждане на приложението е неуспешна ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Изграденото приложение не е валиден FAP двоичен файл"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Заявката за иконата на приложението е неуспешна ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Инсталирането ще презапише $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Неуспешно възстановяване на $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Неуспешно почистване на $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; възстановяването е неуспешно: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Приложението е инсталирано, но архивът не можа да бъде изчистен: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Невалиден път до инсталирано приложение"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Приложението е премахнато, но манифестът му не можа да бъде изтрит: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Отваряне"
+  },
+  "appsInstall": {
+    "message": "Инсталиране"
+  },
+  "appsAll": {
+    "message": "Всички приложения"
+  },
+  "appsUpdateAll": {
+    "message": "Актуализиране на всички ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Версия $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Неизвестна версия"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Актуализациите не са налични",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock за Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Управлявайте, разглеждайте, актуализирайте и контролирайте Flipper Zero чрез Chrome и ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Отваряне на FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Отваряне на дистанционното управление в прозорец"
+  },
+  "menuOpenConsole": {
+    "message": "Отваряне на конзолата в прозорец"
+  },
+  "menuMountStorage": {
+    "message": "Монтиране на хранилището на Flipper във Файлове"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome не успя да създаде прозореца"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Свържете Flipper във FlipperDock, преди да монтирате хранилището"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$ е монтирано във Файлове на ChromeOS",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Не може да се монтира хранилището: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Прозорецът не може да бъде отворен: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Свързване"
+  },
+  "disconnect": {
+    "message": "Прекъсване на връзката"
+  },
+  "cancel": {
+    "message": "Отказ"
+  },
+  "connecting": {
+    "message": "Свързване…"
+  },
+  "disconnected": {
+    "message": "Връзката е прекъсната"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Състоянието на връзката не е налично"
+  },
+  "connectionStatusFailed": {
+    "message": "Не може да се получи състоянието на връзката: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Тип на връзката"
+  },
+  "chooseDevice": {
+    "message": "Избор на устройство"
+  },
+  "remoteControlTitle": {
+    "message": "Дистанционно управление"
+  },
+  "deviceConsoleTitle": {
+    "message": "Конзола на устройството"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Архив",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Търсене на ключове",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Търсене на ключове, бележки и протоколи",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Категории ключове",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Ключове",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Предпочитани",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Изчистване на филтрите",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Синхронизиране сега",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Страници на дистанционното",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Има бележка",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Все още не е синхронизирано",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Затваряне на подробностите",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Име на ключа",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Преименуване на ключа",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Този ключ е изтрит. Ще бъде премахнат от Flipper при следващото синхронизиране.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Доближете Flipper до четеца. Натиснете „Стоп“, когато приключите.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Дистанционно управление",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Отваряне на Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Свържете Flipper, за да използвате това дистанционно.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Подробности",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Копиране",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Бележка",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Добавете бележка. Тя ще остане в този браузър.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Отказ",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Изтриване на ключа",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Вместо това изтеглете",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Записани данни",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Затваряне",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Редактиране на дампа",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Затваряне на редактора",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Суров дамп",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Докоснете блок, за да го редактирате",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Отмяна на промените",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Отказ",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Запазване на промените",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Отказ",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Запазване",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Редактиране на бутоните",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Дистанционното трябва да има поне един бутон с уникално, непразно име.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Придружаващо приложение за Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Свържете Flipper Zero чрез USB или Bluetooth, за да започнете.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Отваряне на дистанционното управление",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Свържете Flipper, за да видите екрана му.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Повторен опит за показване на екрана",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Възпроизвеждане на сигнал",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Монтиране във Файлове",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Информация за устройството",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Разширени подробности",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Фърмуер",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Дата на компилация",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD карта",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Хардуер",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Радио",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Батерия",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Актуализация на фърмуера",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Не е заредено",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Проверете за актуализации на фърмуера.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Подготовка…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Проверка за актуализации",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Инсталиране на фърмуера",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Инсталиране от файл",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Разширени настройки",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Стабилна (препоръчва се)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (предварителна версия)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Разработка (нестабилна)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Проверка на локален пакет",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Файлове на Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Обновяване",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Родителска папка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Синхронизиране на папката локално",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Кеширани файлове",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Монтиране във Файлове на ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Текущ път в Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Име",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Тип",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Размер",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Действия",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Конзола на устройството",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Терминал на Flipper CLI",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Клавишът Tab се изпраща към устройството. Натиснете Shift+Tab, за да преместите фокуса извън терминала.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Копиране на изхода",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Цял екран",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Дистанционно управление",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Въвеждане с клавиатурата в дистанционното управление",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Екран на Flipper в реално време",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Бутони за посока",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Нагоре",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Наляво",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Надясно",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Надолу",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Назад",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Запазване на екранна снимка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Отключване на Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Повторен опит за поточно предаване",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Стрелките, Enter и Escape или Backspace · Задръжте за продължително натискане",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "NFC инструменти",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Разбиване на nonce стойности с MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Зареждане от Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Възстановяване на ключове",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Не е зареден журнал с nonce.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Редактиране на NFC дамп",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Проверка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Запазване във Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Емулиране",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Редактор на NFC дампове",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Графика на импулсите",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Побиране",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Импортирайте Flipper Sub-GHz RAW файл, за да разгледате поредицата от импулси.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Към основното съдържание",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Основен",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Активност",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Настройки",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "В процес…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Затваряне",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Изчистване",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Продължавайте опитите за свързване, когато прозорците на FlipperDock са затворени. Възможностите за повторно свързване може да зависят от браузъра и устройството.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Монтиране на предпочитаното хранилище при свързване на устройство.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Приложения",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Списъци с приложения",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Всички приложения",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Инсталирани",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Търсене на приложения",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Сортиране на приложения",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Нови актуализации",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Нови издания",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Предишни актуализации",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Предишни издания",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Категории приложения",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Не са намерени приложения.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Актуализиране",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Отваряне",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Деинсталиране",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Не са намерени инсталирани приложения.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Зареждане на още",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Изтриване",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Изтегляне",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Споделяне",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Стартиране",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Преименуване",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Изтриване",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Инфрачервени дистанционни",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Разгледайте дистанционно или отворете собствен .ir файл.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Библиотека с дистанционни",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Назад",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Намерете дистанционно в официалния инфрачервен каталог на Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Разглеждане на библиотеката",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Филтриране по име",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Зареждане…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Опитай отново",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Няма съвпадащи записи.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Вашето дистанционно",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Изберете дистанционно от библиотеката или отворете .ir файл, за да видите бутоните му.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Дистанционното трябва да има поне един бутон с уникално, непразно име.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Запазване във Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Изтегляне на .ir файл",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Споделяне",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Редактиране на дампа",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Изтриване",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": "Ключове A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": "Битове за достъп",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": "UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Канал за актуализации",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Издание",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Качване",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Импортиране на журнал",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Отваряне на дамп",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Отваряне на .sub файл",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": "Автоматично свързване отново на USB и Bluetooth устройства",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": "Повторно свързване във фонов режим",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "Автоматично монтиране на хранилището в ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Отваряне на .ir файл",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Платното за екрана не е налично",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Стартиране на поточно предаване на екрана…"
+  },
+  "screenConnectionClosed": {
+    "message": "Връзката с екрана е прекъсната"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Изчакване на първия кадър от екрана…"
+  },
+  "screenNoFrame": {
+    "message": "Не е получен кадър от екрана."
+  },
+  "screenFullscreen": {
+    "message": "Цял екран"
+  },
+  "screenExitFullscreen": {
+    "message": "Изход от цял екран"
+  },
+  "remoteConnectionClosed": {
+    "message": "Връзката с дистанционното е прекъсната"
+  },
+  "remoteNoFrame": {
+    "message": "Не е получен кадър от екрана. Опитайте отново да стартирате поточното предаване или проверете връзката с Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Екранната снимка не може да бъде създадена"
+  },
+  "screenInvalidFrame": {
+    "message": "Невалиден кадър от екрана"
+  },
+  "screenInvalidFrameData": {
+    "message": "Невалидни данни за кадъра от екрана"
+  },
+  "screenInvalidOrientation": {
+    "message": "Невалидна ориентация на екрана"
+  },
+  "consoleConnectUsb": {
+    "message": "Свържете Flipper чрез USB, за да използвате конзолата."
+  },
+  "consoleOpening": {
+    "message": "Изчакване на активните операции и отваряне на конзолата…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Връзката с конзолата е прекъсната"
+  },
+  "consoleActive": {
+    "message": "CLI е активен. Други операции с Flipper не са налични, докато не напуснете тази страница."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Не може да се излезе от дистанционното управление, докато е на цял екран."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Улавянето на Escape не е налично. Използвайте Backspace или бутона „Назад“."
+  },
+  "screenEscapeInstructions": {
+    "message": "Задръжте Escape, за да излезете от цял екран; използвайте Backspace за продължително натискане на „Назад“."
+  },
+  "screenEscapeFailed": {
+    "message": "Улавянето на Escape е неуспешно: $ERROR$. Използвайте Backspace или бутона „Назад“.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Не може да се премине на цял екран: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Не може да се излезе от цял екран: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Хостът на връзката с Flipper не отговори"
+  },
+  "bridgePermissionRequired": {
+    "message": "За тази операция е необходим достъп до $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial не е наличен в този браузър"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome не запази избрания сериен порт"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Сдвояването през сериен порт беше отменено или е неуспешно: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth не е наличен в този браузър"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Изберете Flipper от прозореца за избор. Оставете го включен и потвърдете един и същ цифров код в ChromeOS и на Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS не предостави GATT сървър за това устройство"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Свързване. Потвърдете цифровия код, показан в ChromeOS и на Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS не можа да установи защитено сдвояване с $DEVICE$. Оставете Flipper включен и потвърдете цифровия код, когато се появи подканата в ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Сдвояването завърши. Свързване с RPC услугата на Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "API за устройства на браузъра не са налични"
+  },
+  "hostConnectFirst": {
+    "message": "Първо свържете Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Свързването беше отменено"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Изчакване на оторизиран Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Изчакване на оторизиран Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Устройството не е налично, докато конзолата е активна"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Затворете другите екрани на живо, преди да инсталирате фърмуера"
+  },
+  "hostUpdateBusy": {
+    "message": "Вече се извършва актуализация на фърмуера"
+  },
+  "hostConsoleBusy": {
+    "message": "Конзолата вече се използва от друг раздел"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Bluetooth услугата на Flipper поддържа RPC, но не и интерактивен CLI. Свържете устройството чрез USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Връзката с Flipper прекъсна при изчакване на RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Спрете поточното предаване на екрана, преди да отворите конзолата"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Връзката с Flipper е прекъсната"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Връзката с Flipper прекъсна при отваряне на конзолата"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "CLI не може да бъде отворен: $ERROR$; възстановяването на RPC е неуспешно: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Невалиден кадър от екрана на Flipper"
+  },
+  "hostCliNotActive": {
+    "message": "CLI сесията не е активна в този раздел"
+  },
+  "hostInvalidCliInput": {
+    "message": "Невалиден вход за CLI"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Затворете конзолата, за да използвате функциите на Flipper RPC"
+  },
+  "hostUnknownCommand": {
+    "message": "Неизвестна команда на Flipper: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Поточното предаване на екрана не е налично по време на актуализация на фърмуера"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Затворете конзолата, за да използвате дистанционното управление"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Фоновият хост на Flipper не отговори. Презаредете разширението и отворете отново FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Менюто на разширението не може да бъде регистрирано: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Хранилището на Flipper не може да бъде монтирано автоматично: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Липсва собственик на операцията с фърмуера"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Липсва собственик на активността"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Невалидна конфигурация за повторно свързване"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Настройката за автоматично повторно свързване трябва да е булева стойност"
+  },
+  "offscreenConsoleGone": {
+    "message": "Разделът с конзолата вече не е наличен"
+  },
+  "offscreenRemoteGone": {
+    "message": "Разделът с дистанционното вече не е наличен"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Няма оторизирано Bluetooth устройство Flipper. Първо сдвоете Bluetooth устройството чрез „Свързване“."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "този Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS не установи защитено сдвояване с $DEVICE$. Web Bluetooth не може сам да въведе ключа за достъп на Flipper. Отворете настройките за Bluetooth на ChromeOS, премахнете Flipper от запомнените устройства, ако е необходимо, започнете сдвояване от Flipper, потвърдете показания PIN в настройките на ChromeOS и след това се свържете отново тук.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Сдвоеното устройство не предоставя серийната услуга на Flipper. Премахнете сдвояването в ChromeOS и сдвоете отново с Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Bluetooth устройството не е свързано"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Неуспешно записване през Bluetooth"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Няма оторизиран сериен порт на Flipper. Изберете „Свързване“, за да разрешите достъпа."
+  },
+  "serialOpenFailed": {
+    "message": "Серийният порт на Flipper не може да бъде отворен"
+  },
+  "serialNoStreams": {
+    "message": "Серийният порт няма поток за четене или запис"
+  },
+  "serialNotOpen": {
+    "message": "Серийният порт не е отворен"
+  },
+  "serialWriteFailed": {
+    "message": "Неуспешен запис през серийния порт"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Връзката за активността на устройството е прекъсната"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Няма наличен корен на хранилището на Flipper за монтиране"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper не върна използваема информация за устройството"
+  },
+  "deviceSdCard": {
+    "message": "SD карта"
+  },
+  "deviceInternal": {
+    "message": "Вътрешно"
+  },
+  "providerMountUnavailable": {
+    "message": "Монтирането във Файлове на ChromeOS не е налично на тази платформа"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Свържете Flipper, преди да монтирате хранилището"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Връзката с Flipper е прекъсната"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper не потвърди start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "RPC клиентът е затворен"
+  },
+  "rpcClientIsClosed": {
+    "message": "RPC клиентът е затворен"
+  },
+  "rpcCommandTimeout": {
+    "message": "Изтече времето за RPC командата $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "CLI сесията е затворена"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Търсене в този списък",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

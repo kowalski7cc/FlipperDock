@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "ro",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Prezentare generală"
+  },
+  "navArchive": {
+    "message": "Arhivă"
+  },
+  "navFiles": {
+    "message": "Fișiere"
+  },
+  "navConsole": {
+    "message": "Consolă"
+  },
+  "navRemote": {
+    "message": "Telecomandă"
+  },
+  "navNfc": {
+    "message": "Instrumente NFC"
+  },
+  "navPulse": {
+    "message": "Grafic impulsuri"
+  },
+  "navInfrared": {
+    "message": "Infraroșu"
+  },
+  "navApps": {
+    "message": "Aplicații"
+  },
+  "fileTypeFile": {
+    "message": "fișier"
+  },
+  "fileTypeDirectory": {
+    "message": "director"
+  },
+  "fileOpenFolder": {
+    "message": "Deschide folderul $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Descarcă $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Partajează $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Rulează $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Redenumește $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Șterge $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Numele butonului $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Mută $NAME$ sus",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Mută $NAME$ jos",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Șterge $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Conectează mai întâi un Flipper Zero"
+  },
+  "activityError": {
+    "message": "Eroare: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Conectat la $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "Eroare MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Nu s-a putut afișa lista fișierelor din spațiul de stocare"
+  },
+  "filesConfirmDelete": {
+    "message": "Șterge $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Nume nou"
+  },
+  "filesReadFailed": {
+    "message": "Nu s-a putut citi $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "S-a încărcat $COUNT$ fișier",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "S-au încărcat $COUNT$ fișiere",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "$COUNT$ fișier sincronizat în spațiul de stocare al browserului",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "$COUNT$ fișiere sincronizate în spațiul de stocare al browserului",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Niciun fișiers are cached."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nȘterge the browser cache?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Memoria cache a browserului a fost golită"
+  },
+  "filesMountFailed": {
+    "message": "Nu s-a putut monta spațiul de stocare Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Niciun remote application is available for .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ a fost încărcat în $APP$. Folosiți vizualizarea de control de la distanță pentru a interacționa.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ captură de nonce pregătită.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ capturi de nonce pregătite.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Niciun valid cuid/nonce records found."
+  },
+  "nfcLogInstructions": {
+    "message": "Citiți jurnalul Flipper din /ext/nfc/.mfkey32.log sau importați-l manual.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Load a nonce log mai întâi"
+  },
+  "nfcCracking": {
+    "message": "Se sparge $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "S-a recuperat $COUNT$ cheie:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "S-au recuperat $COUNT$ chei:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Niciun keys were recovered."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Cheile recuperate au fost adăugate în dicționarul de utilizator Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "Dump-ul NFC este valid"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Tipul de fișier trebuie să fie 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Dump-ului îi lipsește UID-ul."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ conține valori hexazecimale nevalide.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Salvat $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ eșantion",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ eșantioane",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ eșantion · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ eșantioane · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Versiunea firmware-ului nu poate fi comparată."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "An actualizare is available."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Instaleazăed firmware is newer than the selected release."
+  },
+  "firmwareUpToDate": {
+    "message": "Your firmware is sus to date."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Instalează from fișier"
+  },
+  "firmwareReinstall": {
+    "message": "Reinstalează firmware"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Se așteaptă for Flipper to reboot."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Conectează un dispozitiv Flipper pentru a instala firmware-ul."
+  },
+  "firmwareChecking": {
+    "message": "Se verifică for actualizări…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Nu s-au putut verifica actualizările: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Check for firmware actualizări."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Device target is unknown. Telecomandă firmware cannot be selected."
+  },
+  "firmwareNoRelease": {
+    "message": "Niciun compatible release is available in this channel."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Verificarea firmware-ului a eșuat: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Nu s-a putut verifica permisiunea pentru firmware: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Alegeți un pachet firmware .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Nu s-a putut inspecta firmware-ul"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Niciun compatible firmware fișier is available"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Opriți fluxul de lucru Flipper activ și instalați acest firmware?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "The Flipper connection changed before the actualizare started"
+  },
+  "firmwareStaging": {
+    "message": "Staging actualizare…"
+  },
+  "firmwarePreparing": {
+    "message": "Se pregătește actualizare…"
+  },
+  "firmwareUpdating": {
+    "message": "Se actualizează firmware…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Se actualizează firmware… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Se repornește into actualizare mode…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Firmware actualizare started. FlipperDock will reconnect after reboot."
+  },
+  "firmwareStartedManual": {
+    "message": "Firmware actualizare started. Reconnect manually after reboot."
+  },
+  "firmwareInstallFailed": {
+    "message": "Nu s-a putut instala firmware-ul"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Permisiune to access the firmware server is required"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Directorul firmware-ului a returnat $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Suma de control a arhivei firmware nu corespunde"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Ținta Flipper este necunoscută"
+  },
+  "firmwareNoManifest": {
+    "message": "The firmware archive has no actualizare manifest"
+  },
+  "firmwareRejected": {
+    "message": "Flipper rejected the actualizare: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Descărcarea firmware-ului a returnat $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Gzip archives are not ssusported by this browser"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Cale nesigură în arhiva firmware: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Conecteazăion failed"
+  },
+  "alertPlayed": {
+    "message": "Alerta a fost redată pe Flipper"
+  },
+  "alertFailed": {
+    "message": "Nu s-a putut reda alerta"
+  },
+  "detailsDevice": {
+    "message": "Dispozitiv Flipper"
+  },
+  "detailsTransport": {
+    "message": "Tipul conexiunii"
+  },
+  "detailsSerial": {
+    "message": "serială"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Stivă radio"
+  },
+  "detailsStorage": {
+    "message": "Stocare"
+  },
+  "detailsPower": {
+    "message": "Alimentare"
+  },
+  "detailsOther": {
+    "message": "Altele"
+  },
+  "detailsProtobufVersion": {
+    "message": "Versiune Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Nu s-a putut salva setarea: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Nu s-a putut configura reconectarea automată: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infraroșu"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButon"
+  },
+  "archiveSend": {
+    "message": "Trimite"
+  },
+  "archiveSending": {
+    "message": "Se trimite…"
+  },
+  "archiveEmulate": {
+    "message": "Emulează"
+  },
+  "archiveEmulating": {
+    "message": "Se emulează…"
+  },
+  "archiveOpenRemote": {
+    "message": "Deschide remote"
+  },
+  "archiveRemoteOpen": {
+    "message": "Telecomandă open…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Semnal Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Card NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Cheie RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "iButon key"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ buton",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ butoane",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ buton · aspect telecomandă",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ butoane · aspect telecomandă",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Eliminați $NAME$ din favorite",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Adăugați $NAME$ la favorite",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Toate"
+  },
+  "archiveDeleted": {
+    "message": "Șters"
+  },
+  "archiveSyncProgress": {
+    "message": "Se sincronizează $CURRENT$ of $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Se sincronizează with your Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · copie offline",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Neconectat"
+  },
+  "archiveSyncTitle": {
+    "message": "Sincronizează keys with your Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Conectează your Flipper to sync"
+  },
+  "archiveSyncing": {
+    "message": "Se sincronizează"
+  },
+  "archiveSync": {
+    "message": "Sincronizează"
+  },
+  "archiveAllKeys": {
+    "message": "Toate keys"
+  },
+  "archiveDeletedKeys": {
+    "message": "Șters keys"
+  },
+  "archiveDetailsFor": {
+    "message": "Detalii pentru $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Detalii cheie"
+  },
+  "archiveSearchEmpty": {
+    "message": "Niciun keys match your search"
+  },
+  "archiveEmpty": {
+    "message": "Arhiva este goală"
+  },
+  "archiveConnect": {
+    "message": "Conectează your Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Niciun favorites yet"
+  },
+  "archiveNothingDeleted": {
+    "message": "Nimic nu a fost șters"
+  },
+  "archiveNoKeys": {
+    "message": "Niciun keys here yet"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Try another nume, protocol or note."
+  },
+  "archiveEmptyHint": {
+    "message": "Sincronizează to bring your saved keys from the Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Conectează Flipper pentru a descărca cheile salvate. Acestea sunt păstrate în browser pentru vizualizare offline."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Atingeți steaua de pe o cheie pentru a o fixa aici."
+  },
+  "archiveNoKeysHint": {
+    "message": "Keys you save on the Flipper show sus here after a sync."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper este ocupat cu o altă operațiune de arhivare"
+  },
+  "archiveNeverSynced": {
+    "message": "Nesincronizat niciodată"
+  },
+  "archiveSyncedNow": {
+    "message": "Sincronizeazăed just now"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Sincronizeazăed $COUNT$ min ago",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Sincronizeazăed $COUNT$ h ago",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Sincronizeazăed $COUNT$ d ago",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ nu este definită în această telecomandă",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Partajarea nu este disponibilă în acest browser, așa că cheia a fost descărcată."
+  },
+  "archiveShareCancelled": {
+    "message": "Partajarea a fost anulată sau nu era disponibilă nicio destinație de partajare."
+  },
+  "archiveShareFailed": {
+    "message": "Nu s-a putut partaja: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Cheia a fost descărcată."
+  },
+  "archiveDownloadFailed": {
+    "message": "Nu s-a putut descărca: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Eliminați din favorite"
+  },
+  "archiveAddFavorite": {
+    "message": "Adăugați la favorite"
+  },
+  "archiveRestoreKey": {
+    "message": "Restabiliți cheia"
+  },
+  "archiveChangesSaved": {
+    "message": "Changes are saved here and will susload on the next sync."
+  },
+  "archiveConnectToSend": {
+    "message": "Conectează your Flipper to send this key."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Conectează your Flipper to emulate this key."
+  },
+  "archiveConnectedClose": {
+    "message": "Conecteazăed · Închide"
+  },
+  "archiveStarting": {
+    "message": "Se pornește…"
+  },
+  "archiveStopping": {
+    "message": "Se oprește…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper este ocupat"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Frecvență nepermisă"
+  },
+  "archiveActionFailed": {
+    "message": "Acțiunea nu a putut fi finalizată"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Another app is running on the Flipper. Închide it and try again."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Această frecvență nu poate fi transmisă în regiunea Flipper-ului."
+  },
+  "archiveInvalidPath": {
+    "message": "Nu este o cale de arhivă: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Cheia nu a fost găsită"
+  },
+  "archiveNameEmpty": {
+    "message": "Numele nu poate fi gol"
+  },
+  "archiveNameExists": {
+    "message": "A key numed \"$NAME$\" already exists",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Unreadable infrared fișier"
+  },
+  "infraredEditHint": {
+    "message": "Redenumește, remove, or reorder buttons."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Blocul $BLOCK$ trebuie să conțină exact $COUNT$ octet hexazecimal (de ex. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Blocul $BLOCK$ trebuie să conțină exact $COUNT$ octeți hexazecimali (de ex. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Editați dump-ul $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blocuri"
+  },
+  "nfcRaw": {
+    "message": "brut"
+  },
+  "nfcSector": {
+    "message": "Sectorul $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Blocul $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Buton"
+  },
+  "infraredShutter": {
+    "message": "Obturator"
+  },
+  "directionUp": {
+    "message": "Sus"
+  },
+  "directionDown": {
+    "message": "Jos"
+  },
+  "directionLeft": {
+    "message": "Stânga"
+  },
+  "directionRight": {
+    "message": "Dreapta"
+  },
+  "infraredVolumeUp": {
+    "message": "volume sus"
+  },
+  "infraredVolumeDown": {
+    "message": "volume jos"
+  },
+  "infraredChannelUp": {
+    "message": "channel sus"
+  },
+  "infraredChannelDown": {
+    "message": "channel jos"
+  },
+  "infraredVolumeShort": {
+    "message": "Vol."
+  },
+  "infraredChannelShort": {
+    "message": "Can."
+  },
+  "infraredPage": {
+    "message": "Pagina $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Categorii"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Lipsește nivelul catalogului cu infraroșu"
+  },
+  "infraredDiscardChanges": {
+    "message": "Renunțați la modificările nesalvate pentru această telecomandă?"
+  },
+  "infraredBusy": {
+    "message": "O altă operațiune în infraroșu este deja în curs"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ buton · Modificări nesalvate",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ butoane · Modificări nesalvate",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Încheiați editarea"
+  },
+  "infraredEditingHint": {
+    "message": "Redenumește, remove, or move buttons. Changes remain local until saved."
+  },
+  "infraredSendHint": {
+    "message": "Selectați un buton pentru a-l trimite de pe Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Conectează a Flipper to send signals or save this remote."
+  },
+  "infraredConnectFirst": {
+    "message": "Conectează a Flipper mai întâi"
+  },
+  "infraredSent": {
+    "message": "$NAME$ a fost trimisă.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Înlocuiți $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Salvat to Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Descarcă started."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Not a ssusported Flipper infrared fișier"
+  },
+  "infraredNoButtons": {
+    "message": "This infrared fișier has no buttons"
+  },
+  "infraredInvalidButton": {
+    "message": "This infrared fișier contains an invalid button"
+  },
+  "pulseNoRawData": {
+    "message": "Niciun RAW_Data eșantioane were found in this fișier",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas is not ssusported"
+  },
+  "infraredCatalogStatus": {
+    "message": "Catalogul cu infraroșu a returnat $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Răspuns nevalid de la catalogul cu infraroșu"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Listă nevalidă în catalogul cu infraroșu"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Înregistrare nevalidă în catalogul cu infraroșu"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Conținut nevalid al telecomenzii cu infraroșu"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Nu se poate determina versiunea RPC a Flipper-ului"
+  },
+  "infraredTemporaryExists": {
+    "message": "Temporary infrared fișier already exists"
+  },
+  "infraredCloseFailed": {
+    "message": "Nu s-a putut închide dispozitivul cu infraroșu: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Nu s-a putut elimina $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protocol"
+  },
+  "fieldFrequency": {
+    "message": "Frecvență"
+  },
+  "fieldPreset": {
+    "message": "Presetare"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Cheie"
+  },
+  "fieldDuration": {
+    "message": "Durată"
+  },
+  "fieldKeyType": {
+    "message": "Tipul cheii"
+  },
+  "fieldData": {
+    "message": "Date"
+  },
+  "fieldDeviceType": {
+    "message": "Tipul dispozitivului"
+  },
+  "fieldMifareClassicType": {
+    "message": "Tipul Mifare Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Butons"
+  },
+  "fieldProtocols": {
+    "message": "Protocoale"
+  },
+  "deviceUnknown": {
+    "message": "Necunoscut"
+  },
+  "deviceUnavailable": {
+    "message": "Indisponibil"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ utilizați / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "este conectat prin $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Date nonce MFKey nevalide"
+  },
+  "mfkeyNoKey": {
+    "message": "Niciun key was recovered"
+  },
+  "mfkeyTimeout": {
+    "message": "mfkey32 a expirat"
+  },
+  "appsLoadCatalog": {
+    "message": "Încărcați catalogul"
+  },
+  "appsRefresh": {
+    "message": "Reîmprospătați"
+  },
+  "appsUpdate": {
+    "message": "Actualizați"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Nu s-a putut verifica permisiunea de acces la catalog: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Verificarea actualizărilor nu este disponibilă: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Se încarcă installed apps…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Se încarcă installed apps… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Imposibil read installed apps: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Conexiunea dispozitivului s-a schimbat"
+  },
+  "appsInstalling": {
+    "message": "Instaleazăing $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Instaleazăing $NAME$ complete",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Instaleazăing $NAME$ complete. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Instaleazăing $NAME$ failed: $ERROR$. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Se actualizează $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Se actualizează $NAME$ complete",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Se actualizează $NAME$ complete. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Se actualizează $NAME$ failed: $ERROR$. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Se dezinstalează $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Dezinstalarea aplicației $NAME$ s-a încheiat",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Dezinstalarea aplicației $NAME$ s-a încheiat. Reîmprospătați aplicațiile instalate pentru a actualiza lista.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Dezinstalarea aplicației $NAME$ a eșuat: $ERROR$. Reîmprospătați aplicațiile instalate pentru a actualiza lista.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Reîmprospătați aplicațiile instalate pentru a actualiza lista."
+  },
+  "appsMayHaveChanged": {
+    "message": "Instaleazăed apps may have changed. Refresh to reconcile the list."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Categoria aplicației nu este disponibilă"
+  },
+  "appsUpdatingProgress": {
+    "message": "Se actualizează $CURRENT$ of $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "A fost actualizată $UPDATED$ din $TOTAL$ aplicație.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Au fost actualizate $UPDATED$ din $TOTAL$ aplicații.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Updated $UPDATED$ of $TOTAL$ app. Eșuat: $FAILURES$. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Updated $UPDATED$ of $TOTAL$ apps. Eșuat: $FAILURES$. Refresh installed apps to reconcile the list.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Categorie necunoscută"
+  },
+  "appsLoadingCatalog": {
+    "message": "Se încarcă catalogul…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Încarcă catalogul oficial pentru a răsfoi aplicațiile."
+  },
+  "appsConnectToView": {
+    "message": "Conectează a Flipper Zero to view installed apps."
+  },
+  "appsLoadForUpdates": {
+    "message": "Încarcă catalogul pentru a verifica actualizările."
+  },
+  "appsConfirmUninstall": {
+    "message": "Dezinstalați aplicația $NAME$? Datele aplicației vor fi păstrate.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Nu s-a putut deschide $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Răspuns nevalid de la catalogul de aplicații"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Răspuns incomplet de la catalogul de aplicații"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Sursă neașteptată pentru o resursă din catalog"
+  },
+  "catalogRequestFailed": {
+    "message": "Solicitarea catalogului de aplicații a eșuat ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Listă nevalidă în catalogul de aplicații"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Device firmware target/API is unavailable; actualizări cannot be checked"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Cale nevalidă în manifestul de instalare"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Mai multe manifeste fac referire la $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "A mai rămas $COUNT$ aplicație: conexiunea dispozitivului s-a schimbat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Au mai rămas $COUNT$ aplicații: conexiunea dispozitivului s-a schimbat",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Invalid app fișiernume"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Valoare nevalidă în manifest"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Conecteazăed device lacks target/API metadata"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Cale de instalare nevalidă"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Solicitarea de compilare a aplicației a eșuat ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Compilarea aplicației nu este un binar FAP valid"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Solicitarea pictogramei aplicației a eșuat ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Instaleazăation would overwrite $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Restaurarea $PATH$ a eșuat: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Cleansus $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; recuperarea a eșuat: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "App installed, but backsus cleansus failed: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Cale nevalidă pentru aplicația instalată"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Aplicația a fost eliminată, dar manifestul ei nu a putut fi șters: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Deschide"
+  },
+  "appsInstall": {
+    "message": "Instalează"
+  },
+  "appsAll": {
+    "message": "Toate apps"
+  },
+  "appsUpdateAll": {
+    "message": "Actualizați tot ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Versiunea $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Versiune necunoscută"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Actualizările nu sunt disponibile",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock pentru Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Manage, explore, actualizare, and control your Flipper Zero from Chrome and ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Deschide FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Deschide Telecomandă Control in window"
+  },
+  "menuOpenConsole": {
+    "message": "Deschide Consolă in window"
+  },
+  "menuMountStorage": {
+    "message": "Mount Flipper storage in Fișiere"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome nu a creat fereastra"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Conectează a Flipper in FlipperDock before mounting storage"
+  },
+  "menuMounted": {
+    "message": "Mounted $STORAGE$ in ChromeOS Fișiere",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Nu s-a putut monta spațiul de stocare: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Nu s-a putut deschide fereastra: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Conectează"
+  },
+  "disconnect": {
+    "message": "Deconectare"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "connecting": {
+    "message": "Conecteazăing…"
+  },
+  "disconnected": {
+    "message": "Deconectat"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Conecteazăion status unavailable"
+  },
+  "connectionStatusFailed": {
+    "message": "Nu s-a putut obține starea conexiunii: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Conecteazăion transport"
+  },
+  "chooseDevice": {
+    "message": "Alegeți dispozitivul"
+  },
+  "remoteControlTitle": {
+    "message": "Telecomandă control"
+  },
+  "deviceConsoleTitle": {
+    "message": "Consola dispozitivului"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Arhivă",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Caută keys",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Caută keys, notes, protocols",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Categorii de chei",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Chei",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Favorite",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Șterge filters",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Sincronizează now",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Telecomandă pages",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Are o notă",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Încă nesincronizat",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Închide details",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Key nume",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Redenumește key",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Această cheie este ștearsă. Va fi eliminată de pe Flipper la următoarea sincronizare.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Țineți Flipper lângă cititor. Atingeți Oprire când ați terminat.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Telecomandă",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Deschideing on Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Conectează your Flipper to use this remote.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Detalii",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Copiați",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Notă",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Adăugați o notă. Aceasta rămâne în acest browser.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Anulează",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Șterge key",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Descarcă instead",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Date înregistrate",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Închideți",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Editați dump-ul",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Închide editor",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Dump brut",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Atingeți un bloc pentru a-l edita",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Reveniți",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Anulează",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Salvează changes",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Anulează",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Salvează",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Editați butoanele",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "A remote needs at least one button with a unique, non-empty nume.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Extensie Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Conectează a Flipper Zero over USB or Bluetooth to begin.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Deschide Telecomandă Control",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Conectează a Flipper to view its screen.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Reîncercați ecranul",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Redați alerta",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Mount in Fișiere",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Informații despre dispozitiv",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Detalii avansate",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Data compilării",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "Card SD",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Baterie",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Actualizare firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Neîncărcat",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Check for firmware actualizări.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Se pregătește…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Check for actualizări",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Instalează firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Instalează from fișier",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Opțiuni avansate",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabilă (recomandată)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (prelansare)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Dezvoltare (instabilă)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Inspectați pachetul local",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper fișiers",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Reîmprospătați",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Element părinte",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Sincronizează folder locally",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Cached fișiers",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Mount in ChromeOS Fișiere",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Calea curentă de pe Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Nume",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Tip",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Dimensiune",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Acțiuni",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Consola dispozitivului",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Terminal CLI Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Tasta Tab este trimisă dispozitivului. Apăsați Shift+Tab pentru a muta focalizarea în afara terminalului.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Copiați rezultatul",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Ecran complet",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Telecomandă control",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Telecomandă Control keyboard input",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Ecran Flipper în timp real",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Comenzi direcționale",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Sus",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Stânga",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Dreapta",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Jos",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Înapoi",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Salvează screenshot",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Deblocați Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Reîncercați fluxul",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Tastele săgeată, Enter și Escape sau Backspace · Țineți apăsat pentru o apăsare lungă",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Instrumente NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Spargeți nonce-urile MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Încărcați de pe Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Recuperați cheile",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Niciun nonce log loaded.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Editați dump-ul NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Validați",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Salvează to Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emulează",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Editor de dump NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Grafic impulsuri",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Potriviți",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Import a Flipper Sub-GHz RAW fișier to inspect its pulse train.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Treceți la conținutul principal",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Principal",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Activitate",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Setări",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Se procesează",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Închide",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Șterge",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Continuați să încercați când ferestrele FlipperDock sunt închise. Disponibilitatea browserului și a dispozitivului poate limita reconectarea.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Montați spațiul de stocare preferat când se conectează un dispozitiv.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Aplicații",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Liste de aplicații",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Toate apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Instaleazăed",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Caută apps",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Sortați aplicațiile",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "New actualizări",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Lansări noi",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Old actualizări",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Lansări mai vechi",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Categorii de aplicații",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Niciun apps found.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Actualizați",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Deschide",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Dezinstalați",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Niciun installed apps found.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Încărcați mai multe",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Șterge",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Descarcă",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Partajează",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Rulează",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Redenumește",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Șterge",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Infraroșu remotes",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Browse a remote or open your own .ir fișier.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Telecomandă library",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Înapoi",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Găsește o telecomandă în catalogul oficial cu infraroșu Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Răsfoiți biblioteca",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Filter numes",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Se încarcă…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Reîncercați",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Niciun matching entries.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Telecomanda dvs.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Choose a library remote or open an .ir fișier to see its buttons.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "A remote needs at least one button with a unique, non-empty nume.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Salvează to Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Descarcă .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Partajează",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Editați dump-ul",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Șterge",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Cheile A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Biți de acces",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Canal de actualizare",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Versiune",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Încărcați",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Importați jurnalul",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Deschide dump",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Deschide .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": "Reconectați automat dispozitivele USB și Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": "Reconectare în fundal",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "Montați automat spațiul de stocare pe ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Deschide .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Suprafața canvas a ecranului nu este disponibilă",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Se pornește fluxul ecranului…"
+  },
+  "screenConnectionClosed": {
+    "message": "Conexiunea la ecran s-a închis"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Se așteaptă for the mai întâi screen frame…"
+  },
+  "screenNoFrame": {
+    "message": "Niciun screen frame received."
+  },
+  "screenFullscreen": {
+    "message": "Ecran complet"
+  },
+  "screenExitFullscreen": {
+    "message": "Ieșiți din modul ecran complet"
+  },
+  "remoteConnectionClosed": {
+    "message": "Telecomandă connection closed"
+  },
+  "remoteNoFrame": {
+    "message": "Niciun screen frame received. Retry the stream or check the Flipper connection."
+  },
+  "screenScreenshotFailed": {
+    "message": "Nu s-a putut face captura de ecran"
+  },
+  "screenInvalidFrame": {
+    "message": "Cadru de ecran nevalid"
+  },
+  "screenInvalidFrameData": {
+    "message": "Date nevalide pentru cadrul ecranului"
+  },
+  "screenInvalidOrientation": {
+    "message": "Orientare nevalidă a ecranului"
+  },
+  "consoleConnectUsb": {
+    "message": "Conectează a Flipper over USB to use the console."
+  },
+  "consoleOpening": {
+    "message": "Se așteaptă for active operations and opening the console…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Consolă connection closed"
+  },
+  "consoleActive": {
+    "message": "CLI este activ. Celelalte operațiuni Flipper nu sunt disponibile până când părăsiți această pagină."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Nu poți părăsi telecomanda cât timp modul ecran complet este activ."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Capturarea tastei Escape nu este disponibilă. Folosiți Backspace sau butonul Înapoi."
+  },
+  "screenEscapeInstructions": {
+    "message": "Țineți apăsată tasta Escape pentru a ieși din modul ecran complet; folosiți Backspace pentru o apăsare lungă pe Înapoi."
+  },
+  "screenEscapeFailed": {
+    "message": "Capturarea tastei Escape a eșuat: $ERROR$. Folosiți Backspace sau butonul Înapoi.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Nu s-a putut activa modul ecran complet: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Nu s-a putut ieși din modul ecran complet: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Gazda conexiunii Flipper nu a răspuns"
+  },
+  "bridgePermissionRequired": {
+    "message": "Este necesar accesul la $ORIGIN$ pentru această operațiune",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial nu este disponibil în acest browser"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome nu a păstrat portul serial selectat"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Asocierea serială a fost anulată sau a eșuat: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth nu este disponibil în acest browser"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Selectați Flipper-ul în selector. Mențineți-l activ și confirmați același cod numeric atât pe ChromeOS, cât și pe Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS nu a expus un server GATT pentru acest dispozitiv"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Conecteazăing. Confirmă the numeric code shown by ChromeOS and the Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper-ul"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS nu a putut finaliza asocierea securizată cu $DEVICE$. Ține Flipper activ și confirmă codul când apare solicitarea ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Pairing complete. Conecteazăing to the Flipper RPC service."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "API-urile dispozitivelor din browser nu sunt disponibile"
+  },
+  "hostConnectFirst": {
+    "message": "Conectează to a Flipper mai întâi"
+  },
+  "hostConnectionCancelled": {
+    "message": "Conecteazăion cancelled"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Se așteaptă for an authorized Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Se așteaptă for an authorized Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Dispozitivul nu este disponibil cât timp consola este activă"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Închide other live screens before installing firmware"
+  },
+  "hostUpdateBusy": {
+    "message": "A firmware actualizare is already active"
+  },
+  "hostConsoleBusy": {
+    "message": "Consola este deja folosită de o altă filă"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "The Flipper Bluetooth service ssusports RPC, not the interactive CLI. Conectează over USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper s-a deconectat în timp ce se aștepta RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Opriți fluxul ecranului înainte de a deschide consola"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper s-a deconectat"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper s-a deconectat în timp ce se deschidea consola"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Nu s-a putut deschide CLI: $ERROR$; recuperarea RPC a eșuat: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Cadru de ecran Flipper nevalid"
+  },
+  "hostCliNotActive": {
+    "message": "Sesiunea CLI nu este activă în această filă"
+  },
+  "hostInvalidCliInput": {
+    "message": "Intrare CLI nevalidă"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Închide the console to use Flipper RPC features"
+  },
+  "hostUnknownCommand": {
+    "message": "Comandă Flipper necunoscută: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Screen streaming is unavailable during a firmware actualizare"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Închide the console to use the remote"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Gazda Flipper offscreen nu a răspuns. Reîncărcați extensia și redeschideți FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Nu s-a putut înregistra meniul extensiei: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Nu s-a putut monta automat spațiul de stocare Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Lipsește proprietarul activității firmware"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Lipsește proprietarul activității"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Configurație de reconectare nevalidă"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Setarea de reconectare automată trebuie să fie o valoare booleană"
+  },
+  "offscreenConsoleGone": {
+    "message": "Consolă tab is no longer available"
+  },
+  "offscreenRemoteGone": {
+    "message": "Telecomandă tab is no longer available"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Niciun authorized Flipper Bluetooth device. Pair Bluetooth from Conectează mai întâi."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "acest Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS did not establish a secure bond with $DEVICE$. Web Bluetooth cannot enter the Flipper passkey itself. Deschide ChromeOS Bluetooth settings, forget this Flipper if needed, start pairing from the Flipper, confirm the displayed PIN in ChromeOS settings, then reconnect here.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Dispozitivul asociat nu oferă serviciul serial Flipper. Eliminați asocierea din ChromeOS și asociați din nou un Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Dispozitivul Bluetooth nu este conectat"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Scrierea prin Bluetooth a eșuat"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Niciun authorized Flipper serial port. Use Conectează to grant access."
+  },
+  "serialOpenFailed": {
+    "message": "Nu s-a putut deschide portul serial al dispozitivului Flipper"
+  },
+  "serialNoStreams": {
+    "message": "Portul serial nu are niciun flux de citire sau de scriere"
+  },
+  "serialNotOpen": {
+    "message": "Portul serial nu este deschis"
+  },
+  "serialWriteFailed": {
+    "message": "Scrierea pe portul serial a eșuat"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Conexiunea activității dispozitivului s-a închis"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Niciun mountable Flipper storage root is available"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper nu a returnat informații utilizabile despre dispozitiv"
+  },
+  "deviceSdCard": {
+    "message": "Card SD"
+  },
+  "deviceInternal": {
+    "message": "Intern"
+  },
+  "providerMountUnavailable": {
+    "message": "ChromeOS Fișiere mounting is unavailable on this platform"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Conectează a Flipper before mounting storage"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Conexiunea Flipper s-a pierdut"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper nu a confirmat start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Clientul RPC s-a închis"
+  },
+  "rpcClientIsClosed": {
+    "message": "Clientul RPC este închis"
+  },
+  "rpcCommandTimeout": {
+    "message": "Timpul de așteptare RPC a expirat pentru comanda $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Sesiunea CLI este închisă"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Caută this list",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

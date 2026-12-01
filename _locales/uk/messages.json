@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "uk",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Огляд"
+  },
+  "navArchive": {
+    "message": "Архів"
+  },
+  "navFiles": {
+    "message": "Файли"
+  },
+  "navConsole": {
+    "message": "Консоль"
+  },
+  "navRemote": {
+    "message": "Пульт"
+  },
+  "navNfc": {
+    "message": "Інструменти NFC"
+  },
+  "navPulse": {
+    "message": "Графік імпульсів"
+  },
+  "navInfrared": {
+    "message": "Інфрачервоне"
+  },
+  "navApps": {
+    "message": "Застосунки"
+  },
+  "fileTypeFile": {
+    "message": "файл"
+  },
+  "fileTypeDirectory": {
+    "message": "каталог"
+  },
+  "fileOpenFolder": {
+    "message": "Відкрити папку $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Завантажити $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Поділитися $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Запустити $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Перейменувати $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Видалити $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Назва кнопки $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Перемістити $NAME$ вгору",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Перемістити $NAME$ вниз",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Видалити $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Спочатку підключіть Flipper Zero"
+  },
+  "activityError": {
+    "message": "Помилка: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Підключено до $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Не вдалося отримати список файлів у сховищі"
+  },
+  "filesConfirmDelete": {
+    "message": "Видалити $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Нова назва"
+  },
+  "filesReadFailed": {
+    "message": "Не вдалося прочитати $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Завантажено $COUNT$ файл",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Завантажено $COUNT$ файлів",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "Синхронізовано $COUNT$ файл у сховищі браузера",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Синхронізовано $COUNT$ файлів у сховищі браузера",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "У кеші немає файлів."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nОчистити кеш браузера?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Кеш браузера очищено"
+  },
+  "filesMountFailed": {
+    "message": "Не вдалося підключити сховище Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Немає програми для відкриття файлів .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "$FILE$ завантажено в $APP$. Для керування перейдіть до режиму пульта.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "Готовий запис nonce: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "Готові записи nonce: $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Не знайдено коректних записів cuid/nonce."
+  },
+  "nfcLogInstructions": {
+    "message": "Перегляньте журнал Flipper у файлі /ext/nfc/.mfkey32.log або імпортуйте його вручну.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Спочатку завантажте журнал nonce"
+  },
+  "nfcCracking": {
+    "message": "Підбір ключів: $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Відновлено ключів: $COUNT$:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Відновлено ключів: $COUNT$:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Не вдалося відновити жодного ключа."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Відновлені ключі додано до користувацького словника Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "Дамп NFC коректний"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Тип файлу має бути 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "У дампі немає UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ містить некоректне шістнадцяткове значення.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Збережено $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ зразок",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ зразки",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ зразок · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ зразки · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Не вдалося порівняти версії прошивки."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Доступне оновлення."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Встановлена прошивка новіша за вибраний випуск."
+  },
+  "firmwareUpToDate": {
+    "message": "У вас установлено найновішу версію прошивки."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Установити з файлу"
+  },
+  "firmwareReinstall": {
+    "message": "Перевстановити прошивку"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Очікування перезавантаження Flipper."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Підключіть Flipper, щоб установити прошивку."
+  },
+  "firmwareChecking": {
+    "message": "Перевірка наявності оновлень…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Не вдалося перевірити наявність оновлень: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Перевірити наявність оновлень прошивки."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Модель пристрою невідома. Не можна вибрати віддалену прошивку."
+  },
+  "firmwareNoRelease": {
+    "message": "У цьому каналі немає сумісного випуску."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Не вдалося перевірити прошивку: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Не вдалося перевірити дозвіл на доступ до прошивки: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Виберіть архів прошивки .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Не вдалося перевірити прошивку"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Немає доступного сумісного файлу прошивки"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Зупинити поточну операцію Flipper і встановити цю прошивку?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Підключення Flipper змінилося до початку оновлення"
+  },
+  "firmwareStaging": {
+    "message": "Staging оновлення…"
+  },
+  "firmwarePreparing": {
+    "message": "Підготовка оновлення…"
+  },
+  "firmwareUpdating": {
+    "message": "Оновлення прошивки…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Оновлення прошивки… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Перезавантаження в режим оновлення…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Оновлення прошивки розпочато. FlipperDock повторно підключиться після перезавантаження."
+  },
+  "firmwareStartedManual": {
+    "message": "Оновлення прошивки розпочато. Після перезавантаження підключіться вручну."
+  },
+  "firmwareInstallFailed": {
+    "message": "Не вдалося встановити прошивку"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Потрібен дозвіл на доступ до сервера прошивок"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Каталог прошивки повернув статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Контрольна сума архіву прошивки не збігається"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Не вдалося визначити модель Flipper"
+  },
+  "firmwareNoManifest": {
+    "message": "В архіві прошивки немає маніфесту оновлення"
+  },
+  "firmwareRejected": {
+    "message": "Flipper відхилив оновлення: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Завантаження прошивки повернуло статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Цей браузер не підтримує архіви Gzip"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Небезпечний шлях в архіві прошивки: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Не вдалося підключитися"
+  },
+  "alertPlayed": {
+    "message": "Звуковий сигнал відтворено на Flipper"
+  },
+  "alertFailed": {
+    "message": "Не вдалося відтворити звуковий сигнал"
+  },
+  "detailsDevice": {
+    "message": "Пристрій Flipper"
+  },
+  "detailsTransport": {
+    "message": "Тип підключення"
+  },
+  "detailsSerial": {
+    "message": "послідовний порт"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Радіомодуль"
+  },
+  "detailsStorage": {
+    "message": "Сховище"
+  },
+  "detailsPower": {
+    "message": "Живлення"
+  },
+  "detailsOther": {
+    "message": "Інше"
+  },
+  "detailsProtobufVersion": {
+    "message": "Версія Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Не вдалося зберегти налаштування: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Не вдалося налаштувати автоматичне перепідключення: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Інфрачервоне"
+  },
+  "archiveTypeIbutton": {
+    "message": "iКнопка"
+  },
+  "archiveSend": {
+    "message": "Надіслати"
+  },
+  "archiveSending": {
+    "message": "Надсилання…"
+  },
+  "archiveEmulate": {
+    "message": "Емулювати"
+  },
+  "archiveEmulating": {
+    "message": "Емуляція…"
+  },
+  "archiveOpenRemote": {
+    "message": "Відкрити пульт"
+  },
+  "archiveRemoteOpen": {
+    "message": "Відкриття пульта…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Сигнал Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Картка NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Ключ RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "Ключ iButton"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "Кнопок: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "Кнопок: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "Кнопок: $COUNT$ · розкладка пульта",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "Кнопок: $COUNT$ · розкладка пульта",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Вилучити $NAME$ з обраного",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Додати $NAME$ до обраного",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Усі"
+  },
+  "archiveDeleted": {
+    "message": "Видалено"
+  },
+  "archiveSyncProgress": {
+    "message": "Синхронізація $CURRENT$ of $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Синхронізація з Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · офлайн-копія",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Не підключено"
+  },
+  "archiveSyncTitle": {
+    "message": "Синхронізувати ключі з Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Підключіть Flipper для синхронізації"
+  },
+  "archiveSyncing": {
+    "message": "Синхронізація"
+  },
+  "archiveSync": {
+    "message": "Синхронізувати"
+  },
+  "archiveAllKeys": {
+    "message": "Усі ключі"
+  },
+  "archiveDeletedKeys": {
+    "message": "Видалені ключі"
+  },
+  "archiveDetailsFor": {
+    "message": "Відомості про $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Відомості про ключ"
+  },
+  "archiveSearchEmpty": {
+    "message": "За запитом нічого не знайдено"
+  },
+  "archiveEmpty": {
+    "message": "Архів порожній"
+  },
+  "archiveConnect": {
+    "message": "Підключити Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Обраного поки немає"
+  },
+  "archiveNothingDeleted": {
+    "message": "Нічого не видалено"
+  },
+  "archiveNoKeys": {
+    "message": "Ключів поки немає"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Спробуйте іншу назву, протокол або примітку."
+  },
+  "archiveEmptyHint": {
+    "message": "Синхронізуйте пристрій, щоб перенести збережені ключі з Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Підключіть Flipper, щоб завантажити збережені ключі. Вони залишаться в браузері для перегляду офлайн."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Натисніть зірочку біля ключа, щоб додати його сюди."
+  },
+  "archiveNoKeysHint": {
+    "message": "Збережені на Flipper ключі з’являться тут після синхронізації."
+  },
+  "archiveDeviceBusy": {
+    "message": "Flipper зайнятий іншою операцією з архівом"
+  },
+  "archiveNeverSynced": {
+    "message": "Ще не синхронізовано"
+  },
+  "archiveSyncedNow": {
+    "message": "Щойно синхронізовано"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Синхронізовано $COUNT$ хв тому",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Синхронізовано $COUNT$ год тому",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Синхронізовано $COUNT$ дн тому",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "Пульт не містить кнопки $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "У цьому браузері неможливо поділитися ключем, тому його завантажено."
+  },
+  "archiveShareCancelled": {
+    "message": "Поширення скасовано або немає програми, через яку можна поділитися."
+  },
+  "archiveShareFailed": {
+    "message": "Не вдалося поділитися: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Ключ завантажено."
+  },
+  "archiveDownloadFailed": {
+    "message": "Не вдалося завантажити: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Вилучити з обраного"
+  },
+  "archiveAddFavorite": {
+    "message": "Додати до обраного"
+  },
+  "archiveRestoreKey": {
+    "message": "Відновити ключ"
+  },
+  "archiveChangesSaved": {
+    "message": "Зміни збережено тут і буде завантажено на Flipper під час наступної синхронізації."
+  },
+  "archiveConnectToSend": {
+    "message": "Підключіть Flipper, щоб передати цей ключ."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Підключіть Flipper, щоб емулювати цей ключ."
+  },
+  "archiveConnectedClose": {
+    "message": "Підключитиed · Закрити"
+  },
+  "archiveStarting": {
+    "message": "Запуск…"
+  },
+  "archiveStopping": {
+    "message": "Зупинення…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper зайнятий"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Частоту не дозволено"
+  },
+  "archiveActionFailed": {
+    "message": "Не вдалося виконати дію"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "На Flipper запущено інший застосунок. Закрийте його та спробуйте ще раз."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "У вашому регіоні Flipper не може передавати на цій частоті."
+  },
+  "archiveInvalidPath": {
+    "message": "Цей шлях не належить до архіву: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Ключ не знайдено"
+  },
+  "archiveNameEmpty": {
+    "message": "Ім’я не може бути порожнім"
+  },
+  "archiveNameExists": {
+    "message": "Ключ із назвою \"$NAME$\" уже існує",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Не вдалося прочитати файл інфрачервоного сигналу"
+  },
+  "infraredEditHint": {
+    "message": "Перейменуйте, видаліть або змініть порядок кнопок."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Блок $BLOCK$ має містити рівно $COUNT$ шістнадцятковий байт (наприклад, $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Блок $BLOCK$ має містити рівно $COUNT$ шістнадцяткових байтів (наприклад, $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Редагувати дамп $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "блоки"
+  },
+  "nfcRaw": {
+    "message": "сирі дані"
+  },
+  "nfcSector": {
+    "message": "Сектор $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Блок $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Кнопка"
+  },
+  "infraredShutter": {
+    "message": "Затвор"
+  },
+  "directionUp": {
+    "message": "Угору"
+  },
+  "directionDown": {
+    "message": "Униз"
+  },
+  "directionLeft": {
+    "message": "Ліворуч"
+  },
+  "directionRight": {
+    "message": "Праворуч"
+  },
+  "infraredVolumeUp": {
+    "message": "збільшити гучність"
+  },
+  "infraredVolumeDown": {
+    "message": "зменшити гучність"
+  },
+  "infraredChannelUp": {
+    "message": "наступний канал"
+  },
+  "infraredChannelDown": {
+    "message": "попередній канал"
+  },
+  "infraredVolumeShort": {
+    "message": "Гучн."
+  },
+  "infraredChannelShort": {
+    "message": "Канал"
+  },
+  "infraredPage": {
+    "message": "Сторінка $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Категорії"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Не вказано рівень каталогу інфрачервоних пристроїв"
+  },
+  "infraredDiscardChanges": {
+    "message": "Відхилити незбережені зміни цього пульта?"
+  },
+  "infraredBusy": {
+    "message": "Інша операція з інфрачервоним пристроєм уже виконується"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "Кнопок: $COUNT$ · Є незбережені зміни",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "Кнопок: $COUNT$ · Є незбережені зміни",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Завершити редагування"
+  },
+  "infraredEditingHint": {
+    "message": "Перейменуйте, видаліть або перемістіть кнопки. Зміни залишатимуться локальними, доки ви їх не збережете."
+  },
+  "infraredSendHint": {
+    "message": "Виберіть кнопку, щоб передати сигнал із Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Підключіть Flipper, щоб надсилати сигнали або зберегти цей пульт."
+  },
+  "infraredConnectFirst": {
+    "message": "Підключити a Flipper спочатку"
+  },
+  "infraredSent": {
+    "message": "Передано: $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Замінити $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Збережено to Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Завантаження розпочато."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Цей файл інфрачервоних сигналів Flipper не підтримується"
+  },
+  "infraredNoButtons": {
+    "message": "У цьому файлі інфрачервоних сигналів немає кнопок"
+  },
+  "infraredInvalidButton": {
+    "message": "У цьому файлі інфрачервоних сигналів є некоректна кнопка"
+  },
+  "pulseNoRawData": {
+    "message": "У файлі не знайдено зразків RAW_Data",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas не підтримується"
+  },
+  "infraredCatalogStatus": {
+    "message": "Каталог інфрачервоних пристроїв повернув статус $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Некоректна відповідь каталогу інфрачервоних пристроїв"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Некоректний список каталогу інфрачервоних пристроїв"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Некоректний запис каталогу інфрачервоних пристроїв"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Некоректний вміст файлу інфрачервоного пульта"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Не вдалося визначити версію RPC Flipper"
+  },
+  "infraredTemporaryExists": {
+    "message": "Тимчасовий файл інфрачервоного сигналу вже існує"
+  },
+  "infraredCloseFailed": {
+    "message": "Не вдалося закрити інфрачервоний пристрій: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Не вдалося видалити $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Протокол"
+  },
+  "fieldFrequency": {
+    "message": "Частота"
+  },
+  "fieldPreset": {
+    "message": "Попереднє налаштування"
+  },
+  "fieldBit": {
+    "message": "Біт"
+  },
+  "fieldKey": {
+    "message": "Ключ"
+  },
+  "fieldDuration": {
+    "message": "Тривалість"
+  },
+  "fieldKeyType": {
+    "message": "Тип ключа"
+  },
+  "fieldData": {
+    "message": "Дані"
+  },
+  "fieldDeviceType": {
+    "message": "Тип пристрою"
+  },
+  "fieldMifareClassicType": {
+    "message": "Тип Mifare Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Кнопкаs"
+  },
+  "fieldProtocols": {
+    "message": "Протоколи"
+  },
+  "deviceUnknown": {
+    "message": "Невідомо"
+  },
+  "deviceUnavailable": {
+    "message": "Недоступно"
+  },
+  "deviceStorageUsed": {
+    "message": "Використано $USED$ із $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "підключено через $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Некоректні дані nonce для MFKey"
+  },
+  "mfkeyNoKey": {
+    "message": "Не вдалося відновити ключ"
+  },
+  "mfkeyTimeout": {
+    "message": "Час очікування mfkey32 вичерпано"
+  },
+  "appsLoadCatalog": {
+    "message": "Завантажити каталог"
+  },
+  "appsRefresh": {
+    "message": "Оновити"
+  },
+  "appsUpdate": {
+    "message": "Оновити"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Не вдалося перевірити дозвіл на доступ до каталогу: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Перевірка оновлень недоступна: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Завантаження встановлених застосунків…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Завантаження встановлених застосунків… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Не вдалося прочитати список установлених застосунків: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Підключення пристрою змінилося"
+  },
+  "appsInstalling": {
+    "message": "Встановитиing $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Установлення $NAME$ завершено",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Установлення $NAME$ завершено. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Не вдалося встановити $NAME$: $ERROR$. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Оновлення $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Оновлення $NAME$ завершено",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Оновлення $NAME$ завершено. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Не вдалося оновити $NAME$: $ERROR$. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Видалення $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "$NAME$ видалено",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "$NAME$ видалено. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Не вдалося видалити $NAME$: $ERROR$. Оновіть список установлених застосунків, щоб він відповідав пристрою.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Оновіть список установлених застосунків, щоб він відповідав пристрою."
+  },
+  "appsMayHaveChanged": {
+    "message": "Список установлених застосунків міг змінитися. Оновіть його, щоб він відповідав пристрою."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Категорія застосунків недоступна"
+  },
+  "appsUpdatingProgress": {
+    "message": "Оновлення $CURRENT$ of $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Оновлено $UPDATED$ із $TOTAL$ застосунку.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Оновлено $UPDATED$ із $TOTAL$ застосунків.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Оновлено $UPDATED$ із $TOTAL$ застосунку. Не вдалося оновити $FAILURES$. Оновіть список установлених застосунків, щоб узгодити його з пристроєм.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Оновлено $UPDATED$ із $TOTAL$ застосунків. Не вдалося оновити $FAILURES$. Оновіть список установлених застосунків, щоб узгодити його з пристроєм.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Невідома категорія"
+  },
+  "appsLoadingCatalog": {
+    "message": "Завантаження каталогу…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Завантажте офіційний каталог, щоб переглянути застосунки."
+  },
+  "appsConnectToView": {
+    "message": "Підключіть Flipper Zero, щоб переглянути встановлені застосунки."
+  },
+  "appsLoadForUpdates": {
+    "message": "Завантажте каталог, щоб перевірити наявність оновлень."
+  },
+  "appsConfirmUninstall": {
+    "message": "Видалити $NAME$? Дані застосунку буде збережено.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Не вдалося відкрити $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Некоректна відповідь каталогу застосунків"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Неповна відповідь каталогу застосунків"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Неочікуване джерело ресурсу каталогу"
+  },
+  "catalogRequestFailed": {
+    "message": "Не вдалося отримати каталог застосунків (статус $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Некоректний список каталогу застосунків"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Модель/API прошивки пристрою недоступні; перевірити оновлення неможливо"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Некоректний шлях до маніфесту встановлення"
+  },
+  "catalogDuplicateManifest": {
+    "message": "На $PATH$ посилаються кілька маніфестів",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Залишився $COUNT$ застосунок: підключення пристрою змінилося",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Залишилося застосунків: $COUNT$; підключення пристрою змінилося",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Некоректна назва файлу застосунку"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Некоректне значення маніфесту"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "У підключеного пристрою немає метаданих моделі/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Некоректний шлях встановлення"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Не вдалося отримати збірку застосунку (статус $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Збірка застосунку не є коректним файлом FAP"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Не вдалося отримати піктограму застосунку (статус $STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Під час установлення буде перезаписано $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Не вдалося відновити $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Cleanвгору $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; відновлення не вдалося: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Застосунок установлено, але не вдалося видалити резервні копії: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Некоректний шлях до встановленого застосунку"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Застосунок видалено, але не вдалося видалити його маніфест: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Відкрити"
+  },
+  "appsInstall": {
+    "message": "Встановити"
+  },
+  "appsAll": {
+    "message": "Усі застосунки"
+  },
+  "appsUpdateAll": {
+    "message": "Оновити все ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Версія $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Версія невідома"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · оновлення недоступні",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock для Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Керуйте Flipper Zero, переглядайте його вміст, оновлюйте прошивку та використовуйте пристрій у Chrome і ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Відкрити FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Відкрити керування пультом у вікні"
+  },
+  "menuOpenConsole": {
+    "message": "Відкрити консоль у вікні"
+  },
+  "menuMountStorage": {
+    "message": "Підключити сховище Flipper у програмі «Файли»"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome не зміг створити вікно"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Перш ніж підключати сховище, підключіть Flipper у FlipperDock"
+  },
+  "menuMounted": {
+    "message": "Mounted $STORAGE$ in ChromeOS Файли",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Не вдалося підключити сховище: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Не вдалося відкрити вікно: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Підключити"
+  },
+  "disconnect": {
+    "message": "Від’єднати"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "connecting": {
+    "message": "Підключитиing…"
+  },
+  "disconnected": {
+    "message": "Від’єднано"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Стан підключення недоступний"
+  },
+  "connectionStatusFailed": {
+    "message": "Не вдалося отримати стан підключення: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Спосіб підключення"
+  },
+  "chooseDevice": {
+    "message": "Виберіть пристрій"
+  },
+  "remoteControlTitle": {
+    "message": "Керування пультом"
+  },
+  "deviceConsoleTitle": {
+    "message": "Консоль пристрою"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Архів",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Пошук ключів",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Пошук ключів, приміток і протоколів",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Категорії ключів",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Ключі",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Обране",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Очистити фільтри",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Синхронізувати зараз",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Сторінки пульта",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Є примітка",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Ще не синхронізовано",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Закрити відомості",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Key назва",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Перейменувати ключ",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Цей ключ позначено для видалення. Його буде вилучено з Flipper під час наступної синхронізації.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Піднесіть Flipper до зчитувача. Коли завершите, натисніть «Зупинити».",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Пульт",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Відкритиing on Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Підключіть Flipper, щоб скористатися цим пультом.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Відомості",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Копіювати",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Примітка",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Додайте примітку. Вона зберігатиметься в цьому браузері.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Скасувати",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Видалити ключ",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Натомість завантажити",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Записані дані",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Закрити",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Редагувати дамп",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Закрити редактор",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Дамп сирих даних",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Натисніть блок, щоб редагувати його",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Скасувати зміни",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Скасувати",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Зберегти зміни",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Скасувати",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Зберегти",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Редагувати кнопки",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "У пульта має бути принаймні одна кнопка з унікальною непорожньою назвою.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Компаньйон для Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Для початку підключіть Flipper Zero через USB або Bluetooth.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Відкрити Пульт Control",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Підключіть Flipper, щоб переглянути його екран.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Перезапустити трансляцію екрана",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Відтворити сигнал",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Mount in Файли",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Відомості про пристрій",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Додаткові відомості",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Прошивка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Дата збірки",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "SD-картка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Обладнання",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Радіо",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Акумулятор",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Оновлення прошивки",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Не завантажено",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Перевірити наявність оновлень прошивки.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Підготовка…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Перевірити наявність оновлень",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Установити прошивку",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Установити з файлу",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Додаткові параметри",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Стабільна (рекомендовано)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (попередній випуск)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Розробницька (нестабільна)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Перевірити локальний пакет",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Flipper файлs",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Оновити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Батьківська папка",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Синхронізувати папку локально",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Cached файлs",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Mount in ChromeOS Файли",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Поточний шлях Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Назва",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Тип",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Розмір",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Дії",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Консоль пристрою",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Термінал Flipper CLI",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Клавіша Tab надсилається пристрою. Натисніть Shift+Tab, щоб перемістити фокус із термінала.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Копіювати вивід",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "На весь екран",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Керування пультом",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Клавіатурне керування пультом",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Екран Flipper наживо",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Кнопки напрямку",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Угору",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Ліворуч",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Праворуч",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Униз",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Назад",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Зберегти знімок екрана",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Розблокувати Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Перезапустити трансляцію",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Стрілки, Enter і Escape або Backspace · утримуйте для довгого натискання",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Інструменти NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Підібрати ключі MFKey32 за nonce",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Завантажити з Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Відновити ключі",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Журнал nonce не завантажено.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Редагувати дамп NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Перевірити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Зберегти to Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Емулювати",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Редактор дампів NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Графік імпульсів",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Умістити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Імпортуйте файл Flipper Sub-GHz RAW, щоб переглянути послідовність імпульсів.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Перейти до основного вмісту",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Основний",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Активність",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Налаштування",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Виконується",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Закрити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Очистити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Продовжувати спроби, навіть коли вікна FlipperDock закриті. Можливість повторного підключення залежить від доступності браузера та пристрою.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Підключати вибране сховище після підключення пристрою.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Застосунки",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Списки застосунків",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Усі застосунки",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Встановитиed",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Пошук застосунків",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Сортувати застосунки",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "New оновлення",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Нові випуски",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Old оновлення",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Попередні випуски",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Категорії застосунків",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Застосунків не знайдено.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Оновити",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Відкрити",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Видалити",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Установлених застосунків не знайдено.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Завантажити ще",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Видалити",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Завантажити",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Поділитися",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Запустити",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Перейменувати",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Видалити",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Інфрачервоні пульти",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Перегляньте пульт із бібліотеки або відкрийте власний файл .ir.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Бібліотека пультів",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Назад",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Знайдіть пульт в офіційному інфрачервоному каталозі Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Переглянути бібліотеку",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Filter назваs",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Завантаження…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Повторити",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Відповідних записів не знайдено.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Ваш пульт",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Виберіть пульт із бібліотеки або відкрийте файл .ir, щоб переглянути його кнопки.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "У пульта має бути принаймні одна кнопка з унікальною непорожньою назвою.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Зберегти to Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Завантажити .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Поділитися",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Редагувати дамп",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Видалити",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Ключі A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Біти доступу",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Канал оновлень",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Випуск",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Завантажити",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Імпортувати журнал",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Відкрити дамп",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Відкрити файл .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Автоматично повторно підключати пристрої USB і Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Повторно підключатися у фоновому режимі",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Автоматично підключати сховище в ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Відкрити .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Полотно екрана недоступне",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Запуск трансляції екрана…"
+  },
+  "screenConnectionClosed": {
+    "message": "З’єднання з екраном закрито"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Очікування першого кадру екрана…"
+  },
+  "screenNoFrame": {
+    "message": "Кадр екрана не отримано."
+  },
+  "screenFullscreen": {
+    "message": "На весь екран"
+  },
+  "screenExitFullscreen": {
+    "message": "Вийти з повноекранного режиму"
+  },
+  "remoteConnectionClosed": {
+    "message": "З’єднання з пультом закрито"
+  },
+  "remoteNoFrame": {
+    "message": "Кадр екрана не отримано. Перезапустіть трансляцію або перевірте підключення Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Не вдалося зробити знімок екрана"
+  },
+  "screenInvalidFrame": {
+    "message": "Некоректний кадр екрана"
+  },
+  "screenInvalidFrameData": {
+    "message": "Некоректні дані кадру екрана"
+  },
+  "screenInvalidOrientation": {
+    "message": "Некоректна орієнтація екрана"
+  },
+  "consoleConnectUsb": {
+    "message": "Підключіть Flipper через USB, щоб скористатися консоллю."
+  },
+  "consoleOpening": {
+    "message": "Очікування завершення активних операцій і відкриття консолі…"
+  },
+  "consoleConnectionClosed": {
+    "message": "З’єднання з консоллю закрито"
+  },
+  "consoleActive": {
+    "message": "CLI активний. Інші операції з Flipper будуть недоступні, доки ви не закриєте цю сторінку."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Не можна закрити пульт, поки активний повноекранний режим."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Перехоплення Escape недоступне. Скористайтеся Backspace або кнопкою «Назад»."
+  },
+  "screenEscapeInstructions": {
+    "message": "Утримуйте Escape, щоб вийти з повноекранного режиму; для довгого натискання «Назад» утримуйте Backspace."
+  },
+  "screenEscapeFailed": {
+    "message": "Не вдалося перехопити Escape: $ERROR$. Скористайтеся Backspace або кнопкою «Назад».",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Не вдалося перейти в повноекранний режим: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Не вдалося вийти з повноекранного режиму: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Вузол підключення Flipper не відповідає"
+  },
+  "bridgePermissionRequired": {
+    "message": "Для цієї операції потрібен доступ до $ORIGIN$",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial недоступний у цьому браузері"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome не зберіг вибраний послідовний порт"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Сполучення через послідовний порт скасовано або не вдалося: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth недоступний у цьому браузері"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Виберіть Flipper у списку пристроїв. Не давайте йому заснути та підтвердьте однаковий числовий код у ChromeOS і на Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS не надав GATT-сервер для цього пристрою"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Підключення. Підтвердьте числовий код, показаний у ChromeOS і на Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS не вдалося завершити захищене сполучення з пристроєм $DEVICE$. Не вимикайте Flipper і підтвердьте код, коли з’явиться запит ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Сполучення завершено. Підключення до служби RPC Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "API пристроїв браузера недоступні"
+  },
+  "hostConnectFirst": {
+    "message": "Підключити to a Flipper спочатку"
+  },
+  "hostConnectionCancelled": {
+    "message": "Підключення скасовано"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Очікування авторизованого Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Очікування авторизованого Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Поки відкрита консоль, пристрій недоступний"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Перш ніж установлювати прошивку, закрийте інші трансляції екрана"
+  },
+  "hostUpdateBusy": {
+    "message": "Оновлення прошивки вже виконується"
+  },
+  "hostConsoleBusy": {
+    "message": "Консоль уже використовується в іншій вкладці"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Служба Bluetooth Flipper підтримує RPC, але не інтерактивний CLI. Підключіть пристрій через USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper від’єднався під час очікування RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Зупиніть трансляцію екрана, перш ніж відкрити консоль"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper від’єднано"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper від’єднався під час відкриття консолі"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Не вдалося відкрити CLI: $ERROR$; відновлення RPC завершилося помилкою: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Некоректний кадр екрана Flipper"
+  },
+  "hostCliNotActive": {
+    "message": "Сеанс CLI не активний у цій вкладці"
+  },
+  "hostInvalidCliInput": {
+    "message": "Некоректна команда CLI"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Закрийте консоль, щоб скористатися функціями RPC Flipper"
+  },
+  "hostUnknownCommand": {
+    "message": "Невідома команда Flipper: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Під час оновлення прошивки трансляція екрана недоступна"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Закрийте консоль, щоб скористатися пультом"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Фоновий вузол Flipper не відповідає. Перезавантажте розширення та знову відкрийте FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Не вдалося зареєструвати меню розширення: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Не вдалося автоматично підключити сховище Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Не вказано власника операції з прошивкою"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Не вказано власника операції"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Некоректна конфігурація повторного підключення"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Параметр автоматичного перепідключення має бути логічним значенням"
+  },
+  "offscreenConsoleGone": {
+    "message": "Вкладка консолі більше недоступна"
+  },
+  "offscreenRemoteGone": {
+    "message": "Вкладка пульта більше недоступна"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Немає авторизованого пристрою Flipper Bluetooth. Спочатку підключіть його через Bluetooth."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "цей Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS не вдалося встановити захищене з’єднання з $DEVICE$. Web Bluetooth не може самостійно ввести ключ доступу Flipper. Відкрийте налаштування Bluetooth у ChromeOS, за потреби забудьте цей Flipper, запустіть сполучення на Flipper і підтвердьте показаний PIN у налаштуваннях ChromeOS, а потім підключіться тут знову.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Сполучений пристрій не надає послугу послідовного зв’язку Flipper. Видаліть сполучення в ChromeOS і повторно сполучіть пристрій із Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Пристрій Bluetooth не підключено"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Не вдалося передати дані через Bluetooth"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Немає авторизованого послідовного порту Flipper. Скористайтеся кнопкою «Підключити», щоб надати доступ."
+  },
+  "serialOpenFailed": {
+    "message": "Не вдалося відкрити послідовний порт Flipper"
+  },
+  "serialNoStreams": {
+    "message": "Послідовний порт не має доступного потоку для читання чи запису"
+  },
+  "serialNotOpen": {
+    "message": "Послідовний порт не відкрито"
+  },
+  "serialWriteFailed": {
+    "message": "Не вдалося записати дані в послідовний порт"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "З’єднання з пристроєм під час операції закрито"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Немає доступного кореневого каталогу сховища Flipper для підключення"
+  },
+  "deviceInvalidInfo": {
+    "message": "Flipper не надав коректних відомостей про пристрій"
+  },
+  "deviceSdCard": {
+    "message": "SD-картка"
+  },
+  "deviceInternal": {
+    "message": "Внутрішнє сховище"
+  },
+  "providerMountUnavailable": {
+    "message": "На цій платформі недоступне підключення сховища до програми «Файли» ChromeOS"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Підключіть Flipper, перш ніж підключати сховище"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "З’єднання з Flipper втрачено"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Flipper не підтвердив запуск start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Клієнт RPC закрито"
+  },
+  "rpcClientIsClosed": {
+    "message": "Клієнт RPC закритий"
+  },
+  "rpcCommandTimeout": {
+    "message": "Час очікування команди RPC $ID$ вичерпано",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Сеанс CLI закрито"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Пошук у цьому списку",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

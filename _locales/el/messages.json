@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "el",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Επισκόπηση"
+  },
+  "navArchive": {
+    "message": "Αρχείο"
+  },
+  "navFiles": {
+    "message": "Αρχεία"
+  },
+  "navConsole": {
+    "message": "Κονσόλα"
+  },
+  "navRemote": {
+    "message": "Τηλεχειριστήριο"
+  },
+  "navNfc": {
+    "message": "Εργαλεία NFC"
+  },
+  "navPulse": {
+    "message": "Γράφημα παλμών"
+  },
+  "navInfrared": {
+    "message": "Υπέρυθρες"
+  },
+  "navApps": {
+    "message": "Εφαρμογές"
+  },
+  "fileTypeFile": {
+    "message": "αρχείο"
+  },
+  "fileTypeDirectory": {
+    "message": "φάκελος"
+  },
+  "fileOpenFolder": {
+    "message": "Άνοιγμα φακέλου $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Λήψη $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Κοινή χρήση $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Εκτέλεση $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Μετονομασία $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Διαγραφή $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Όνομα κουμπιού $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Μετακίνηση του $NAME$ προς τα πάνω",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Μετακίνηση του $NAME$ προς τα κάτω",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Διαγραφή του $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Συνδέστε πρώτα ένα Flipper Zero"
+  },
+  "activityError": {
+    "message": "Σφάλμα: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Συνδέθηκε στο $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Δεν ήταν δυνατή η εμφάνιση των αρχείων αποθήκευσης"
+  },
+  "filesConfirmDelete": {
+    "message": "Να διαγραφεί το $NAME$;",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Νέο όνομα"
+  },
+  "filesReadFailed": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση του $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Μεταφορτώθηκε $COUNT$ αρχείο",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Μεταφορτώθηκαν $COUNT$ αρχεία",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "Συγχρονίστηκε $COUNT$ αρχείο με τον χώρο αποθήκευσης του προγράμματος περιήγησης",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Συγχρονίστηκαν $COUNT$ αρχεία με τον χώρο αποθήκευσης του προγράμματος περιήγησης",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Δεν υπάρχουν αποθηκευμένα αρχεία."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nΝα εκκαθαριστεί η προσωρινή μνήμη του προγράμματος περιήγησης;",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Η προσωρινή μνήμη του προγράμματος περιήγησης διαγράφηκε"
+  },
+  "filesMountFailed": {
+    "message": "Δεν ήταν δυνατή η προσάρτηση του χώρου αποθήκευσης του Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Δεν υπάρχει διαθέσιμη εφαρμογή τηλεχειρισμού για το .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "Το $FILE$ φορτώθηκε στην εφαρμογή $APP$. Χρησιμοποιήστε την προβολή τηλεχειρισμού για να το χειριστείτε.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "Έτοιμη $COUNT$ καταγραφή nonce.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "Έτοιμες $COUNT$ καταγραφές nonce.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Δεν βρέθηκαν έγκυρες εγγραφές cuid/nonce."
+  },
+  "nfcLogInstructions": {
+    "message": "Διαβάστε το αρχείο καταγραφής του Flipper στη διαδρομή /ext/nfc/.mfkey32.log ή εισαγάγετέ το χειροκίνητα.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Φορτώστε πρώτα ένα αρχείο καταγραφής nonce"
+  },
+  "nfcCracking": {
+    "message": "Γίνεται ανάκτηση $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Ανακτήθηκε $COUNT$ κλειδί:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Ανακτήθηκαν $COUNT$ κλειδιά:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Δεν ανακτήθηκε κανένα κλειδί."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Τα ανακτημένα κλειδιά προστέθηκαν στο λεξικό χρήστη του Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "Η αποτύπωση NFC είναι έγκυρη"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Ο τύπος αρχείου πρέπει να είναι 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Η αποτύπωση δεν περιέχει UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "Το $BLOCK$ περιέχει μη έγκυρο δεκαεξαδικό αριθμό.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Αποθηκεύτηκε το $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ δείγμα",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ δείγματα",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ δείγμα · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ δείγματα · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Δεν είναι δυνατή η σύγκριση της έκδοσης υλικολογισμικού."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "Υπάρχει διαθέσιμη ενημέρωση."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Το εγκατεστημένο υλικολογισμικό είναι νεότερο από την επιλεγμένη έκδοση."
+  },
+  "firmwareUpToDate": {
+    "message": "Το υλικολογισμικό σας είναι ενημερωμένο."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Εγκατάσταση από αρχείο"
+  },
+  "firmwareReinstall": {
+    "message": "Επανεγκατάσταση υλικολογισμικού"
+  },
+  "firmwareWaitingReboot": {
+    "message": "Αναμονή για την επανεκκίνηση του Flipper."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Συνδέστε ένα Flipper για να εγκαταστήσετε υλικολογισμικό."
+  },
+  "firmwareChecking": {
+    "message": "Έλεγχος για ενημερώσεις…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Έλεγχος για ενημερώσεις υλικολογισμικού."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Ο στόχος της συσκευής είναι άγνωστος. Δεν είναι δυνατή η επιλογή απομακρυσμένου υλικολογισμικού."
+  },
+  "firmwareNoRelease": {
+    "message": "Δεν υπάρχει συμβατή έκδοση σε αυτό το κανάλι."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Ο έλεγχος υλικολογισμικού απέτυχε: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Δεν ήταν δυνατός ο έλεγχος των δικαιωμάτων υλικολογισμικού: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Επιλέξτε ένα πακέτο υλικολογισμικού .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Δεν ήταν δυνατός ο έλεγχος του υλικολογισμικού"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Δεν υπάρχει διαθέσιμο συμβατό αρχείο υλικολογισμικού"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Να διακοπεί η ενεργή εργασία του Flipper και να εγκατασταθεί αυτό το υλικολογισμικό;"
+  },
+  "firmwareConnectionChanged": {
+    "message": "Η σύνδεση του Flipper άλλαξε πριν ξεκινήσει η ενημέρωση"
+  },
+  "firmwareStaging": {
+    "message": "Προετοιμασία ενημέρωσης…"
+  },
+  "firmwarePreparing": {
+    "message": "Προετοιμασία ενημέρωσης…"
+  },
+  "firmwareUpdating": {
+    "message": "Ενημέρωση υλικολογισμικού…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Ενημέρωση υλικολογισμικού… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Επανεκκίνηση σε λειτουργία ενημέρωσης…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Η ενημέρωση υλικολογισμικού ξεκίνησε. Το FlipperDock θα επανασυνδεθεί μετά την επανεκκίνηση."
+  },
+  "firmwareStartedManual": {
+    "message": "Η ενημέρωση υλικολογισμικού ξεκίνησε. Επανασυνδεθείτε χειροκίνητα μετά την επανεκκίνηση."
+  },
+  "firmwareInstallFailed": {
+    "message": "Δεν ήταν δυνατή η εγκατάσταση του υλικολογισμικού"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "Απαιτείται άδεια πρόσβασης στον διακομιστή υλικολογισμικού"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "Ο κατάλογος υλικολογισμικού επέστρεψε $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Το άθροισμα ελέγχου του αρχείου υλικολογισμικού δεν ταιριάζει"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Ο στόχος του Flipper είναι άγνωστος"
+  },
+  "firmwareNoManifest": {
+    "message": "Το αρχείο υλικολογισμικού δεν περιέχει manifest ενημέρωσης"
+  },
+  "firmwareRejected": {
+    "message": "Το Flipper απέρριψε την ενημέρωση: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Η λήψη υλικολογισμικού επέστρεψε $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Αυτό το πρόγραμμα περιήγησης δεν υποστηρίζει αρχεία Gzip"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Μη ασφαλής διαδρομή στο αρχείο υλικολογισμικού: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Η σύνδεση απέτυχε"
+  },
+  "alertPlayed": {
+    "message": "Η ειδοποίηση αναπαράχθηκε στο Flipper"
+  },
+  "alertFailed": {
+    "message": "Δεν ήταν δυνατή η αναπαραγωγή της ειδοποίησης"
+  },
+  "detailsDevice": {
+    "message": "Συσκευή Flipper"
+  },
+  "detailsTransport": {
+    "message": "Μέσο σύνδεσης"
+  },
+  "detailsSerial": {
+    "message": "σειριακή σύνδεση"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Στοίβα ραδιοεπικοινωνίας"
+  },
+  "detailsStorage": {
+    "message": "Αποθηκευτικός χώρος"
+  },
+  "detailsPower": {
+    "message": "Τροφοδοσία"
+  },
+  "detailsOther": {
+    "message": "Άλλα"
+  },
+  "detailsProtobufVersion": {
+    "message": "Έκδοση Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση της ρύθμισης: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Δεν ήταν δυνατή η αρχικοποίηση της αυτόματης επανασύνδεσης: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Υπέρυθρες"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Αποστολή"
+  },
+  "archiveSending": {
+    "message": "Αποστολή…"
+  },
+  "archiveEmulate": {
+    "message": "Εξομοίωση"
+  },
+  "archiveEmulating": {
+    "message": "Εξομοίωση…"
+  },
+  "archiveOpenRemote": {
+    "message": "Άνοιγμα τηλεχειρισμού"
+  },
+  "archiveRemoteOpen": {
+    "message": "Άνοιγμα τηλεχειρισμού…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Σήμα Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Κάρτα NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Κλειδί RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "Κλειδί iButton"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ κουμπί",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ κουμπιά",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ κουμπί · διάταξη τηλεχειριστηρίου",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ κουμπιά · διάταξη τηλεχειριστηρίου",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Αφαίρεση του $NAME$ από τα αγαπημένα",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Προσθήκη του $NAME$ στα αγαπημένα",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Όλα"
+  },
+  "archiveDeleted": {
+    "message": "Διαγραμμένα"
+  },
+  "archiveSyncProgress": {
+    "message": "Συγχρονισμός $CURRENT$ από $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Συγχρονισμός με το Flipper σας…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · αντίγραφο εκτός σύνδεσης",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Δεν έχει συνδεθεί"
+  },
+  "archiveSyncTitle": {
+    "message": "Συγχρονισμός κλειδιών με το Flipper σας"
+  },
+  "archiveConnectToSync": {
+    "message": "Συνδέστε το Flipper για συγχρονισμό"
+  },
+  "archiveSyncing": {
+    "message": "Συγχρονισμός"
+  },
+  "archiveSync": {
+    "message": "Συγχρονισμός"
+  },
+  "archiveAllKeys": {
+    "message": "Όλα τα κλειδιά"
+  },
+  "archiveDeletedKeys": {
+    "message": "Διαγραμμένα κλειδιά"
+  },
+  "archiveDetailsFor": {
+    "message": "Λεπτομέρειες για το $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Λεπτομέρειες κλειδιού"
+  },
+  "archiveSearchEmpty": {
+    "message": "Δεν βρέθηκαν κλειδιά που να ταιριάζουν στην αναζήτησή σας"
+  },
+  "archiveEmpty": {
+    "message": "Το αρχείο σας είναι κενό"
+  },
+  "archiveConnect": {
+    "message": "Συνδέστε το Flipper σας"
+  },
+  "archiveNoFavorites": {
+    "message": "Δεν υπάρχουν ακόμη αγαπημένα"
+  },
+  "archiveNothingDeleted": {
+    "message": "Δεν έχει διαγραφεί τίποτα"
+  },
+  "archiveNoKeys": {
+    "message": "Δεν υπάρχουν ακόμη κλειδιά εδώ"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Δοκιμάστε άλλο όνομα, πρωτόκολλο ή σημείωση."
+  },
+  "archiveEmptyHint": {
+    "message": "Συγχρονίστε για να μεταφέρετε εδώ τα αποθηκευμένα κλειδιά σας από το Flipper."
+  },
+  "archiveConnectHint": {
+    "message": "Συνδεθείτε για να κατεβάσετε τα αποθηκευμένα κλειδιά σας. Θα παραμείνουν σε αυτό το πρόγραμμα περιήγησης για προβολή εκτός σύνδεσης."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Πατήστε το αστέρι σε ένα κλειδί για να το καρφιτσώσετε εδώ."
+  },
+  "archiveNoKeysHint": {
+    "message": "Τα κλειδιά που αποθηκεύετε στο Flipper θα εμφανιστούν εδώ μετά τον συγχρονισμό."
+  },
+  "archiveDeviceBusy": {
+    "message": "Το Flipper είναι απασχολημένο με άλλη λειτουργία αρχειοθέτησης"
+  },
+  "archiveNeverSynced": {
+    "message": "Δεν έχει συγχρονιστεί ποτέ"
+  },
+  "archiveSyncedNow": {
+    "message": "Συγχρονίστηκε μόλις τώρα"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Συγχρονίστηκε πριν από $COUNT$ λεπτά",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Συγχρονίστηκε πριν από $COUNT$ ώρες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Συγχρονίστηκε πριν από $COUNT$ ημέρες",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "Το $NAME$ δεν έχει οριστεί σε αυτό το τηλεχειριστήριο",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "Η κοινή χρήση δεν είναι διαθέσιμη σε αυτό το πρόγραμμα περιήγησης. Το κλειδί λήφθηκε αντί γι’ αυτό."
+  },
+  "archiveShareCancelled": {
+    "message": "Η κοινή χρήση ακυρώθηκε ή δεν ήταν διαθέσιμος προορισμός κοινής χρήσης."
+  },
+  "archiveShareFailed": {
+    "message": "Δεν ήταν δυνατή η κοινή χρήση: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "Το κλειδί λήφθηκε."
+  },
+  "archiveDownloadFailed": {
+    "message": "Δεν ήταν δυνατή η λήψη: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Αφαίρεση από τα αγαπημένα"
+  },
+  "archiveAddFavorite": {
+    "message": "Προσθήκη στα αγαπημένα"
+  },
+  "archiveRestoreKey": {
+    "message": "Επαναφορά κλειδιού"
+  },
+  "archiveChangesSaved": {
+    "message": "Οι αλλαγές αποθηκεύονται εδώ και θα μεταφορτωθούν στον επόμενο συγχρονισμό."
+  },
+  "archiveConnectToSend": {
+    "message": "Συνδέστε το Flipper για να στείλετε αυτό το κλειδί."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Συνδέστε το Flipper για να εξομοιώσετε αυτό το κλειδί."
+  },
+  "archiveConnectedClose": {
+    "message": "Συνδεδεμένο · Κλείσιμο"
+  },
+  "archiveStarting": {
+    "message": "Εκκίνηση…"
+  },
+  "archiveStopping": {
+    "message": "Διακοπή…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Το Flipper είναι απασχολημένο"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Η συχνότητα δεν επιτρέπεται"
+  },
+  "archiveActionFailed": {
+    "message": "Δεν ήταν δυνατή η ολοκλήρωση της ενέργειας"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Μια άλλη εφαρμογή εκτελείται στο Flipper. Κλείστε την και δοκιμάστε ξανά."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Δεν επιτρέπεται η μετάδοση σε αυτήν τη συχνότητα στην περιοχή του Flipper σας."
+  },
+  "archiveInvalidPath": {
+    "message": "Δεν είναι διαδρομή αρχείου: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Το κλειδί δεν βρέθηκε"
+  },
+  "archiveNameEmpty": {
+    "message": "Το όνομα δεν μπορεί να είναι κενό"
+  },
+  "archiveNameExists": {
+    "message": "Υπάρχει ήδη κλειδί με το όνομα «$NAME$»",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "Μη αναγνώσιμο αρχείο υπερύθρων"
+  },
+  "infraredEditHint": {
+    "message": "Μετονομάστε, αφαιρέστε ή αλλάξτε τη σειρά των κουμπιών."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Το μπλοκ $BLOCK$ πρέπει να έχει ακριβώς $COUNT$ byte σε δεκαεξαδική μορφή (π.χ. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Το μπλοκ $BLOCK$ πρέπει να έχει ακριβώς $COUNT$ byte σε δεκαεξαδική μορφή (π.χ. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Επεξεργασία αποτύπωσης $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "μπλοκ"
+  },
+  "nfcRaw": {
+    "message": "ακατέργαστα"
+  },
+  "nfcSector": {
+    "message": "Τομέας $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Μπλοκ $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Κουμπί"
+  },
+  "infraredShutter": {
+    "message": "Κλείστρο"
+  },
+  "directionUp": {
+    "message": "Πάνω"
+  },
+  "directionDown": {
+    "message": "Κάτω"
+  },
+  "directionLeft": {
+    "message": "Αριστερά"
+  },
+  "directionRight": {
+    "message": "Δεξιά"
+  },
+  "infraredVolumeUp": {
+    "message": "ένταση ήχου πάνω"
+  },
+  "infraredVolumeDown": {
+    "message": "ένταση ήχου κάτω"
+  },
+  "infraredChannelUp": {
+    "message": "επόμενο κανάλι"
+  },
+  "infraredChannelDown": {
+    "message": "προηγούμενο κανάλι"
+  },
+  "infraredVolumeShort": {
+    "message": "Ένταση"
+  },
+  "infraredChannelShort": {
+    "message": "Καν."
+  },
+  "infraredPage": {
+    "message": "Σελίδα $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Κατηγορίες"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Λείπει επίπεδο από τον κατάλογο υπερύθρων"
+  },
+  "infraredDiscardChanges": {
+    "message": "Να απορριφθούν οι μη αποθηκευμένες αλλαγές σε αυτό το τηλεχειριστήριο;"
+  },
+  "infraredBusy": {
+    "message": "Μια άλλη λειτουργία υπερύθρων βρίσκεται ήδη σε εξέλιξη"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ κουμπί · Μη αποθηκευμένες αλλαγές",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ κουμπιά · Μη αποθηκευμένες αλλαγές",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Ολοκλήρωση επεξεργασίας"
+  },
+  "infraredEditingHint": {
+    "message": "Μετονομάστε, αφαιρέστε ή μετακινήστε κουμπιά. Οι αλλαγές παραμένουν τοπικές μέχρι να αποθηκευτούν."
+  },
+  "infraredSendHint": {
+    "message": "Επιλέξτε ένα κουμπί για να στείλετε το σήμα από το Flipper σας."
+  },
+  "infraredConnectHint": {
+    "message": "Συνδέστε ένα Flipper για να στείλετε σήματα ή να αποθηκεύσετε αυτό το τηλεχειριστήριο."
+  },
+  "infraredConnectFirst": {
+    "message": "Συνδέστε πρώτα ένα Flipper"
+  },
+  "infraredSent": {
+    "message": "Το $NAME$ στάλθηκε.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Να αντικατασταθεί το $PATH$;",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Αποθηκεύτηκε στο Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Η λήψη ξεκίνησε."
+  },
+  "infraredUnsupportedFile": {
+    "message": "Μη υποστηριζόμενο αρχείο υπερύθρων Flipper"
+  },
+  "infraredNoButtons": {
+    "message": "Αυτό το αρχείο υπερύθρων δεν περιέχει κουμπιά"
+  },
+  "infraredInvalidButton": {
+    "message": "Αυτό το αρχείο υπερύθρων περιέχει μη έγκυρο κουμπί"
+  },
+  "pulseNoRawData": {
+    "message": "Δεν βρέθηκαν δείγματα RAW_Data σε αυτό το αρχείο",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Δεν υποστηρίζεται ο καμβάς"
+  },
+  "infraredCatalogStatus": {
+    "message": "Ο κατάλογος υπερύθρων επέστρεψε $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Μη έγκυρη απόκριση καταλόγου υπερύθρων"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Μη έγκυρη λίστα καταλόγου υπερύθρων"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Μη έγκυρη καταχώριση καταλόγου υπερύθρων"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Μη έγκυρο περιεχόμενο τηλεχειριστηρίου υπερύθρων"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Δεν είναι δυνατός ο προσδιορισμός της έκδοσης RPC του Flipper"
+  },
+  "infraredTemporaryExists": {
+    "message": "Υπάρχει ήδη προσωρινό αρχείο υπερύθρων"
+  },
+  "infraredCloseFailed": {
+    "message": "Δεν ήταν δυνατό το κλείσιμο των Υπερύθρων: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Δεν ήταν δυνατή η αφαίρεση του $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Πρωτόκολλο"
+  },
+  "fieldFrequency": {
+    "message": "Συχνότητα"
+  },
+  "fieldPreset": {
+    "message": "Προεπιλογή"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Κλειδί"
+  },
+  "fieldDuration": {
+    "message": "Διάρκεια"
+  },
+  "fieldKeyType": {
+    "message": "Τύπος κλειδιού"
+  },
+  "fieldData": {
+    "message": "Δεδομένα"
+  },
+  "fieldDeviceType": {
+    "message": "Τύπος συσκευής"
+  },
+  "fieldMifareClassicType": {
+    "message": "Τύπος MIFARE Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Κουμπιά"
+  },
+  "fieldProtocols": {
+    "message": "Πρωτόκολλα"
+  },
+  "deviceUnknown": {
+    "message": "Άγνωστο"
+  },
+  "deviceUnavailable": {
+    "message": "Μη διαθέσιμο"
+  },
+  "deviceStorageUsed": {
+    "message": "Σε χρήση: $USED$ / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "είναι συνδεδεμένο μέσω $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Μη έγκυρα δεδομένα nonce MFKey"
+  },
+  "mfkeyNoKey": {
+    "message": "Δεν ανακτήθηκε κανένα κλειδί"
+  },
+  "mfkeyTimeout": {
+    "message": "Έληξε το χρονικό όριο του mfkey32"
+  },
+  "appsLoadCatalog": {
+    "message": "Φόρτωση καταλόγου"
+  },
+  "appsRefresh": {
+    "message": "Ανανέωση"
+  },
+  "appsUpdate": {
+    "message": "Ενημέρωση"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Δεν ήταν δυνατός ο έλεγχος δικαιωμάτων καταλόγου: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Ο έλεγχος ενημερώσεων δεν είναι διαθέσιμος: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Φόρτωση εγκατεστημένων εφαρμογών…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Φόρτωση εγκατεστημένων εφαρμογών… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Δεν ήταν δυνατή η ανάγνωση των εγκατεστημένων εφαρμογών: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "Η σύνδεση της συσκευής άλλαξε"
+  },
+  "appsInstalling": {
+    "message": "Εγκατάσταση του $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Η εγκατάσταση του $NAME$ ολοκληρώθηκε",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Η εγκατάσταση του $NAME$ ολοκληρώθηκε. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Η εγκατάσταση του $NAME$ απέτυχε: $ERROR$. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Ενημέρωση του $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Η ενημέρωση του $NAME$ ολοκληρώθηκε",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Η ενημέρωση του $NAME$ ολοκληρώθηκε. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Η ενημέρωση του $NAME$ απέτυχε: $ERROR$. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Απεγκατάσταση του $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Η απεγκατάσταση του $NAME$ ολοκληρώθηκε",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Η απεγκατάσταση του $NAME$ ολοκληρώθηκε. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Η απεγκατάσταση του $NAME$ απέτυχε: $ERROR$. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα."
+  },
+  "appsMayHaveChanged": {
+    "message": "Οι εγκατεστημένες εφαρμογές ενδέχεται να έχουν αλλάξει. Ανανεώστε για να ενημερωθεί η λίστα."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Η κατηγορία εφαρμογής δεν είναι διαθέσιμη"
+  },
+  "appsUpdatingProgress": {
+    "message": "Ενημέρωση $CURRENT$ από $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Ενημερώθηκε $UPDATED$ από $TOTAL$ εφαρμογή.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Ενημερώθηκαν $UPDATED$ από $TOTAL$ εφαρμογές.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Ενημερώθηκε $UPDATED$ από $TOTAL$ εφαρμογή. Αποτυχίες: $FAILURES$. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Ενημερώθηκαν $UPDATED$ από $TOTAL$ εφαρμογές. Αποτυχίες: $FAILURES$. Ανανεώστε τις εγκατεστημένες εφαρμογές για να ενημερωθεί η λίστα.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Άγνωστη κατηγορία"
+  },
+  "appsLoadingCatalog": {
+    "message": "Φόρτωση καταλόγου…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Φορτώστε τον επίσημο κατάλογο για να περιηγηθείτε στις εφαρμογές."
+  },
+  "appsConnectToView": {
+    "message": "Συνδέστε ένα Flipper Zero για να δείτε τις εγκατεστημένες εφαρμογές."
+  },
+  "appsLoadForUpdates": {
+    "message": "Φορτώστε τον κατάλογο για να ελέγξετε για ενημερώσεις."
+  },
+  "appsConfirmUninstall": {
+    "message": "Να απεγκατασταθεί το $NAME$; Τα δεδομένα της εφαρμογής θα διατηρηθούν.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Δεν ήταν δυνατό το άνοιγμα του $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Μη έγκυρη απόκριση καταλόγου εφαρμογών"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Ελλιπής απόκριση καταλόγου εφαρμογών"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Μη αναμενόμενη προέλευση στοιχείου καταλόγου"
+  },
+  "catalogRequestFailed": {
+    "message": "Το αίτημα καταλόγου εφαρμογών απέτυχε ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Μη έγκυρη λίστα καταλόγου εφαρμογών"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Ο στόχος/API υλικολογισμικού της συσκευής δεν είναι διαθέσιμος· δεν είναι δυνατός ο έλεγχος ενημερώσεων"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Μη έγκυρη διαδρομή manifest εγκατάστασης"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Πολλά manifest αναφέρονται στη διαδρομή $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "Εφαρμογές που απομένουν: $COUNT$ — άλλαξε η σύνδεση της συσκευής",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "Εφαρμογές που απομένουν: $COUNT$ — άλλαξε η σύνδεση της συσκευής",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Μη έγκυρο όνομα αρχείου εφαρμογής"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Μη έγκυρη τιμή manifest"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Η συνδεδεμένη συσκευή δεν διαθέτει μεταδεδομένα στόχου/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Μη έγκυρη διαδρομή εγκατάστασης"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Το αίτημα δημιουργίας εφαρμογής απέτυχε ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "Η εφαρμογή που δημιουργήθηκε δεν είναι έγκυρο δυαδικό αρχείο FAP"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Το αίτημα εικονιδίου εφαρμογής απέτυχε ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "Η εγκατάσταση θα αντικαταστήσει το $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Επαναφορά του $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Εκκαθάριση του $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$· η ανάκτηση απέτυχε: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "Η εφαρμογή εγκαταστάθηκε, αλλά απέτυχε η εκκαθάριση του αντιγράφου ασφαλείας: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Μη έγκυρη διαδρομή εγκατεστημένης εφαρμογής"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "Η εφαρμογή αφαιρέθηκε, αλλά δεν ήταν δυνατή η αφαίρεση του manifest της: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Άνοιγμα"
+  },
+  "appsInstall": {
+    "message": "Εγκατάσταση"
+  },
+  "appsAll": {
+    "message": "Όλες οι εφαρμογές"
+  },
+  "appsUpdateAll": {
+    "message": "Ενημέρωση όλων ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Έκδοση $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Άγνωστη έκδοση"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Οι ενημερώσεις δεν είναι διαθέσιμες",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock για Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Διαχείριση, εξερεύνηση, ενημέρωση και χειρισμός του Flipper Zero από το Chrome και το ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Άνοιγμα του FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Άνοιγμα τηλεχειρισμού σε παράθυρο"
+  },
+  "menuOpenConsole": {
+    "message": "Άνοιγμα κονσόλας σε παράθυρο"
+  },
+  "menuMountStorage": {
+    "message": "Προσάρτηση του χώρου αποθήκευσης Flipper στο Files"
+  },
+  "menuWindowNotCreated": {
+    "message": "Το Chrome δεν δημιούργησε το παράθυρο"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Συνδέστε ένα Flipper στο FlipperDock πριν προσαρτήσετε τον χώρο αποθήκευσης"
+  },
+  "menuMounted": {
+    "message": "Ο χώρος αποθήκευσης $STORAGE$ προσαρτήθηκε στο ChromeOS Files",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Δεν ήταν δυνατή η προσάρτηση του χώρου αποθήκευσης: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Δεν ήταν δυνατό το άνοιγμα παραθύρου: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Σύνδεση"
+  },
+  "disconnect": {
+    "message": "Αποσύνδεση"
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "connecting": {
+    "message": "Σύνδεση…"
+  },
+  "disconnected": {
+    "message": "Αποσυνδεδεμένο"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Η κατάσταση σύνδεσης δεν είναι διαθέσιμη"
+  },
+  "connectionStatusFailed": {
+    "message": "Δεν ήταν δυνατή η λήψη της κατάστασης σύνδεσης: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Μέσο σύνδεσης"
+  },
+  "chooseDevice": {
+    "message": "Επιλογή συσκευής"
+  },
+  "remoteControlTitle": {
+    "message": "Τηλεχειρισμός"
+  },
+  "deviceConsoleTitle": {
+    "message": "Κονσόλα συσκευής"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Αρχείο",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Αναζήτηση κλειδιών",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Αναζήτηση κλειδιών, σημειώσεων και πρωτοκόλλων",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Κατηγορίες κλειδιών",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Κλειδιά",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Αγαπημένα",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Εκκαθάριση φίλτρων",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Συγχρονισμός τώρα",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Σελίδες τηλεχειριστηρίου",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Έχει σημείωση",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Δεν έχει συγχρονιστεί ακόμη",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Κλείσιμο λεπτομερειών",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Όνομα κλειδιού",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Μετονομασία κλειδιού",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Αυτό το κλειδί έχει διαγραφεί. Θα αφαιρεθεί από το Flipper σας στον επόμενο συγχρονισμό.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Κρατήστε το Flipper κοντά στη συσκευή ανάγνωσης. Πατήστε «Διακοπή» όταν τελειώσετε.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Τηλεχειριστήριο",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Άνοιγμα στο Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Συνδέστε το Flipper σας για να χρησιμοποιήσετε αυτό το τηλεχειριστήριο.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Λεπτομέρειες",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Αντιγραφή",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Σημείωση",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Προσθέστε μια σημείωση. Αποθηκεύεται σε αυτό το πρόγραμμα περιήγησης.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Ακύρωση",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Διαγραφή κλειδιού",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Λήψη αντί γι’ αυτό",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Καταγεγραμμένα δεδομένα",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Παράβλεψη",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Επεξεργασία αποτύπωσης",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Κλείσιμο επεξεργαστή",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Ακατέργαστη αποτύπωση",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Πατήστε ένα μπλοκ για να το επεξεργαστείτε",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Επαναφορά",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Ακύρωση",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Αποθήκευση αλλαγών",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Ακύρωση",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Αποθήκευση",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Επεξεργασία κουμπιών",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Ένα τηλεχειριστήριο χρειάζεται τουλάχιστον ένα κουμπί με μοναδικό, μη κενό όνομα.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Συνοδευτική εφαρμογή Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Συνδέστε ένα Flipper Zero μέσω USB ή Bluetooth για να ξεκινήσετε.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Άνοιγμα τηλεχειρισμού",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Συνδέστε ένα Flipper για να δείτε την οθόνη του.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Νέα προσπάθεια λήψης οθόνης",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Αναπαραγωγή ειδοποίησης",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Προσάρτηση στο Files",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Πληροφορίες συσκευής",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Σύνθετες λεπτομέρειες",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Υλικολογισμικό",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Ημερομηνία δημιουργίας",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "Κάρτα SD",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Υλικό",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Ραδιοεπικοινωνία",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Μπαταρία",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Ενημέρωση υλικολογισμικού",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Δεν έχει φορτωθεί",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Έλεγχος για ενημερώσεις υλικολογισμικού.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Προετοιμασία…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Έλεγχος για ενημερώσεις",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Εγκατάσταση υλικολογισμικού",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Εγκατάσταση από αρχείο",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Σύνθετες επιλογές",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Σταθερή (συνιστάται)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (προέκδοση)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Ανάπτυξη (ασταθής)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Έλεγχος τοπικού πακέτου",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "Αρχεία Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Ανανέωση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Γονικός φάκελος",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Τοπικός συγχρονισμός φακέλου",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "Αποθηκευμένα αρχεία",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Προσάρτηση στο ChromeOS Files",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Τρέχουσα διαδρομή Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Όνομα",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Τύπος",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Μέγεθος",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Ενέργειες",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Κονσόλα συσκευής",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Τερματικό CLI του Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Το Tab αποστέλλεται στη συσκευή. Πατήστε Shift+Tab για να μετακινήσετε την εστίαση έξω από το τερματικό.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Αντιγραφή εξόδου",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Πλήρης οθόνη",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Τηλεχειρισμός",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Είσοδος πληκτρολογίου τηλεχειρισμού",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Ζωντανή οθόνη Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Πλήκτρα κατεύθυνσης",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Πάνω",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Αριστερά",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Δεξιά",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Κάτω",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Πίσω",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Αποθήκευση στιγμιότυπου οθόνης",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Ξεκλείδωμα Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Επανάληψη ροής",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Πλήκτρα βέλους, Enter και Escape ή Backspace · Κρατήστε πατημένο για παρατεταμένο πάτημα",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Εργαλεία NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Ανάκτηση κλειδιών από nonce MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Φόρτωση από το Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Ανάκτηση κλειδιών",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Δεν έχει φορτωθεί αρχείο καταγραφής nonce.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Επεξεργασία αποτύπωσης NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Επικύρωση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Αποθήκευση στο Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Εξομοίωση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Επεξεργαστής αποτυπώσεων NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Γράφημα παλμών",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Προσαρμογή",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Εισαγάγετε ένα αρχείο Sub-GHz RAW του Flipper για να εξετάσετε την ακολουθία παλμών.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Μετάβαση στο κύριο περιεχόμενο",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Κύριες λειτουργίες",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Δραστηριότητα",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Ρυθμίσεις",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Σε εξέλιξη",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Κλείσιμο",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Εκκαθάριση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Συνεχίστε τις προσπάθειες όταν κλείνουν τα παράθυρα του FlipperDock. Η διαθεσιμότητα του προγράμματος περιήγησης και της συσκευής μπορεί να περιορίσει την επανασύνδεση.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Προσάρτηση του προτιμώμενου χώρου αποθήκευσης όταν συνδέεται μια συσκευή.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "Εφαρμογές",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Λίστες εφαρμογών",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Όλες οι εφαρμογές",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Εγκατεστημένες",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Αναζήτηση εφαρμογών",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Ταξινόμηση εφαρμογών",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Νέες ενημερώσεις",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Νέες εκδόσεις",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Παλαιότερες ενημερώσεις",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Παλαιότερες εκδόσεις",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Κατηγορίες εφαρμογών",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Δεν βρέθηκαν εφαρμογές.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Ενημέρωση",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Άνοιγμα",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Απεγκατάσταση",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Δεν βρέθηκαν εγκατεστημένες εφαρμογές.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Φόρτωση περισσότερων",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Διαγραφή",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Λήψη",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Κοινή χρήση",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Εκτέλεση",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Μετονομασία",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Διαγραφή",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Τηλεχειριστήρια υπερύθρων",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Περιηγηθείτε στα τηλεχειριστήρια ή ανοίξτε το δικό σας αρχείο .ir.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Βιβλιοθήκη τηλεχειριστηρίων",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Πίσω",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Βρείτε ένα τηλεχειριστήριο στον επίσημο κατάλογο υπερύθρων του Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Περιήγηση στη βιβλιοθήκη",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Φιλτράρισμα ονομάτων",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Φόρτωση…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Επανάληψη",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Δεν υπάρχουν αντίστοιχες καταχωρίσεις.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Το τηλεχειριστήριό σας",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Επιλέξτε ένα τηλεχειριστήριο από τη βιβλιοθήκη ή ανοίξτε ένα αρχείο .ir για να δείτε τα κουμπιά του.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Ένα τηλεχειριστήριο χρειάζεται τουλάχιστον ένα κουμπί με μοναδικό, μη κενό όνομα.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Αποθήκευση στο Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Λήψη .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Κοινή χρήση",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Επεξεργασία αποτύπωσης",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Διαγραφή",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Κλειδιά A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Bits πρόσβασης",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Κανάλι ενημερώσεων",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Έκδοση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Μεταφόρτωση",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Εισαγωγή αρχείου καταγραφής",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Άνοιγμα αποτύπωσης",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Άνοιγμα .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Αυτόματη επανασύνδεση συσκευών USB και Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Επανασύνδεση στο παρασκήνιο",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": " Αυτόματη προσάρτηση χώρου αποθήκευσης στο ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Άνοιγμα .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Ο καμβάς οθόνης δεν είναι διαθέσιμος",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Εκκίνηση ροής οθόνης…"
+  },
+  "screenConnectionClosed": {
+    "message": "Η σύνδεση οθόνης έκλεισε"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "Αναμονή για το πρώτο καρέ οθόνης…"
+  },
+  "screenNoFrame": {
+    "message": "Δεν λήφθηκε καρέ οθόνης."
+  },
+  "screenFullscreen": {
+    "message": "Πλήρης οθόνη"
+  },
+  "screenExitFullscreen": {
+    "message": "Έξοδος από την πλήρη οθόνη"
+  },
+  "remoteConnectionClosed": {
+    "message": "Η σύνδεση τηλεχειρισμού έκλεισε"
+  },
+  "remoteNoFrame": {
+    "message": "Δεν λήφθηκε καρέ οθόνης. Δοκιμάστε ξανά τη ροή ή ελέγξτε τη σύνδεση του Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Δεν ήταν δυνατή η δημιουργία στιγμιότυπου οθόνης"
+  },
+  "screenInvalidFrame": {
+    "message": "Μη έγκυρο καρέ οθόνης"
+  },
+  "screenInvalidFrameData": {
+    "message": "Μη έγκυρα δεδομένα καρέ οθόνης"
+  },
+  "screenInvalidOrientation": {
+    "message": "Μη έγκυρος προσανατολισμός οθόνης"
+  },
+  "consoleConnectUsb": {
+    "message": "Συνδέστε ένα Flipper μέσω USB για να χρησιμοποιήσετε την κονσόλα."
+  },
+  "consoleOpening": {
+    "message": "Αναμονή για την ολοκλήρωση ενεργών λειτουργιών και άνοιγμα της κονσόλας…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Η σύνδεση της κονσόλας έκλεισε"
+  },
+  "consoleActive": {
+    "message": "Το CLI είναι ενεργό. Δεν είναι διαθέσιμες άλλες λειτουργίες Flipper μέχρι να φύγετε από αυτήν τη σελίδα."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Δεν είναι δυνατή η έξοδος από το τηλεχειριστήριο όσο είναι ενεργή η πλήρης οθόνη."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Δεν είναι δυνατή η δέσμευση του πλήκτρου Escape. Χρησιμοποιήστε Backspace ή το κουμπί «Πίσω»."
+  },
+  "screenEscapeInstructions": {
+    "message": "Κρατήστε πατημένο το Escape για έξοδο από την πλήρη οθόνη· χρησιμοποιήστε το Backspace για παρατεταμένο πάτημα του κουμπιού «Πίσω»."
+  },
+  "screenEscapeFailed": {
+    "message": "Η δέσμευση του πλήκτρου Escape απέτυχε: $ERROR$. Χρησιμοποιήστε Backspace ή το κουμπί «Πίσω».",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Δεν ήταν δυνατή η μετάβαση σε πλήρη οθόνη: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Δεν ήταν δυνατή η έξοδος από την πλήρη οθόνη: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "Ο διακομιστής σύνδεσης Flipper δεν ανταποκρίθηκε"
+  },
+  "bridgePermissionRequired": {
+    "message": "Απαιτείται πρόσβαση στο $ORIGIN$ για αυτήν τη λειτουργία",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Το Web Serial δεν είναι διαθέσιμο σε αυτό το πρόγραμμα περιήγησης"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Το Chrome δεν διατήρησε την επιλεγμένη σειριακή θύρα"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Η σύζευξη σειριακής σύνδεσης ακυρώθηκε ή απέτυχε: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Το Web Bluetooth δεν είναι διαθέσιμο σε αυτό το πρόγραμμα περιήγησης"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Επιλέξτε το Flipper σας από τη λίστα. Αφήστε το ενεργοποιημένο και επιβεβαιώστε τον ίδιο αριθμητικό κωδικό στο ChromeOS και στο Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "Το ChromeOS δεν παρείχε διακομιστή GATT για αυτήν τη συσκευή"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Γίνεται σύνδεση. Επιβεβαιώστε τον αριθμητικό κωδικό που εμφανίζεται στο ChromeOS και στο Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "το Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "Το ChromeOS δεν μπόρεσε να ολοκληρώσει την ασφαλή σύζευξη με το $DEVICE$. Αφήστε το Flipper ενεργοποιημένο και επιβεβαιώστε τον αριθμητικό κωδικό όταν εμφανιστεί το μήνυμα στο ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Η σύζευξη ολοκληρώθηκε. Γίνεται σύνδεση στην υπηρεσία RPC του Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "Τα API συσκευών του προγράμματος περιήγησης δεν είναι διαθέσιμα"
+  },
+  "hostConnectFirst": {
+    "message": "Συνδεθείτε πρώτα σε ένα Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Η σύνδεση ακυρώθηκε"
+  },
+  "hostWaitingForFlipper": {
+    "message": "Αναμονή για εξουσιοδοτημένο Flipper…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "Αναμονή για εξουσιοδοτημένο Flipper… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Η συσκευή δεν είναι διαθέσιμη όσο είναι ενεργή η κονσόλα"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Κλείστε τις άλλες ζωντανές οθόνες πριν εγκαταστήσετε υλικολογισμικό"
+  },
+  "hostUpdateBusy": {
+    "message": "Μια ενημέρωση υλικολογισμικού βρίσκεται ήδη σε εξέλιξη"
+  },
+  "hostConsoleBusy": {
+    "message": "Η κονσόλα χρησιμοποιείται ήδη από άλλη καρτέλα"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Η υπηρεσία Bluetooth του Flipper υποστηρίζει RPC, όχι το διαδραστικό CLI. Συνδεθείτε μέσω USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Το Flipper αποσυνδέθηκε κατά την αναμονή για RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Διακόψτε τη ροή οθόνης πριν ανοίξετε την κονσόλα"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Το Flipper αποσυνδέθηκε"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Το Flipper αποσυνδέθηκε κατά το άνοιγμα της κονσόλας"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Δεν ήταν δυνατή η εκκίνηση του CLI: $ERROR$· απέτυχε η επαναφορά RPC: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Μη έγκυρο καρέ οθόνης Flipper"
+  },
+  "hostCliNotActive": {
+    "message": "Η συνεδρία CLI δεν είναι ενεργή σε αυτήν την καρτέλα"
+  },
+  "hostInvalidCliInput": {
+    "message": "Μη έγκυρη είσοδος CLI"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Κλείστε την κονσόλα για να χρησιμοποιήσετε τις λειτουργίες RPC του Flipper"
+  },
+  "hostUnknownCommand": {
+    "message": "Άγνωστη εντολή Flipper: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Η ροή οθόνης δεν είναι διαθέσιμη κατά την ενημέρωση υλικολογισμικού"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Κλείστε την κονσόλα για να χρησιμοποιήσετε το τηλεχειριστήριο"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "Ο παρασκηνιακός διακομιστής Flipper δεν ανταποκρίθηκε. Φορτώστε ξανά την επέκταση και ανοίξτε ξανά το FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Δεν ήταν δυνατή η εγγραφή του μενού επέκτασης: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Δεν ήταν δυνατή η αυτόματη προσάρτηση του χώρου αποθήκευσης Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Λείπει ο υπεύθυνος δραστηριότητας υλικολογισμικού"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Λείπει ο υπεύθυνος δραστηριότητας"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Μη έγκυρη ρύθμιση επανασύνδεσης"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "Η ρύθμιση αυτόματης επανασύνδεσης πρέπει να είναι λογική τιμή"
+  },
+  "offscreenConsoleGone": {
+    "message": "Η καρτέλα της κονσόλας δεν είναι πλέον διαθέσιμη"
+  },
+  "offscreenRemoteGone": {
+    "message": "Η καρτέλα του τηλεχειριστηρίου δεν είναι πλέον διαθέσιμη"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Δεν υπάρχει εξουσιοδοτημένη συσκευή Bluetooth Flipper. Πραγματοποιήστε πρώτα σύζευξη από τη λειτουργία «Σύνδεση»."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "αυτό το Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "Το ChromeOS δεν δημιούργησε ασφαλή σύζευξη με το $DEVICE$. Το Web Bluetooth δεν μπορεί να εισαγάγει το κλειδί πρόσβασης του Flipper. Ανοίξτε τις ρυθμίσεις Bluetooth του ChromeOS, καταργήστε τη σύζευξη με αυτό το Flipper αν χρειάζεται, ξεκινήστε τη σύζευξη από το Flipper, επιβεβαιώστε το PIN στις ρυθμίσεις ChromeOS και, στη συνέχεια, συνδεθείτε ξανά εδώ.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Η συζευγμένη συσκευή δεν παρέχει την υπηρεσία σειριακής σύνδεσης Flipper. Καταργήστε τη σύζευξη στο ChromeOS και πραγματοποιήστε ξανά σύζευξη με ένα Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Η συσκευή Bluetooth δεν είναι συνδεδεμένη"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Η εγγραφή μέσω Bluetooth απέτυχε"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Δεν υπάρχει εξουσιοδοτημένη σειριακή θύρα Flipper. Χρησιμοποιήστε τη λειτουργία «Σύνδεση» για να εκχωρήσετε πρόσβαση."
+  },
+  "serialOpenFailed": {
+    "message": "Δεν ήταν δυνατό το άνοιγμα της σειριακής θύρας Flipper"
+  },
+  "serialNoStreams": {
+    "message": "Η σειριακή θύρα δεν διαθέτει ροή ανάγνωσης ή εγγραφής"
+  },
+  "serialNotOpen": {
+    "message": "Η σειριακή θύρα δεν είναι ανοιχτή"
+  },
+  "serialWriteFailed": {
+    "message": "Η εγγραφή στη σειριακή θύρα απέτυχε"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Η σύνδεση δραστηριότητας συσκευής έκλεισε"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Δεν υπάρχει διαθέσιμη προσαρτήσιμη ρίζα αποθηκευτικού χώρου Flipper"
+  },
+  "deviceInvalidInfo": {
+    "message": "Το Flipper δεν επέστρεψε αξιοποιήσιμες πληροφορίες συσκευής"
+  },
+  "deviceSdCard": {
+    "message": "Κάρτα SD"
+  },
+  "deviceInternal": {
+    "message": "Εσωτερικός χώρος αποθήκευσης"
+  },
+  "providerMountUnavailable": {
+    "message": "Η προσάρτηση στο ChromeOS Files δεν είναι διαθέσιμη σε αυτήν την πλατφόρμα"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Συνδέστε ένα Flipper πριν προσαρτήσετε τον χώρο αποθήκευσης"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Η σύνδεση με το Flipper χάθηκε"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Το Flipper δεν επιβεβαίωσε την εντολή start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Ο πελάτης RPC έκλεισε"
+  },
+  "rpcClientIsClosed": {
+    "message": "Ο πελάτης RPC είναι κλειστός"
+  },
+  "rpcCommandTimeout": {
+    "message": "Λήξη χρονικού ορίου RPC για την εντολή $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Η συνεδρία CLI έκλεισε"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Αναζήτηση σε αυτήν τη λίστα",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}

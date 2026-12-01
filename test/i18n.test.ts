@@ -29,6 +29,28 @@ test("localized messages forward substitutions and reject missing keys", () => {
   }
 })
 
+test("English messages are used when Chrome localization is unavailable or fails", () => {
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  const originalWarn = console.warn
+  Object.defineProperty(globalThis, "chrome", { configurable: true, value: undefined })
+
+  try {
+    assert.equal(message("navOverview"), "Overview")
+    assert.equal(message("fileDelete", "capture.sub"), "Delete capture.sub")
+
+    Object.defineProperty(globalThis, "chrome", {
+      configurable: true,
+      value: { i18n: { getMessage: () => { throw new Error("localization unavailable") } } }
+    })
+    console.warn = () => {}
+    assert.equal(message("filesReadFailed", "/ext/file.txt"), "Unable to read /ext/file.txt")
+  } finally {
+    console.warn = originalWarn
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
+  }
+})
+
 test("literal message lookups exist in the default locale", () => {
   const catalog = JSON.parse(readFileSync(new URL("../_locales/en/messages.json", import.meta.url), "utf8")) as Record<string, { message: string }>
   const scan = (directory: string): void => {

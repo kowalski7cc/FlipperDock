@@ -1,0 +1,2917 @@
+{
+  "documentLanguage": {
+    "message": "it",
+    "description": "BCP 47 language tag for this translation."
+  },
+  "documentDirection": {
+    "message": "ltr",
+    "description": "Text direction for this translation: ltr or rtl."
+  },
+  "appTitle": {
+    "message": "FlipperDock"
+  },
+  "navOverview": {
+    "message": "Panoramica"
+  },
+  "navArchive": {
+    "message": "Archivio"
+  },
+  "navFiles": {
+    "message": "File"
+  },
+  "navConsole": {
+    "message": "Console"
+  },
+  "navRemote": {
+    "message": "Telecomando"
+  },
+  "navNfc": {
+    "message": "Strumenti NFC"
+  },
+  "navPulse": {
+    "message": "Analizzatore di impulsi"
+  },
+  "navInfrared": {
+    "message": "Infrarossi"
+  },
+  "navApps": {
+    "message": "App"
+  },
+  "fileTypeFile": {
+    "message": "file"
+  },
+  "fileTypeDirectory": {
+    "message": "cartella"
+  },
+  "fileOpenFolder": {
+    "message": "Apri la cartella $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Documents"
+      }
+    }
+  },
+  "fileDownload": {
+    "message": "Scarica $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileShare": {
+    "message": "Condividi $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRun": {
+    "message": "Esegui $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileRename": {
+    "message": "Rinomina $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "fileDelete": {
+    "message": "Elimina $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "sample.txt"
+      }
+    }
+  },
+  "infraredButtonName": {
+    "message": "Nome del pulsante $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "infraredMoveUp": {
+    "message": "Sposta $NAME$ in alto",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredMoveDown": {
+    "message": "Sposta $NAME$ in basso",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "infraredDelete": {
+    "message": "Elimina $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1",
+        "example": "Power"
+      }
+    }
+  },
+  "connectFlipperFirst": {
+    "message": "Collega prima un Flipper Zero"
+  },
+  "activityError": {
+    "message": "Errore: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityConnected": {
+    "message": "Connesso a $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "activityEntry": {
+    "message": "$TIME$ — $TEXT$",
+    "placeholders": {
+      "time": {
+        "content": "$1"
+      },
+      "text": {
+        "content": "$2"
+      }
+    }
+  },
+  "activityMfkeyError": {
+    "message": "MFKey: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesListFailed": {
+    "message": "Impossibile elencare lo spazio di archiviazione"
+  },
+  "filesConfirmDelete": {
+    "message": "Eliminare $NAME$?",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesNewName": {
+    "message": "Nuovo nome"
+  },
+  "filesReadFailed": {
+    "message": "Impossibile leggere $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedOne": {
+    "message": "Caricato $COUNT$ file",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesUploadedMany": {
+    "message": "Caricati $COUNT$ file",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedOne": {
+    "message": "Sincronizzato $COUNT$ file nell'archivio del browser",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesSynchronizedMany": {
+    "message": "Sincronizzati $COUNT$ file nell'archivio del browser",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheEmpty": {
+    "message": "Nessun file nella cache."
+  },
+  "filesConfirmClearCache": {
+    "message": "$FILES$\n\nSvuotare la cache del browser?",
+    "placeholders": {
+      "files": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesCacheCleared": {
+    "message": "Cache del browser svuotata"
+  },
+  "filesMountFailed": {
+    "message": "Impossibile montare lo spazio di archiviazione del Flipper"
+  },
+  "filesNoRemoteApp": {
+    "message": "Nessuna applicazione remota disponibile per .$EXTENSION$",
+    "placeholders": {
+      "extension": {
+        "content": "$1"
+      }
+    }
+  },
+  "filesLoadedInRemoteApp": {
+    "message": "File $FILE$ caricato in $APP$. Usa la vista di controllo remoto per interagire.",
+    "placeholders": {
+      "file": {
+        "content": "$1"
+      },
+      "app": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcCapturesOne": {
+    "message": "$COUNT$ acquisizione di nonce pronta.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcCapturesMany": {
+    "message": "$COUNT$ acquisizioni di nonce pronte.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcNoCaptures": {
+    "message": "Non sono stati trovati record validi di cuid/nonce."
+  },
+  "nfcLogInstructions": {
+    "message": "Leggi il log del Flipper in /ext/nfc/.mfkey32.log oppure importalo manualmente.",
+    "description": "The file path is literal and must not be translated."
+  },
+  "nfcLoadLogFirst": {
+    "message": "Carica prima un log di nonce"
+  },
+  "nfcCracking": {
+    "message": "Recupero in corso $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredOne": {
+    "message": "Recuperata $COUNT$ chiave:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcRecoveredMany": {
+    "message": "Recuperate $COUNT$ chiavi:\n$KEYS$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "keys": {
+        "content": "$2"
+      }
+    }
+  },
+  "nfcNoneRecovered": {
+    "message": "Nessuna chiave recuperata."
+  },
+  "nfcDictionaryUpdated": {
+    "message": "Chiavi recuperate aggiunte al dizionario utente del Flipper"
+  },
+  "nfcDumpValid": {
+    "message": "Il dump NFC è valido"
+  },
+  "nfcInvalidFiletype": {
+    "message": "Il tipo di file deve essere 'Flipper NFC device'.",
+    "description": "Filetype and Flipper NFC device are literal fields in the NFC file format."
+  },
+  "nfcMissingUid": {
+    "message": "Il dump non contiene un UID."
+  },
+  "nfcInvalidBlockHex": {
+    "message": "$BLOCK$ contiene caratteri esadecimali non validi.",
+    "placeholders": {
+      "block": {
+        "content": "$1",
+        "example": "Block 0"
+      }
+    }
+  },
+  "fileSaved": {
+    "message": "Salvato $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesOne": {
+    "message": "$COUNT$ campione",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSamplesMany": {
+    "message": "$COUNT$ campioni",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pulseSampleFrequencyOne": {
+    "message": "$COUNT$ campione · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "pulseSampleFrequencyMany": {
+    "message": "$COUNT$ campioni · $FREQUENCY$ Hz",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "frequency": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareSelected": {
+    "message": "$CHANNEL$ · $VERSION$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      },
+      "version": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareVersionDate": {
+    "message": "$VERSION$ · $DATE$",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      },
+      "date": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareOutputProgress": {
+    "message": "$CURRENT$/$TOTAL$ $LABEL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "label": {
+        "content": "$3"
+      }
+    }
+  },
+  "firmwareCannotCompare": {
+    "message": "Impossibile confrontare la versione del firmware."
+  },
+  "firmwareUpdateAvailable": {
+    "message": "È disponibile un aggiornamento."
+  },
+  "firmwareInstalledNewer": {
+    "message": "Il firmware installato è più recente della versione selezionata."
+  },
+  "firmwareUpToDate": {
+    "message": "Il firmware è aggiornato."
+  },
+  "firmwareInstallFromFile": {
+    "message": "Installa da file"
+  },
+  "firmwareReinstall": {
+    "message": "Reinstalla il firmware"
+  },
+  "firmwareWaitingReboot": {
+    "message": "In attesa del riavvio del Flipper."
+  },
+  "firmwareConnectToInstall": {
+    "message": "Collega un Flipper per installare il firmware."
+  },
+  "firmwareChecking": {
+    "message": "Ricerca aggiornamenti in corso…"
+  },
+  "firmwareCheckFailed": {
+    "message": "Impossibile cercare aggiornamenti: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareCheckPrompt": {
+    "message": "Verifica la disponibilità di aggiornamenti del firmware."
+  },
+  "firmwareTargetUnknown": {
+    "message": "Destinazione del dispositivo sconosciuta. Non è possibile selezionare il firmware remoto."
+  },
+  "firmwareNoRelease": {
+    "message": "Nessuna versione compatibile disponibile in questo canale."
+  },
+  "firmwareCheckLogFailed": {
+    "message": "Ricerca del firmware non riuscita: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwarePermissionCheckFailed": {
+    "message": "Impossibile verificare l'autorizzazione del firmware: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChooseBundle": {
+    "message": "Scegli un pacchetto firmware .tgz"
+  },
+  "firmwareInspectFailed": {
+    "message": "Impossibile esaminare il firmware"
+  },
+  "firmwareNoCompatibleFile": {
+    "message": "Nessun file firmware compatibile disponibile"
+  },
+  "firmwareConfirmInstall": {
+    "message": "Interrompere il flusso di lavoro Flipper attivo e installare questo firmware?"
+  },
+  "firmwareConnectionChanged": {
+    "message": "La connessione al Flipper è cambiata prima dell'avvio dell'aggiornamento"
+  },
+  "firmwareStaging": {
+    "message": "Preparazione aggiornamento…"
+  },
+  "firmwarePreparing": {
+    "message": "Preparazione aggiornamento…"
+  },
+  "firmwareUpdating": {
+    "message": "Aggiornamento del firmware…"
+  },
+  "firmwareUpdatingProgress": {
+    "message": "Aggiornamento del firmware… $CURRENT$/$TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "firmwareRebooting": {
+    "message": "Riavvio in modalità aggiornamento…"
+  },
+  "firmwareStartedReconnect": {
+    "message": "Aggiornamento del firmware avviato. FlipperDock si riconnetterà dopo il riavvio."
+  },
+  "firmwareStartedManual": {
+    "message": "Aggiornamento del firmware avviato. Riconnettiti manualmente dopo il riavvio."
+  },
+  "firmwareInstallFailed": {
+    "message": "Impossibile installare il firmware"
+  },
+  "firmwareServerPermissionRequired": {
+    "message": "È necessaria l'autorizzazione ad accedere al server del firmware"
+  },
+  "firmwareDirectoryStatus": {
+    "message": "La directory del firmware ha restituito $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareChecksumMismatch": {
+    "message": "Checksum dell'archivio firmware non corrispondente"
+  },
+  "firmwareDeviceTargetUnknown": {
+    "message": "Destinazione del Flipper sconosciuta"
+  },
+  "firmwareNoManifest": {
+    "message": "L'archivio firmware non contiene un manifest di aggiornamento"
+  },
+  "firmwareRejected": {
+    "message": "Il Flipper ha rifiutato l'aggiornamento: $RESULT$",
+    "placeholders": {
+      "result": {
+        "content": "$1"
+      }
+    }
+  },
+  "firmwareDownloadStatus": {
+    "message": "Il download del firmware ha restituito $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveGzipUnsupported": {
+    "message": "Gli archivi Gzip non sono supportati da questo browser"
+  },
+  "archiveUnsafeFirmwarePath": {
+    "message": "Percorso non sicuro nell'archivio firmware: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "connectionFailed": {
+    "message": "Connessione non riuscita"
+  },
+  "alertPlayed": {
+    "message": "Avviso riprodotto sul Flipper"
+  },
+  "alertFailed": {
+    "message": "Impossibile riprodurre l'avviso"
+  },
+  "detailsDevice": {
+    "message": "Dispositivo Flipper"
+  },
+  "detailsTransport": {
+    "message": "Trasporto"
+  },
+  "detailsSerial": {
+    "message": "seriale"
+  },
+  "detailsBluetooth": {
+    "message": "Bluetooth"
+  },
+  "detailsRadio": {
+    "message": "Stack radio"
+  },
+  "detailsStorage": {
+    "message": "Spazio di archiviazione"
+  },
+  "detailsPower": {
+    "message": "Alimentazione"
+  },
+  "detailsOther": {
+    "message": "Altro"
+  },
+  "detailsProtobufVersion": {
+    "message": "Versione Protobuf"
+  },
+  "settingsSaveFailed": {
+    "message": "Impossibile salvare l'impostazione: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "autoReconnectInitFailed": {
+    "message": "Impossibile inizializzare la riconnessione automatica: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveTypeSubghz": {
+    "message": "Sub-GHz"
+  },
+  "archiveTypeNfc": {
+    "message": "NFC"
+  },
+  "archiveTypeRfid": {
+    "message": "RFID 125"
+  },
+  "archiveTypeInfrared": {
+    "message": "Infrarossi"
+  },
+  "archiveTypeIbutton": {
+    "message": "iButton"
+  },
+  "archiveSend": {
+    "message": "Invia"
+  },
+  "archiveSending": {
+    "message": "Invio in corso…"
+  },
+  "archiveEmulate": {
+    "message": "Emula"
+  },
+  "archiveEmulating": {
+    "message": "Emulazione in corso…"
+  },
+  "archiveOpenRemote": {
+    "message": "Apri telecomando"
+  },
+  "archiveRemoteOpen": {
+    "message": "Apertura telecomando…"
+  },
+  "archiveSubghzSignal": {
+    "message": "Segnale Sub-GHz"
+  },
+  "archiveUid": {
+    "message": "UID $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNfcCard": {
+    "message": "Tessera NFC"
+  },
+  "archiveRfidKey": {
+    "message": "Chiave RFID"
+  },
+  "archiveIbuttonKey": {
+    "message": "Chiave iButton"
+  },
+  "archiveRemoteButtonsOne": {
+    "message": "$COUNT$ pulsante",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsMany": {
+    "message": "$COUNT$ pulsanti",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutOne": {
+    "message": "$COUNT$ pulsante · layout telecomando",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonsLayoutMany": {
+    "message": "$COUNT$ pulsanti · layout telecomando",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveNamedFavorite": {
+    "message": "Rimuovi $NAME$ dai preferiti",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAddNamedFavorite": {
+    "message": "Aggiungi $NAME$ ai preferiti",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveAll": {
+    "message": "Tutti"
+  },
+  "archiveDeleted": {
+    "message": "Eliminati"
+  },
+  "archiveSyncProgress": {
+    "message": "Sincronizzazione di $CURRENT$ su $TOTAL$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "archiveSyncingWithDevice": {
+    "message": "Sincronizzazione con il Flipper…"
+  },
+  "archiveOfflineCopy": {
+    "message": "$STATUS$ · copia offline",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveNotConnected": {
+    "message": "Non connesso"
+  },
+  "archiveSyncTitle": {
+    "message": "Sincronizza le chiavi con il Flipper"
+  },
+  "archiveConnectToSync": {
+    "message": "Collega il Flipper per sincronizzare"
+  },
+  "archiveSyncing": {
+    "message": "Sincronizzazione in corso"
+  },
+  "archiveSync": {
+    "message": "Sincronizza"
+  },
+  "archiveAllKeys": {
+    "message": "Tutte le chiavi"
+  },
+  "archiveDeletedKeys": {
+    "message": "Chiavi eliminate"
+  },
+  "archiveDetailsFor": {
+    "message": "Dettagli di $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyDetails": {
+    "message": "Dettagli chiave"
+  },
+  "archiveSearchEmpty": {
+    "message": "Nessuna chiave corrisponde alla ricerca"
+  },
+  "archiveEmpty": {
+    "message": "L'archivio è vuoto"
+  },
+  "archiveConnect": {
+    "message": "Collega il Flipper"
+  },
+  "archiveNoFavorites": {
+    "message": "Ancora nessun preferito"
+  },
+  "archiveNothingDeleted": {
+    "message": "Nessun elemento eliminato"
+  },
+  "archiveNoKeys": {
+    "message": "Ancora nessuna chiave"
+  },
+  "archiveSearchEmptyHint": {
+    "message": "Prova con un altro nome, protocollo o nota."
+  },
+  "archiveEmptyHint": {
+    "message": "Sincronizza per importare dal Flipper le chiavi salvate."
+  },
+  "archiveConnectHint": {
+    "message": "Collegati per scaricare le chiavi salvate. Verranno conservate in questo browser per la consultazione offline."
+  },
+  "archiveNoFavoritesHint": {
+    "message": "Tocca la stella su una chiave per aggiungerla qui."
+  },
+  "archiveNoKeysHint": {
+    "message": "Le chiavi salvate sul Flipper compariranno qui dopo una sincronizzazione."
+  },
+  "archiveDeviceBusy": {
+    "message": "Il Flipper è occupato con un'altra operazione dell'archivio"
+  },
+  "archiveNeverSynced": {
+    "message": "Mai sincronizzato"
+  },
+  "archiveSyncedNow": {
+    "message": "Sincronizzato ora"
+  },
+  "archiveSyncedMinutes": {
+    "message": "Sincronizzato $COUNT$ min fa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedHours": {
+    "message": "Sincronizzato $COUNT$ h fa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveSyncedDays": {
+    "message": "Sincronizzato $COUNT$ giorni fa",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoteButtonUndefined": {
+    "message": "$NAME$ non è definito in questo telecomando",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveShareDownloaded": {
+    "message": "La condivisione non è disponibile in questo browser. La chiave è stata scaricata."
+  },
+  "archiveShareCancelled": {
+    "message": "Condivisione annullata o nessuna destinazione disponibile."
+  },
+  "archiveShareFailed": {
+    "message": "Impossibile condividere: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveDownloaded": {
+    "message": "La chiave è stata scaricata."
+  },
+  "archiveDownloadFailed": {
+    "message": "Impossibile scaricare: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveRemoveFavorite": {
+    "message": "Rimuovi dai preferiti"
+  },
+  "archiveAddFavorite": {
+    "message": "Aggiungi ai preferiti"
+  },
+  "archiveRestoreKey": {
+    "message": "Ripristina chiave"
+  },
+  "archiveChangesSaved": {
+    "message": "Le modifiche sono salvate qui e verranno caricate alla prossima sincronizzazione."
+  },
+  "archiveConnectToSend": {
+    "message": "Collega il Flipper per inviare questa chiave."
+  },
+  "archiveConnectToEmulate": {
+    "message": "Collega il Flipper per emulare questa chiave."
+  },
+  "archiveConnectedClose": {
+    "message": "Connesso · Chiudi"
+  },
+  "archiveStarting": {
+    "message": "Avvio…"
+  },
+  "archiveStopping": {
+    "message": "Arresto…"
+  },
+  "archiveFlipperBusy": {
+    "message": "Flipper occupato"
+  },
+  "archiveFrequencyDenied": {
+    "message": "Frequenza non consentita"
+  },
+  "archiveActionFailed": {
+    "message": "Impossibile completare l'operazione"
+  },
+  "archiveAnotherAppRunning": {
+    "message": "Un'altra app è in esecuzione sul Flipper. Chiudila e riprova."
+  },
+  "archiveFrequencyForbidden": {
+    "message": "Questa frequenza non può essere trasmessa nella regione del Flipper."
+  },
+  "archiveInvalidPath": {
+    "message": "Non è un percorso dell'archivio: $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "archiveKeyNotFound": {
+    "message": "Chiave non trovata"
+  },
+  "archiveNameEmpty": {
+    "message": "Il nome non può essere vuoto"
+  },
+  "archiveNameExists": {
+    "message": "Esiste già una chiave chiamata \"$NAME$\"",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredUnreadable": {
+    "message": "File a infrarossi non leggibile"
+  },
+  "infraredEditHint": {
+    "message": "Rinomina, rimuovi o riordina i pulsanti."
+  },
+  "nfcBlockLengthOne": {
+    "message": "Il blocco $BLOCK$ deve contenere esattamente $COUNT$ byte esadecimale (es. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcBlockLengthMany": {
+    "message": "Il blocco $BLOCK$ deve contenere esattamente $COUNT$ byte esadecimali (es. $EXAMPLE$).",
+    "placeholders": {
+      "block": {
+        "content": "$1"
+      },
+      "count": {
+        "content": "$2"
+      },
+      "example": {
+        "content": "$3"
+      }
+    }
+  },
+  "nfcEditNamedDump": {
+    "message": "Modifica il dump $NAME$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlocks": {
+    "message": "blocchi"
+  },
+  "nfcRaw": {
+    "message": "grezzo"
+  },
+  "nfcSector": {
+    "message": "Settore $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "nfcBlock": {
+    "message": "Blocco $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButton": {
+    "message": "Pulsante"
+  },
+  "infraredShutter": {
+    "message": "Otturatore"
+  },
+  "directionUp": {
+    "message": "Su"
+  },
+  "directionDown": {
+    "message": "Giù"
+  },
+  "directionLeft": {
+    "message": "Sinistra"
+  },
+  "directionRight": {
+    "message": "Destra"
+  },
+  "infraredVolumeUp": {
+    "message": "volume su"
+  },
+  "infraredVolumeDown": {
+    "message": "volume giù"
+  },
+  "infraredChannelUp": {
+    "message": "canale su"
+  },
+  "infraredChannelDown": {
+    "message": "canale giù"
+  },
+  "infraredVolumeShort": {
+    "message": "Vol"
+  },
+  "infraredChannelShort": {
+    "message": "Can"
+  },
+  "infraredPage": {
+    "message": "Pagina $NUMBER$",
+    "placeholders": {
+      "number": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCategories": {
+    "message": "Categorie"
+  },
+  "infraredMissingCatalogLevel": {
+    "message": "Livello del catalogo a infrarossi mancante"
+  },
+  "infraredDiscardChanges": {
+    "message": "Annullare le modifiche non salvate a questo telecomando?"
+  },
+  "infraredBusy": {
+    "message": "Un'altra operazione a infrarossi è già in corso"
+  },
+  "infraredButtonsDirtyOne": {
+    "message": "$COUNT$ pulsante · Modifiche non salvate",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredButtonsDirtyMany": {
+    "message": "$COUNT$ pulsanti · Modifiche non salvate",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredDoneEditing": {
+    "message": "Fine modifica"
+  },
+  "infraredEditingHint": {
+    "message": "Rinomina, rimuovi o sposta i pulsanti. Le modifiche resteranno locali finché non le salvi."
+  },
+  "infraredSendHint": {
+    "message": "Seleziona un pulsante per inviarlo dal Flipper."
+  },
+  "infraredConnectHint": {
+    "message": "Collega un Flipper per inviare segnali o salvare questo telecomando."
+  },
+  "infraredConnectFirst": {
+    "message": "Collega prima un Flipper"
+  },
+  "infraredSent": {
+    "message": "Inviato $NAME$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredReplace": {
+    "message": "Sostituire $PATH$?",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredSaved": {
+    "message": "Salvato sul Flipper."
+  },
+  "infraredDownloadStarted": {
+    "message": "Download avviato."
+  },
+  "infraredUnsupportedFile": {
+    "message": "File a infrarossi Flipper non supportato"
+  },
+  "infraredNoButtons": {
+    "message": "Questo file a infrarossi non contiene pulsanti"
+  },
+  "infraredInvalidButton": {
+    "message": "Questo file a infrarossi contiene un pulsante non valido"
+  },
+  "pulseNoRawData": {
+    "message": "In questo file non sono stati trovati campioni RAW_Data",
+    "description": "RAW_Data is a literal field in the Sub-GHz file format."
+  },
+  "pulseCanvasUnsupported": {
+    "message": "Canvas non supportato"
+  },
+  "infraredCatalogStatus": {
+    "message": "Il catalogo a infrarossi ha restituito $STATUS$",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredCatalogInvalidResponse": {
+    "message": "Risposta del catalogo a infrarossi non valida"
+  },
+  "infraredCatalogInvalidList": {
+    "message": "Elenco del catalogo a infrarossi non valido"
+  },
+  "infraredCatalogInvalidEntry": {
+    "message": "Voce del catalogo a infrarossi non valida"
+  },
+  "infraredCatalogInvalidContent": {
+    "message": "Contenuto del telecomando a infrarossi non valido"
+  },
+  "infraredUnknownRpcVersion": {
+    "message": "Impossibile determinare la versione RPC del Flipper"
+  },
+  "infraredTemporaryExists": {
+    "message": "Il file temporaneo a infrarossi esiste già"
+  },
+  "infraredCloseFailed": {
+    "message": "Impossibile chiudere Infrarossi: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "infraredRemoveFailed": {
+    "message": "Impossibile rimuovere $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "fieldProtocol": {
+    "message": "Protocollo"
+  },
+  "fieldFrequency": {
+    "message": "Frequenza"
+  },
+  "fieldPreset": {
+    "message": "Preset"
+  },
+  "fieldBit": {
+    "message": "Bit"
+  },
+  "fieldKey": {
+    "message": "Chiave"
+  },
+  "fieldDuration": {
+    "message": "Durata"
+  },
+  "fieldKeyType": {
+    "message": "Tipo di chiave"
+  },
+  "fieldData": {
+    "message": "Dati"
+  },
+  "fieldDeviceType": {
+    "message": "Tipo di dispositivo"
+  },
+  "fieldMifareClassicType": {
+    "message": "Tipo Mifare Classic"
+  },
+  "fieldUid": {
+    "message": "UID"
+  },
+  "fieldAtqa": {
+    "message": "ATQA"
+  },
+  "fieldSak": {
+    "message": "SAK"
+  },
+  "fieldButtons": {
+    "message": "Pulsanti"
+  },
+  "fieldProtocols": {
+    "message": "Protocolli"
+  },
+  "deviceUnknown": {
+    "message": "Sconosciuto"
+  },
+  "deviceUnavailable": {
+    "message": "Non disponibile"
+  },
+  "deviceStorageUsed": {
+    "message": "$USED$ utilizzati / $TOTAL$",
+    "placeholders": {
+      "used": {
+        "content": "$1",
+        "example": "12 MB"
+      },
+      "total": {
+        "content": "$2",
+        "example": "32 MB"
+      }
+    }
+  },
+  "deviceConnectedThrough": {
+    "message": "è connesso tramite $TRANSPORT$.",
+    "placeholders": {
+      "transport": {
+        "content": "$1",
+        "example": "USB"
+      }
+    }
+  },
+  "mfkeyInvalidData": {
+    "message": "Dati nonce MFKey non validi"
+  },
+  "mfkeyNoKey": {
+    "message": "Nessuna chiave recuperata"
+  },
+  "mfkeyTimeout": {
+    "message": "Timeout di mfkey32"
+  },
+  "appsLoadCatalog": {
+    "message": "Carica catalogo"
+  },
+  "appsRefresh": {
+    "message": "Aggiorna"
+  },
+  "appsUpdate": {
+    "message": "Aggiorna"
+  },
+  "appsPermissionCheckFailed": {
+    "message": "Impossibile verificare l'autorizzazione del catalogo: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCheckUnavailable": {
+    "message": "Verifica aggiornamenti non disponibile: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsLoadingInstalled": {
+    "message": "Caricamento delle app installate…"
+  },
+  "appsLoadingInstalledProgress": {
+    "message": "Caricamento delle app installate… $DONE$ / $TOTAL$",
+    "placeholders": {
+      "done": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsReadInstalledFailed": {
+    "message": "Impossibile leggere le app installate: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsDeviceChanged": {
+    "message": "La connessione del dispositivo è cambiata"
+  },
+  "appsInstalling": {
+    "message": "Installazione di $NAME$ in corso",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallComplete": {
+    "message": "Installazione di $NAME$ completata",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallCompleteRefresh": {
+    "message": "Installazione di $NAME$ completata. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsInstallFailed": {
+    "message": "Installazione di $NAME$ non riuscita: $ERROR$. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdating": {
+    "message": "Aggiornamento di $NAME$ in corso",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateComplete": {
+    "message": "Aggiornamento di $NAME$ completato",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateCompleteRefresh": {
+    "message": "Aggiornamento di $NAME$ completato. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUpdateFailed": {
+    "message": "Aggiornamento di $NAME$ non riuscito: $ERROR$. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUninstalling": {
+    "message": "Disinstallazione di $NAME$ in corso",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallComplete": {
+    "message": "Disinstallazione di $NAME$ completata",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallCompleteRefresh": {
+    "message": "Disinstallazione di $NAME$ completata. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsUninstallFailed": {
+    "message": "Disinstallazione di $NAME$ non riuscita: $ERROR$. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsRefreshReconcile": {
+    "message": "Aggiorna l'elenco delle app installate per riallinearlo."
+  },
+  "appsMayHaveChanged": {
+    "message": "Le app installate potrebbero essere cambiate. Aggiorna per riallineare l'elenco."
+  },
+  "appsCategoryUnavailable": {
+    "message": "Categoria dell'app non disponibile"
+  },
+  "appsUpdatingProgress": {
+    "message": "Aggiornamento di $CURRENT$ su $TOTAL$: $NAME$",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "name": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedOne": {
+    "message": "Aggiornate $UPDATED$ app su $TOTAL$.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedMany": {
+    "message": "Aggiornate $UPDATED$ app su $TOTAL$.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "appsUpdatedOneFailures": {
+    "message": "Aggiornata $UPDATED$ app su $TOTAL$. Errori: $FAILURES$. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUpdatedManyFailures": {
+    "message": "Aggiornate $UPDATED$ app su $TOTAL$. Errori: $FAILURES$. Aggiorna l'elenco delle app installate per riallinearlo.",
+    "placeholders": {
+      "updated": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      },
+      "failures": {
+        "content": "$3"
+      }
+    }
+  },
+  "appsUnknownCategory": {
+    "message": "Categoria sconosciuta"
+  },
+  "appsLoadingCatalog": {
+    "message": "Caricamento del catalogo…"
+  },
+  "appsLoadCatalogPrompt": {
+    "message": "Carica il catalogo ufficiale per sfogliare le app."
+  },
+  "appsConnectToView": {
+    "message": "Collega un Flipper Zero per visualizzare le app installate."
+  },
+  "appsLoadForUpdates": {
+    "message": "Carica il catalogo per verificare la disponibilità di aggiornamenti."
+  },
+  "appsConfirmUninstall": {
+    "message": "Disinstallare $NAME$? I dati dell'app verranno conservati.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpenFailed": {
+    "message": "Impossibile aprire $NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidResponse": {
+    "message": "Risposta del catalogo app non valida"
+  },
+  "catalogIncompleteResponse": {
+    "message": "Risposta incompleta del catalogo app"
+  },
+  "catalogUnexpectedAssetOrigin": {
+    "message": "Origine delle risorse del catalogo imprevista"
+  },
+  "catalogRequestFailed": {
+    "message": "Richiesta del catalogo app non riuscita ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidList": {
+    "message": "Elenco del catalogo app non valido"
+  },
+  "catalogNoDeviceApi": {
+    "message": "Target/API del firmware del dispositivo non disponibile; impossibile verificare gli aggiornamenti"
+  },
+  "catalogInvalidManifestPath": {
+    "message": "Percorso del manifest di installazione non valido"
+  },
+  "catalogDuplicateManifest": {
+    "message": "Più manifest fanno riferimento a $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingOne": {
+    "message": "App rimanente: connessione del dispositivo cambiata ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRemainingMany": {
+    "message": "App rimanenti: connessione del dispositivo cambiata ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogNamedFailure": {
+    "message": "$NAME$: $ERROR$",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogInvalidFilename": {
+    "message": "Nome file dell'app non valido"
+  },
+  "catalogInvalidManifestValue": {
+    "message": "Valore del manifest non valido"
+  },
+  "catalogDeviceMetadataMissing": {
+    "message": "Nel dispositivo connesso mancano i metadati target/API"
+  },
+  "catalogInvalidInstallPath": {
+    "message": "Percorso di installazione non valido"
+  },
+  "catalogBuildRequestFailed": {
+    "message": "Richiesta di compilazione dell'app non riuscita ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidFap": {
+    "message": "La compilazione dell'app non è un binario FAP valido"
+  },
+  "catalogIconRequestFailed": {
+    "message": "Richiesta dell'icona dell'app non riuscita ($STATUS$)",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogWouldOverwrite": {
+    "message": "L'installazione sovrascriverebbe $PATH$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogRestoreFailed": {
+    "message": "Ripristino di $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogCleanupFailed": {
+    "message": "Pulizia di $PATH$: $ERROR$",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "error": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogRecoveryFailed": {
+    "message": "$ERROR$; ripristino non riuscito: $FAILURES$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "failures": {
+        "content": "$2"
+      }
+    }
+  },
+  "catalogBackupCleanupFailed": {
+    "message": "App installata, ma pulizia del backup non riuscita: $ERRORS$",
+    "placeholders": {
+      "errors": {
+        "content": "$1"
+      }
+    }
+  },
+  "catalogInvalidInstalledPath": {
+    "message": "Percorso dell'app installata non valido"
+  },
+  "catalogManifestRemovalFailed": {
+    "message": "App rimossa, ma impossibile rimuovere il relativo manifest: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "appsOpen": {
+    "message": "Apri"
+  },
+  "appsInstall": {
+    "message": "Installa"
+  },
+  "appsAll": {
+    "message": "Tutte le app"
+  },
+  "appsUpdateAll": {
+    "message": "Aggiorna tutto ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "appsVersion": {
+    "message": "Versione $VERSION$",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "1.0"
+      }
+    }
+  },
+  "appsVersionUnknown": {
+    "message": "Versione sconosciuta"
+  },
+  "appsInstalledDetails": {
+    "message": "$CATEGORY$ · $VERSION$",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "appsInstalledDetailsUnavailable": {
+    "message": "$CATEGORY$ · $VERSION$ · Aggiornamenti non disponibili",
+    "placeholders": {
+      "category": {
+        "content": "$1",
+        "example": "Games"
+      },
+      "version": {
+        "content": "$2",
+        "example": "Version 1.0"
+      }
+    }
+  },
+  "extensionName": {
+    "message": "FlipperDock per Flipper Zero"
+  },
+  "extensionDescription": {
+    "message": "Gestisci, esplora, aggiorna e controlla il tuo Flipper Zero da Chrome e ChromeOS."
+  },
+  "actionTitle": {
+    "message": "Apri FlipperDock"
+  },
+  "menuOpenRemote": {
+    "message": "Apri il controllo remoto in una finestra"
+  },
+  "menuOpenConsole": {
+    "message": "Apri la console in una finestra"
+  },
+  "menuMountStorage": {
+    "message": "Monta lo spazio di archiviazione del Flipper in File"
+  },
+  "menuWindowNotCreated": {
+    "message": "Chrome non ha creato la finestra"
+  },
+  "menuConnectBeforeMount": {
+    "message": "Collega un Flipper in FlipperDock prima di montare lo spazio di archiviazione"
+  },
+  "menuMounted": {
+    "message": "$STORAGE$ montato in File di ChromeOS",
+    "placeholders": {
+      "storage": {
+        "content": "$1",
+        "example": "Flipper storage"
+      }
+    }
+  },
+  "menuMountFailed": {
+    "message": "Impossibile montare lo spazio di archiviazione: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Device disconnected"
+      }
+    }
+  },
+  "menuOpenWindowFailed": {
+    "message": "Impossibile aprire la finestra: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Window creation failed"
+      }
+    }
+  },
+  "connect": {
+    "message": "Connetti"
+  },
+  "disconnect": {
+    "message": "Disconnetti"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "connecting": {
+    "message": "Connessione in corso…"
+  },
+  "disconnected": {
+    "message": "Disconnesso"
+  },
+  "connectionStatusUnavailable": {
+    "message": "Stato della connessione non disponibile"
+  },
+  "connectionStatusFailed": {
+    "message": "Impossibile ottenere lo stato della connessione: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "Connection lost"
+      }
+    }
+  },
+  "connectedDeviceTransport": {
+    "message": "$DEVICE$ · $TRANSPORT$",
+    "placeholders": {
+      "device": {
+        "content": "$1",
+        "example": "Flipper Zero"
+      },
+      "transport": {
+        "content": "$2",
+        "example": "USB"
+      }
+    }
+  },
+  "connectionTransport": {
+    "message": "Tipo di connessione"
+  },
+  "chooseDevice": {
+    "message": "Scegli dispositivo"
+  },
+  "remoteControlTitle": {
+    "message": "Controllo remoto"
+  },
+  "deviceConsoleTitle": {
+    "message": "Console del dispositivo"
+  },
+  "ui_archive_cdbb5e50": {
+    "message": "Archivio",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_199a83dd": {
+    "message": "Cerca chiavi",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_search_keys_notes_protocols_daf7cf9b": {
+    "message": "Cerca chiavi, note e protocolli",
+    "description": "placeholder in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ctrl_k_8aa5f3dd": {
+    "message": "Ctrl K",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_key_categories_ed58d353": {
+    "message": "Categorie di chiavi",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_keys_357d1510": {
+    "message": "Chiavi",
+    "description": "aria-label in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_favorites_e9b7d580": {
+    "message": "Preferiti",
+    "description": "title in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_clear_filters_8c6eec41": {
+    "message": "Cancella filtri",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_sync_now_aae8be59": {
+    "message": "Sincronizza ora",
+    "description": "Text in src/ui/archive/archive-screen.tsx"
+  },
+  "ui_ok_63c9e257": {
+    "message": "OK",
+    "description": "Text in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_remote_pages_b78b2d69": {
+    "message": "Pagine del telecomando",
+    "description": "aria-label in src/ui/archive/infrared-remote.tsx"
+  },
+  "ui_has_a_note_33a4f951": {
+    "message": "Ha una nota",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_not_synced_yet_c9df2921": {
+    "message": "Non ancora sincronizzato",
+    "description": "title in src/ui/archive/key-card.tsx"
+  },
+  "ui_close_details_0ee57423": {
+    "message": "Chiudi dettagli",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_key_name_074233a4": {
+    "message": "Nome chiave",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_rename_key_47d78186": {
+    "message": "Rinomina chiave",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_this_key_is_deleted_it_will_be_remo_16e126b7": {
+    "message": "Questa chiave è eliminata. Verrà rimossa dal Flipper alla prossima sincronizzazione.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_hold_the_flipper_near_the_reader_ta_cd962cff": {
+    "message": "Avvicina il Flipper al lettore. Tocca Interrompi al termine.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_remote_2d93260b": {
+    "message": "Telecomando",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_opening_on_flipper_d2d6c5ee": {
+    "message": "Apertura sul Flipper…",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_connect_your_flipper_to_use_this_re_44c485dd": {
+    "message": "Collega il Flipper per usare questo telecomando.",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_details_9e9b9a19": {
+    "message": "Dettagli",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_copy_209a1624": {
+    "message": "Copia",
+    "description": "title in src/ui/archive/key-detail.tsx"
+  },
+  "ui_note_dd76d220": {
+    "message": "Nota",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_add_a_note_it_stays_in_this_browser_2815681e": {
+    "message": "Aggiungi una nota. Verrà salvata in questo browser.",
+    "description": "placeholder in src/ui/archive/key-detail.tsx"
+  },
+  "ui_cancel_2545e516": {
+    "message": "Annulla",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_key_4804b672": {
+    "message": "Elimina chiave",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_download_instead_b66181e8": {
+    "message": "Scarica invece",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_recorded_data_ec3bab3a": {
+    "message": "Dati acquisiti",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_dismiss_70dcdf0c": {
+    "message": "Ignora",
+    "description": "aria-label in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_49ce7a3f": {
+    "message": "Modifica dump",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_close_editor_9cbcc83a": {
+    "message": "Chiudi editor",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_raw_dump_50f8f542": {
+    "message": "Dump grezzo",
+    "description": "aria-label in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_tap_a_block_to_edit_884021f7": {
+    "message": "Tocca un blocco per modificarlo",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_revert_b42e5ec6": {
+    "message": "Ripristina",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_a7171326": {
+    "message": "Annulla",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_save_changes_1773548c": {
+    "message": "Salva modifiche",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_cancel_89d1f439": {
+    "message": "Annulla",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_save_a32c7ba1": {
+    "message": "Salva",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_edit_buttons_f64f9624": {
+    "message": "Modifica pulsanti",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__280f0040": {
+    "message": "Un telecomando deve avere almeno un pulsante con un nome univoco e non vuoto.",
+    "description": "Text in src/ui/archive/plain-remote.tsx"
+  },
+  "ui_flipperdock_3826080a": {
+    "message": "FlipperDock",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_chrome_companion_f2684f0b": {
+    "message": "Companion di Chrome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_usb_b08facd8": {
+    "message": "USB",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_bluetooth_f957c47f": {
+    "message": "Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_zero_1335b489": {
+    "message": "Flipper Zero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_zero_over_usb_or__37fb40a0": {
+    "message": "Collega un Flipper Zero tramite USB o Bluetooth per iniziare.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_remote_control_aa631617": {
+    "message": "Apri controllo remoto",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_connect_a_flipper_to_view_its_scree_45df81fd": {
+    "message": "Collega un Flipper per visualizzarne lo schermo.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_screen_39da77a8": {
+    "message": "Riprova schermo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_play_alert_63bd8043": {
+    "message": "Riproduci avviso",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_files_acec8c60": {
+    "message": "Monta in File",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_info_b695fabd": {
+    "message": "Info dispositivo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_details_aa737374": {
+    "message": "Dettagli avanzati",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_331d4e1f": {
+    "message": "Firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_build_date_6f2f78ec": {
+    "message": "Data di compilazione",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sd_card_bc188873": {
+    "message": "Scheda SD",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_hardware_6b816c6e": {
+    "message": "Hardware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_radio_66432545": {
+    "message": "Radio",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_battery_3bdcaebd": {
+    "message": "Batteria",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_firmware_update_eac2bb11": {
+    "message": "Aggiornamento firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_not_loaded_8b1ff538": {
+    "message": "Non caricato",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_firmware_updates_ca4e5e94": {
+    "message": "Verifica la disponibilità di aggiornamenti del firmware.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_preparing_71355cd8": {
+    "message": "Preparazione…",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_check_for_updates_e6cad874": {
+    "message": "Verifica aggiornamenti",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_firmware_981ce8ed": {
+    "message": "Installa firmware",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_install_from_file_3bc1e4e3": {
+    "message": "Installa da file",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_advanced_options_2a60f4c0": {
+    "message": "Opzioni avanzate",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_stable_recommended_390b6c50": {
+    "message": "Stabile (consigliata)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_rc_pre_release_c74766a4": {
+    "message": "RC (pre-release)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_development_unstable_a78b4a9a": {
+    "message": "Sviluppo (instabile)",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_inspect_local_bundle_d0074897": {
+    "message": "Esamina pacchetto locale",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_files_233f1703": {
+    "message": "File Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_refresh_53705cd6": {
+    "message": "Aggiorna",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_parent_34171e53": {
+    "message": "Cartella superiore",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_sync_folder_locally_a969d6d0": {
+    "message": "Sincronizza cartella in locale",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_cached_files_d67d4b72": {
+    "message": "File memorizzati nella cache",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_in_chromeos_files_bd1333ea": {
+    "message": "Monta in File di ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_current_flipper_path_dae58082": {
+    "message": "Percorso Flipper corrente",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_name_af2afd8a": {
+    "message": "Nome",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_type_b4a006bb": {
+    "message": "Tipo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_size_01fca9be": {
+    "message": "Dimensione",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_actions_d8eac7d4": {
+    "message": "Azioni",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_device_console_b4b11874": {
+    "message": "Console del dispositivo",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_flipper_cli_terminal_d39c1d3f": {
+    "message": "Terminale CLI del Flipper",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_tab_is_sent_to_the_device_press_shi_8456779f": {
+    "message": "Il tasto Tab viene inviato al dispositivo. Premi Maiusc+Tab per spostare il focus fuori dal terminale.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_copy_output_f20350d6": {
+    "message": "Copia output",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fullscreen_a67184e4": {
+    "message": "Schermo intero",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_98939fb2": {
+    "message": "Controllo remoto",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_remote_control_keyboard_input_7515ef14": {
+    "message": "Input da tastiera del controllo remoto",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_live_flipper_screen_c8b317b2": {
+    "message": "Schermo Flipper in tempo reale",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_directional_controls_4a257ce3": {
+    "message": "Comandi direzionali",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_up_da131abe": {
+    "message": "Su",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_left_4e7030d0": {
+    "message": "Sinistra",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_ok_8dcdf558": {
+    "message": "OK",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_right_665f4dbe": {
+    "message": "Destra",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_down_25f6ebe9": {
+    "message": "Giù",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_back_847e95bf": {
+    "message": "Indietro",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_screenshot_024ead0f": {
+    "message": "Salva schermata",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_unlock_flipper_890c4572": {
+    "message": "Sblocca Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_retry_stream_e1a9cf42": {
+    "message": "Riprova flusso",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_arrow_keys_enter_and_escape_or_back_d819f489": {
+    "message": "Tasti freccia, Invio e Esc o Backspace · Tieni premuto per una pressione prolungata",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_utilities_20ef7fe6": {
+    "message": "Utility NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_crack_mfkey32_nonces_55bf7ea6": {
+    "message": "Cracca i nonce MFKey32",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_ext_nfc_mfkey32_log_c68d6546": {
+    "message": "/ext/nfc/.mfkey32.log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_load_from_flipper_c360fdbd": {
+    "message": "Carica dal Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_recover_keys_63e671c2": {
+    "message": "Recupera chiavi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_no_nonce_log_loaded_2babba72": {
+    "message": "Nessun log di nonce caricato.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_edit_nfc_dump_2acf9a65": {
+    "message": "Modifica dump NFC",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_validate_e5b142b0": {
+    "message": "Convalida",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_save_to_flipper_cf7ac332": {
+    "message": "Salva sul Flipper",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_emulate_efccfcfb": {
+    "message": "Emula",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_nfc_dump_editor_b69451d4": {
+    "message": "Editor di dump NFC",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_pulse_plotter_a02093b8": {
+    "message": "Analizzatore di impulsi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_fit_836f9042": {
+    "message": "Adatta",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_a_flipper_sub_ghz_raw_file_t_1aa9528c": {
+    "message": "Importa un file RAW Sub-GHz del Flipper per esaminarne il treno di impulsi.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_skip_to_main_content_abdfb57b": {
+    "message": "Vai al contenuto principale",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_primary_f379892d": {
+    "message": "Principale",
+    "description": "aria-label in src/ui/components/app-shell.tsx"
+  },
+  "ui_activity_9c47ce8e": {
+    "message": "Attività",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_settings_4ea67c58": {
+    "message": "Impostazioni",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_working_d48a6e79": {
+    "message": "Operazione in corso",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_close_eba082c9": {
+    "message": "Chiudi",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_clear_570661c3": {
+    "message": "Cancella",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_keep_trying_when_flipperdock_window_a8e36ca5": {
+    "message": "Continua a riprovare anche quando le finestre di FlipperDock sono chiuse. La disponibilità del browser e del dispositivo potrebbe limitare la riconnessione.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_mount_the_preferred_storage_when_a__89400559": {
+    "message": "Monta lo spazio di archiviazione preferito quando si connette un dispositivo.",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_apps_aa72552a": {
+    "message": "App",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_lists_104a6953": {
+    "message": "Elenchi di app",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_all_apps_c2eeb6b3": {
+    "message": "Tutte le app",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_installed_81b50ff0": {
+    "message": "Installate",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_search_apps_0a5e34bb": {
+    "message": "Cerca app",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_sort_apps_0db60650": {
+    "message": "Ordina app",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_updates_5e33f397": {
+    "message": "Nuovi aggiornamenti",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_new_releases_139b338d": {
+    "message": "Nuove versioni",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_updates_2298b5eb": {
+    "message": "Aggiornamenti meno recenti",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_old_releases_0bf3027d": {
+    "message": "Versioni meno recenti",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_app_categories_b7c4db28": {
+    "message": "Categorie di app",
+    "description": "aria-label in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_apps_found_5899ae9d": {
+    "message": "Nessuna app trovata.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_update_05dc5e03": {
+    "message": "Aggiorna",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_open_0c2734f4": {
+    "message": "Apri",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_uninstall_a43bbf6e": {
+    "message": "Disinstalla",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_no_installed_apps_found_d099cd5e": {
+    "message": "Nessuna app installata trovata.",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_load_more_d9149eed": {
+    "message": "Carica altro",
+    "description": "Text in src/ui/components/apps-screen.tsx"
+  },
+  "ui_delete_a877ea48": {
+    "message": "Elimina",
+    "description": "Text in src/ui/components/infrared-buttons.tsx"
+  },
+  "ui_download_4b57df1c": {
+    "message": "Scarica",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_share_a6db7a65": {
+    "message": "Condividi",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_run_43c9c4b1": {
+    "message": "Esegui",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_rename_45bf2687": {
+    "message": "Rinomina",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_delete_df3bb03a": {
+    "message": "Elimina",
+    "description": "Text in src/ui/components/view-components.tsx"
+  },
+  "ui_infrared_remotes_ee381db4": {
+    "message": "Telecomandi a infrarossi",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_a_remote_or_open_your_own_ir_3f4afe03": {
+    "message": "Sfoglia un telecomando o apri un tuo file .ir.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_remote_library_71f7bf7a": {
+    "message": "Libreria telecomandi",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_back_6dbd7335": {
+    "message": "Indietro",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_find_a_remote_in_the_official_flipp_a0bc1289": {
+    "message": "Trova un telecomando nel catalogo ufficiale a infrarossi di Flipper.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_browse_library_d25f8338": {
+    "message": "Sfoglia la libreria",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_filter_names_ee513584": {
+    "message": "Filtra nomi",
+    "description": "placeholder in src/ui/infrared.tsx"
+  },
+  "ui_loading_cd7ee97e": {
+    "message": "Caricamento…",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_retry_cf7a40d5": {
+    "message": "Riprova",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_no_matching_entries_acd8bf56": {
+    "message": "Nessun risultato corrispondente.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_your_remote_75947cb9": {
+    "message": "Il tuo telecomando",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_choose_a_library_remote_or_open_an__2a07fc32": {
+    "message": "Scegli un telecomando dalla libreria o apri un file .ir per visualizzarne i pulsanti.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_a_remote_needs_at_least_one_button__535a8bc3": {
+    "message": "Un telecomando deve avere almeno un pulsante con un nome univoco e non vuoto.",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_save_to_flipper_33b9fd8a": {
+    "message": "Salva sul Flipper",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_download_ir_ed014002": {
+    "message": "Scarica .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "ui_share_e140220c": {
+    "message": "Condividi",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_edit_dump_c1643f0e": {
+    "message": "Modifica dump",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_delete_f0d4381b": {
+    "message": "Elimina",
+    "description": "Text in src/ui/archive/key-detail.tsx"
+  },
+  "ui_keys_a_b_d58549b8": {
+    "message": " Chiavi A / B",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_access_bits_ff47f72f": {
+    "message": " Bit di accesso",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_uid_8a1db802": {
+    "message": " UID",
+    "description": "Text in src/ui/archive/nfc-dump-editor.tsx"
+  },
+  "ui_update_channel_86b538ca": {
+    "message": "Canale di aggiornamento",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_release_bf2cbc4e": {
+    "message": "Versione",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_upload_8962ad9c": {
+    "message": "Carica",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_import_log_8af8cb91": {
+    "message": "Importa log",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_dump_b2b0cc66": {
+    "message": "Apri dump",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_sub_4011a88d": {
+    "message": "Apri .sub",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_reconnect_usb_and_blu_b6ad2bab": {
+    "message": " Riconnetti automaticamente i dispositivi USB e Bluetooth",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_reconnect_in_the_background_91effaa5": {
+    "message": " Riconnetti in background",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_automatically_mount_storage_on_chro_fe045820": {
+    "message": "Monta automaticamente lo spazio di archiviazione su ChromeOS",
+    "description": "Text in src/ui/components/app-shell.tsx"
+  },
+  "ui_open_ir_e763361d": {
+    "message": "Apri .ir",
+    "description": "Text in src/ui/infrared.tsx"
+  },
+  "screenCanvasUnavailable": {
+    "message": "Canvas dello schermo non disponibile",
+    "description": "Error when the device screen cannot be rendered"
+  },
+  "screenStarting": {
+    "message": "Avvio flusso dello schermo…"
+  },
+  "screenConnectionClosed": {
+    "message": "Connessione allo schermo chiusa"
+  },
+  "screenWaitingFirstFrame": {
+    "message": "In attesa del primo fotogramma…"
+  },
+  "screenNoFrame": {
+    "message": "Nessun fotogramma ricevuto."
+  },
+  "screenFullscreen": {
+    "message": "Schermo intero"
+  },
+  "screenExitFullscreen": {
+    "message": "Esci da schermo intero"
+  },
+  "remoteConnectionClosed": {
+    "message": "Connessione remota chiusa"
+  },
+  "remoteNoFrame": {
+    "message": "Nessun fotogramma ricevuto. Riprova il flusso o controlla la connessione del Flipper."
+  },
+  "screenScreenshotFailed": {
+    "message": "Impossibile creare la schermata"
+  },
+  "screenInvalidFrame": {
+    "message": "Fotogramma dello schermo non valido"
+  },
+  "screenInvalidFrameData": {
+    "message": "Dati del fotogramma dello schermo non validi"
+  },
+  "screenInvalidOrientation": {
+    "message": "Orientamento dello schermo non valido"
+  },
+  "consoleConnectUsb": {
+    "message": "Collega un Flipper tramite USB per usare la console."
+  },
+  "consoleOpening": {
+    "message": "In attesa del completamento delle operazioni attive e apertura della console…"
+  },
+  "consoleConnectionClosed": {
+    "message": "Connessione alla console chiusa"
+  },
+  "consoleActive": {
+    "message": "CLI attiva. Le altre operazioni Flipper non sono disponibili finché non esci da questa pagina."
+  },
+  "screenCannotLeaveFullscreen": {
+    "message": "Impossibile uscire dal controllo remoto mentre è attiva la modalità a schermo intero."
+  },
+  "screenEscapeUnavailable": {
+    "message": "Acquisizione di Esc non disponibile. Usa Backspace o il pulsante Indietro."
+  },
+  "screenEscapeInstructions": {
+    "message": "Tieni premuto Esc per uscire dallo schermo intero; usa Backspace per tenere premuto a lungo Indietro."
+  },
+  "screenEscapeFailed": {
+    "message": "Acquisizione di Esc non riuscita: $ERROR$. Usa Backspace o il pulsante Indietro.",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenEnterFullscreenFailed": {
+    "message": "Impossibile attivare lo schermo intero: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "screenExitFullscreenFailed": {
+    "message": "Impossibile uscire dallo schermo intero: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeNoResponse": {
+    "message": "L'host della connessione Flipper non ha risposto"
+  },
+  "bridgePermissionRequired": {
+    "message": "È necessario accedere a $ORIGIN$ per questa operazione",
+    "placeholders": {
+      "origin": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeSerialUnavailable": {
+    "message": "Web Serial non è disponibile in questo browser"
+  },
+  "bridgeSerialNotRetained": {
+    "message": "Chrome non ha mantenuto la porta seriale selezionata"
+  },
+  "bridgeSerialPairingFailed": {
+    "message": "Abbinamento seriale annullato o non riuscito: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothUnavailable": {
+    "message": "Web Bluetooth non è disponibile in questo browser"
+  },
+  "bridgeBluetoothChoose": {
+    "message": "Seleziona il Flipper nel selettore. Tienilo attivo e conferma lo stesso codice numerico su ChromeOS e sul Flipper."
+  },
+  "bridgeNoGatt": {
+    "message": "ChromeOS non ha esposto un server GATT per questo dispositivo"
+  },
+  "bridgeBluetoothConnecting": {
+    "message": "Connessione in corso. Conferma il codice numerico visualizzato da ChromeOS e dal Flipper."
+  },
+  "bridgeDefaultFlipper": {
+    "message": "il Flipper"
+  },
+  "bridgeBluetoothBondFailed": {
+    "message": "ChromeOS non è riuscito a completare l'abbinamento sicuro con $DEVICE$. Tieni attivo il Flipper e conferma il codice numerico quando compare la richiesta di ChromeOS.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bridgeBluetoothPaired": {
+    "message": "Abbinamento completato. Connessione al servizio RPC del Flipper."
+  },
+  "hostBrowserApisUnavailable": {
+    "message": "API del dispositivo del browser non disponibili"
+  },
+  "hostConnectFirst": {
+    "message": "Collega prima un Flipper"
+  },
+  "hostConnectionCancelled": {
+    "message": "Connessione annullata"
+  },
+  "hostWaitingForFlipper": {
+    "message": "In attesa di un Flipper autorizzato…"
+  },
+  "hostWaitingForFlipperError": {
+    "message": "In attesa di un Flipper autorizzato… $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostConsoleDeviceUnavailable": {
+    "message": "Dispositivo non disponibile mentre la console è attiva"
+  },
+  "hostCloseScreensForUpdate": {
+    "message": "Chiudi gli altri schermi in tempo reale prima di installare il firmware"
+  },
+  "hostUpdateBusy": {
+    "message": "È già in corso un aggiornamento del firmware"
+  },
+  "hostConsoleBusy": {
+    "message": "La console è già in uso in un'altra scheda"
+  },
+  "hostConsoleSerialOnly": {
+    "message": "Il servizio Bluetooth del Flipper supporta RPC, non la CLI interattiva. Collegati tramite USB."
+  },
+  "hostDisconnectedWaitingRpc": {
+    "message": "Flipper disconnesso durante l'attesa di RPC"
+  },
+  "hostStopScreenForConsole": {
+    "message": "Interrompi il flusso dello schermo prima di aprire la console"
+  },
+  "hostFlipperDisconnected": {
+    "message": "Flipper disconnesso"
+  },
+  "hostDisconnectedOpeningConsole": {
+    "message": "Flipper disconnesso durante l'apertura della console"
+  },
+  "hostConsoleRecoveryFailed": {
+    "message": "Impossibile aprire la CLI: $ERROR$; ripristino RPC non riuscito: $RECOVERY$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      },
+      "recovery": {
+        "content": "$2"
+      }
+    }
+  },
+  "hostInvalidScreenFrame": {
+    "message": "Fotogramma dello schermo Flipper non valido"
+  },
+  "hostCliNotActive": {
+    "message": "La sessione CLI non è attiva in questa scheda"
+  },
+  "hostInvalidCliInput": {
+    "message": "Input CLI non valido"
+  },
+  "hostCloseConsoleForRpc": {
+    "message": "Chiudi la console per usare le funzioni RPC del Flipper"
+  },
+  "hostUnknownCommand": {
+    "message": "Comando Flipper sconosciuto: $METHOD$",
+    "placeholders": {
+      "method": {
+        "content": "$1"
+      }
+    }
+  },
+  "hostScreenUnavailableDuringUpdate": {
+    "message": "Streaming dello schermo non disponibile durante l'aggiornamento del firmware"
+  },
+  "hostCloseConsoleForRemote": {
+    "message": "Chiudi la console per usare il telecomando"
+  },
+  "backgroundOffscreenNoResponse": {
+    "message": "L'host offscreen del Flipper non ha risposto. Ricarica l'estensione e riapri FlipperDock."
+  },
+  "backgroundMenuRegistrationFailed": {
+    "message": "Impossibile registrare il menu dell'estensione: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "backgroundAutoMountFailed": {
+    "message": "Impossibile montare automaticamente lo spazio di archiviazione del Flipper: $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "offscreenMissingFirmwareOwner": {
+    "message": "Proprietario dell'attività firmware mancante"
+  },
+  "offscreenMissingActivityOwner": {
+    "message": "Proprietario dell'attività mancante"
+  },
+  "offscreenInvalidReconnectConfig": {
+    "message": "Configurazione di riconnessione non valida"
+  },
+  "offscreenInvalidReconnectSetting": {
+    "message": "L'impostazione di riconnessione automatica deve essere un valore booleano"
+  },
+  "offscreenConsoleGone": {
+    "message": "La scheda della console non è più disponibile"
+  },
+  "offscreenRemoteGone": {
+    "message": "La scheda del telecomando non è più disponibile"
+  },
+  "bluetoothNoAuthorizedDevice": {
+    "message": "Nessun dispositivo Bluetooth Flipper autorizzato. Avvia l'abbinamento Bluetooth da Connetti."
+  },
+  "bluetoothDefaultDevice": {
+    "message": "questo Flipper"
+  },
+  "bluetoothBondFailed": {
+    "message": "ChromeOS non ha stabilito un'associazione sicura con $DEVICE$. Web Bluetooth non può inserire direttamente il codice di accesso del Flipper. Apri le impostazioni Bluetooth di ChromeOS, se necessario rimuovi questo Flipper, avvia l'abbinamento dal Flipper, conferma il PIN visualizzato nelle impostazioni di ChromeOS e riconnettiti qui.",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "bluetoothServiceUnavailable": {
+    "message": "Il dispositivo associato non espone il servizio seriale Flipper. Rimuovi l'associazione in ChromeOS e abbina di nuovo un Flipper Zero."
+  },
+  "bluetoothNotConnected": {
+    "message": "Dispositivo Bluetooth non connesso"
+  },
+  "bluetoothWriteFailed": {
+    "message": "Scrittura Bluetooth non riuscita"
+  },
+  "serialNoAuthorizedPort": {
+    "message": "Nessuna porta seriale Flipper autorizzata. Usa Connetti per concedere l'accesso."
+  },
+  "serialOpenFailed": {
+    "message": "Impossibile aprire la porta seriale del Flipper"
+  },
+  "serialNoStreams": {
+    "message": "La porta seriale non dispone di un flusso leggibile o scrivibile"
+  },
+  "serialNotOpen": {
+    "message": "La porta seriale non è aperta"
+  },
+  "serialWriteFailed": {
+    "message": "Scrittura seriale non riuscita"
+  },
+  "deviceActivityConnectionClosed": {
+    "message": "Connessione all'attività del dispositivo chiusa"
+  },
+  "deviceNoMountableRoot": {
+    "message": "Nessuna radice di archiviazione Flipper montabile disponibile"
+  },
+  "deviceInvalidInfo": {
+    "message": "Il Flipper non ha restituito informazioni utilizzabili sul dispositivo"
+  },
+  "deviceSdCard": {
+    "message": "Scheda SD"
+  },
+  "deviceInternal": {
+    "message": "Memoria interna"
+  },
+  "providerMountUnavailable": {
+    "message": "Montaggio di File di ChromeOS non disponibile su questa piattaforma"
+  },
+  "providerConnectBeforeMount": {
+    "message": "Collega un Flipper prima di montare lo spazio di archiviazione"
+  },
+  "providerMountName": {
+    "message": "Flipper $DEVICE$",
+    "placeholders": {
+      "device": {
+        "content": "$1"
+      }
+    }
+  },
+  "rpcConnectionLost": {
+    "message": "Connessione Flipper persa"
+  },
+  "rpcHandshakeTimeout": {
+    "message": "Il Flipper non ha confermato start_rpc_session",
+    "description": "start_rpc_session is a literal command."
+  },
+  "rpcClientClosed": {
+    "message": "Client RPC chiuso"
+  },
+  "rpcClientIsClosed": {
+    "message": "Il client RPC è chiuso"
+  },
+  "rpcCommandTimeout": {
+    "message": "Timeout RPC per il comando $ID$",
+    "placeholders": {
+      "id": {
+        "content": "$1"
+      }
+    }
+  },
+  "cliSessionClosed": {
+    "message": "Sessione CLI chiusa"
+  },
+  "ui_search_this_list_52769857": {
+    "message": "Cerca in questo elenco",
+    "description": "Text in src/ui/infrared.tsx"
+  }
+}
