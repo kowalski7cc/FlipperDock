@@ -4,10 +4,54 @@ import test from "node:test"
 import { mifareLayout, parseKey, replaceNfcBlock } from "../src/features/keys/fff"
 import { parseIrui } from "../src/features/keys/irui"
 import { classifyPath } from "../src/features/keys/key-types"
+import { shareKeyFile } from "../src/features/keys/share"
 import { MemoryKeyStore, newRecord, renameKey, setFavorite, softDelete, updateContent } from "../src/features/keys/store"
 import { syncArchive, type ArchiveBridge } from "../src/features/keys/sync"
 
 const fixture = (name: string): string => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), "utf8")
+
+test("sharing a key uses the native share sheet when available", async () => {
+  const file = new File(["signal"], "TV.ir", { type: "text/plain" })
+  let shared: ShareData | undefined
+  const result = await shareKeyFile(file, "TV", () => assert.fail("unexpected download"), {
+    canShare: (data) => data?.files?.[0] === file,
+    share: async (data) => { shared = data }
+  })
+  assert.equal(result, "shared")
+  assert.deepEqual(shared, { files: [file], title: "TV" })
+})
+
+test("sharing falls back to download when file sharing is unavailable", async () => {
+  const file = new File(["signal"], "TV.ir", { type: "text/plain" })
+  let downloaded: { blob: Blob; name: string } | undefined
+  const result = await shareKeyFile(file, "TV", (blob, name) => { downloaded = { blob, name } }, {
+    canShare: () => false,
+    share: async () => assert.fail("unexpected share")
+  })
+  assert.equal(result, "downloaded")
+  assert.equal(downloaded?.name, "TV.ir")
+  assert.equal(await downloaded?.blob.text(), "signal")
+})
+
+test("native sharing failures are propagated instead of silently discarded", async () => {
+  const file = new File(["signal"], "TV.ir")
+  const error = new DOMException("No share target", "AbortError")
+  await assert.rejects(shareKeyFile(file, "TV", () => assert.fail("unexpected download"), {
+    canShare: () => true,
+    share: async () => { throw error }
+  }), error)
+})
+
+test("sharing falls back to download when the browser denies share permission", async () => {
+  const file = new File(["signal"], "TV.ir")
+  let downloaded = ""
+  const result = await shareKeyFile(file, "TV", (_blob, name) => { downloaded = name }, {
+    canShare: () => true,
+    share: async () => { throw new DOMException("Permission denied", "NotAllowedError") }
+  })
+  assert.equal(result, "downloaded")
+  assert.equal(downloaded, "TV.ir")
+})
 
 test("classifies key and companion files", () => {
   assert.equal(classifyPath("infrared/TV.ir")?.kind, "key")

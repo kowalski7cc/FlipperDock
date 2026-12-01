@@ -3,6 +3,7 @@ import { parseKey } from "../../features/keys/fff"
 import { EmulateError, openRemote, startEmulation, type EmulationHandle, type RemoteSession } from "../../features/keys/emulate"
 import { parseIrui, type IruiRemote } from "../../features/keys/irui"
 import { keyTypeInfo, STORAGE_ROOT } from "../../features/keys/key-types"
+import { shareKeyFile } from "../../features/keys/share"
 import { keyStore, renameKey, restore, setFavorite, setNote, softDelete, updateContent, type KeyRecord } from "../../features/keys/store"
 import { errorMessage } from "../../shared/errors"
 import type { ConnectionState } from "../../shared/types"
@@ -47,6 +48,7 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
   const [editorOpen, setEditorOpen] = useState(false)
   const [copied, setCopied] = useState("")
   const [error, setError] = useState<EmulateError | undefined>()
+  const [shareNotice, setShareNotice] = useState<{ message: string; error: boolean }>()
 
   const [emulation, setEmulation] = useState<EmulationState>("idle")
   const [elapsed, setElapsed] = useState(0)
@@ -204,13 +206,26 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
   }
 
   async function share(): Promise<void> {
-    const fileName = `${record.name}.${info.extension}`
-    const blob = new Blob([record.content], { type: "text/plain" })
-    const file = new File([blob], fileName, { type: "text/plain" })
-    if (navigator.canShare?.({ files: [file] })) {
-      await navigator.share({ files: [file], title: record.name }).catch(() => undefined)
-    } else {
-      download(blob, fileName)
+    setShareNotice(undefined)
+    try {
+      const file = new File([record.content], `${record.name}.${info.extension}`, { type: "text/plain" })
+      if (await shareKeyFile(file, record.name, download) === "downloaded") {
+        setShareNotice({ message: "Sharing is unavailable in this browser. The key was downloaded instead.", error: false })
+      }
+    } catch (reason) {
+      const message = reason instanceof Error && reason.name === "AbortError"
+        ? "Sharing was cancelled or no share target was available."
+        : `Unable to share: ${errorMessage(reason)}`
+      setShareNotice({ message, error: true })
+    }
+  }
+
+  function downloadKey(): void {
+    try {
+      download(new Blob([record.content], { type: "text/plain" }), `${record.name}.${info.extension}`)
+      setShareNotice({ message: "The key was downloaded.", error: false })
+    } catch (reason) {
+      setShareNotice({ message: `Unable to download: ${errorMessage(reason)}`, error: true })
     }
   }
 
@@ -219,11 +234,10 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
   const busy = emulation === "starting" || emulation === "stopping"
 
   return (
-    <div className="ar-pane flex min-h-full flex-col" style={{ "--tc": meta.color, "--tc-deep": meta.deep } as React.CSSProperties}>
-      <div className="sticky top-0 z-10 flex items-center gap-2 border-b border-[var(--line)] bg-[var(--panel)]/90 px-3 py-2.5 backdrop-blur lg:rounded-t-3xl">
+    <div className="ar-pane flex flex-col" style={{ "--tc": meta.color, "--tc-deep": meta.deep } as React.CSSProperties}>
+      <div className="flex shrink-0 items-center gap-2 border-b border-[var(--line)] bg-[var(--panel)] px-3 py-2.5">
         <button type="button" className="grid size-9 place-items-center rounded-full hover:bg-[var(--hover)]" onClick={onClose} aria-label="Close details">
-          <span className="lg:hidden"><Icons.back size={20} /></span>
-          <span className="hidden lg:block"><Icons.close size={20} /></span>
+          <Icons.close size={20} />
         </button>
         <span className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-[#171717]" style={{ background: meta.color }}>
           <TypeIcon size={14} />{meta.label}
@@ -242,7 +256,7 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
         )}
       </div>
 
-      <div className="flex flex-1 flex-col gap-5 p-5">
+      <div className="ar-key-detail__content flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto p-5 pt-3">
         <div>
           {editingName ? (
             <div>
@@ -254,7 +268,7 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
                 onBlur={() => void commitName()}
                 onKeyDown={(event) => {
                   if (event.key === "Enter") void commitName()
-                  if (event.key === "Escape") { setNameDraft(record.name); setEditingName(false); setNameError("") }
+                  if (event.key === "Escape") { event.preventDefault(); setNameDraft(record.name); setEditingName(false); setNameError("") }
                 }}
                 className="w-full rounded-xl border border-[var(--orange)] bg-[var(--paper)] px-3 py-2 text-xl font-bold outline-none ring-2 ring-[var(--orange)]/30"
               />
@@ -368,6 +382,13 @@ export function KeyDetail({ record, bridge, connection, download, onClose, onSel
             <button type="button" className="button inline-flex items-center gap-2 !text-red-600 dark:!text-red-400" onClick={() => setConfirmDelete(true)}><Icons.trash size={16} />Delete</button>
           )}
         </div>
+
+        {shareNotice ? (
+          <div role={shareNotice.error ? "alert" : "status"} className="flex flex-wrap items-center gap-2 text-sm text-[var(--muted)]">
+            <span>{shareNotice.message}</span>
+            {shareNotice.error ? <button type="button" className="button button--small" onClick={downloadKey}>Download instead</button> : null}
+          </div>
+        ) : null}
 
         <details className="rounded-2xl border border-[var(--line)] text-sm">
           <summary className="cursor-pointer select-none rounded-2xl px-3.5 py-2.5 text-[var(--muted)] hover:text-[var(--ink)]">Recorded data</summary>

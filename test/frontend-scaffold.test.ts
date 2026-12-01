@@ -107,3 +107,12 @@ test("activity remains available outside the overview with its clear control", a
   assert.match(controller, /button\("clear-log-button"\)[\s\S]*?byId\("activity-log"\)\.replaceChildren\(\)/)
   assert.match(styles, /@media \(max-width: 900px\)[\s\S]*?\.sidebar \{[^}]*flex-direction: row/)
 })
+
+test("archive grid opens key details in a modal", async () => {
+  const archive = await readFile(new URL("../src/ui/archive/archive-screen.tsx", import.meta.url), "utf8")
+  assert.doesNotMatch(archive, /Select a key|KeyPickerDialog|pickerOpen/)
+  assert.match(archive, /<Section[^>]*onSelect=\{setSelectedId\}/)
+  assert.match(archive, /<dialog[\s\S]*aria-label=\{selected \? `Details for \$\{selected\.name\}`/)
+  assert.match(archive, /if \(selected && !dialog\.open\) dialog\.showModal\(\)/)
+  assert.match(archive, /<KeyDetail key=\{selected\.id\}[\s\S]*?onClose=\{\(\) => setSelectedId\(undefined\)\}/)
+})

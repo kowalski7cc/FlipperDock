@@ -23,11 +23,12 @@ export function ArchiveScreen({ bridge, connection, download }: {
   const [query, setQuery] = useState("")
   const [selectedId, setSelectedId] = useState<string>()
   const search = useRef<HTMLInputElement>(null)
+  const detailDialog = useRef<HTMLDialogElement>(null)
   const connected = connection.status === "connected"
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent): void => {
-      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k" && search.current?.offsetParent) {
+      if (!selectedId && (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k" && search.current?.offsetParent) {
         event.preventDefault()
         search.current.focus()
         search.current.select()
@@ -35,7 +36,7 @@ export function ArchiveScreen({ bridge, connection, download }: {
     }
     window.addEventListener("keydown", onKey)
     return () => window.removeEventListener("keydown", onKey)
-  }, [])
+  }, [selectedId])
 
   const live = useMemo(() => records.filter((record) => !record.deleted), [records])
   const trashed = useMemo(() => records.filter((record) => record.deleted && !record.purge), [records])
@@ -59,6 +60,13 @@ export function ArchiveScreen({ bridge, connection, download }: {
   useEffect(() => {
     if (selectedId && !selected) setSelectedId(undefined)
   }, [selected, selectedId])
+
+  useEffect(() => {
+    const dialog = detailDialog.current
+    if (!dialog) return
+    if (selected && !dialog.open) dialog.showModal()
+    if (!selected && dialog.open) dialog.close()
+  }, [selected])
 
   const chips: Array<{ id: Filter; label: string; icon?: React.JSX.Element }> = [
     { id: "all", label: "All" },
@@ -134,7 +142,7 @@ export function ArchiveScreen({ bridge, connection, download }: {
         })}
       </nav>
 
-      <div className="mt-4 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(380px,440px)]">
+      <div className="mt-4">
         <main className="min-w-0" aria-label="Keys">
           {!loaded ? (
             <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(230px,1fr))]" aria-busy="true">
@@ -150,21 +158,27 @@ export function ArchiveScreen({ bridge, connection, download }: {
           )}
         </main>
 
-        <aside
-          className={`ar-detail fixed inset-0 z-40 overflow-y-auto bg-[var(--paper)] lg:sticky lg:top-24 lg:z-auto lg:max-h-[calc(100vh-7.5rem)] lg:rounded-3xl lg:border lg:border-[var(--line)] lg:bg-[var(--panel)] lg:shadow-[var(--shadow)] ${selected ? "ar-detail--open" : "pointer-events-none max-lg:invisible"}`}
-          aria-label="Key details"
-        >
-          {selected ? (
-            <KeyDetail key={selected.id} record={selected} bridge={bridge} connection={connection} download={download} onClose={() => setSelectedId(undefined)} onSelect={setSelectedId} />
-          ) : (
-            <div className="hidden h-full min-h-[360px] flex-col items-center justify-center gap-3 p-10 text-center text-[var(--muted)] lg:flex">
-              <span className="grid size-16 place-items-center rounded-2xl border border-dashed border-[var(--line)]"><Icons.chip size={30} /></span>
-              <strong className="text-base text-[var(--ink)]">Select a key</strong>
-              <span className="max-w-[26ch] text-sm">Pick a signal to send it, view what was recorded, or edit its details.</span>
-            </div>
-          )}
-        </aside>
       </div>
+      <dialog
+        ref={detailDialog}
+        className="ar-dialog ar-key-detail"
+        aria-label={selected ? `Details for ${selected.name}` : "Key details"}
+        onCancel={(event) => {
+          if (event.target !== event.currentTarget) return
+          event.preventDefault()
+          if (document.activeElement instanceof HTMLElement) document.activeElement.blur()
+          setSelectedId(undefined)
+        }}
+        onClick={(event) => {
+          if (event.target !== event.currentTarget) return
+          const bounds = event.currentTarget.getBoundingClientRect()
+          if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) {
+            setSelectedId(undefined)
+          }
+        }}
+      >
+        {selected ? <KeyDetail key={selected.id} record={selected} bridge={bridge} connection={connection} download={download} onClose={() => setSelectedId(undefined)} onSelect={setSelectedId} /> : null}
+      </dialog>
     </div>
   )
 }
