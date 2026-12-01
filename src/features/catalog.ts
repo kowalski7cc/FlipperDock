@@ -289,7 +289,7 @@ function manifestValue(value: string): string {
 
 export async function installCatalogApp(
   bridge: Bridge, app: CatalogApp, category: CatalogCategory, device: DeviceInfo, installed?: InstalledApp
-): Promise<void> {
+): Promise<InstalledApp> {
   const target = device.firmware?.target
   const api = device.firmware?.api
   if (!target || !api) throw new Error("Connected device lacks target/API metadata")
@@ -374,6 +374,17 @@ export async function installCatalogApp(
     catch (error) { cleanupFailures.push(`${item.backup}: ${errorMessage(error)}`) }
   }
   if (cleanupFailures.length) throw new Error(`App installed, but backup cleanup failed: ${cleanupFailures.join("; ")}`)
+  return {
+    path: appPath,
+    manifestPath,
+    name: app.name,
+    id: app.id,
+    versionId: app.versionId,
+    icon: icon || undefined,
+    buildApi: api,
+    installedVersion: app.version || undefined,
+    catalog: app
+  }
 }
 
 export async function uninstallApp(bridge: Bridge, app: InstalledApp): Promise<void> {

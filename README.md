@@ -54,6 +54,11 @@ apps copied to the SD card without a manifest are not shown. Updates require
 known firmware target and API metadata; unavailable compatibility information
 is reported rather than treated as up to date. Update all continues after an
 individual failure and reports the results.
+Installed apps are cached for the current connection; installs, updates, and
+uninstalls update that list without another scan. Catalog searches and pages
+are cached as they are requested. Use **Refresh** to reload the selected list;
+reconnecting or restarting the app clears both caches. If an app operation
+reports an uncertain failure, refresh the installed list to reconcile it.
 
 Firmware checks run automatically when update-server permission is available;
 if Chrome has withheld it, use **Check for updates** to request it. Stable

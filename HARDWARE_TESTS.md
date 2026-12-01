@@ -74,6 +74,12 @@ release:
     during a transfer and verify any recovery errors are visible and original
     files or recoverable backups remain. Repeat on USB and Bluetooth; verify
     reconnect, device switching, missing SD card, and multiple tabs.
+    Verify revisiting Apps and switching tabs does not rescan installed manifests,
+    including an empty list; installed Refresh rescans once. Install, update,
+    and uninstall without a rescan and verify the list changes; after a partial
+    failure, verify the error requests a refresh. Revisit catalog searches and
+    pages and confirm cached results are reused; catalog Refresh reloads them
+    without scanning the device. Reconnect and verify both caches reload.
 12. Toolbar right-click menu: verify left-click still opens the app; the Remote
     and Console actions open distinct windows and repeated clicks focus the
     existing window, including after service-worker suspension. Verify
