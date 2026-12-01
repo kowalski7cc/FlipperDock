@@ -15,7 +15,7 @@ type ViewProps = { hidden?: boolean; className?: string }
 function Brand(): React.JSX.Element {
   return (
     <div className="brand flex shrink-0 items-center gap-2.5">
-      <span className="brand__mark" aria-hidden="true">F</span>
+      <img className="brand__mark" src={chrome.runtime.getURL("icons/512x512.png")} alt="" width={36} height={36} />
       <div><strong>FlipperDock</strong><span>Chrome companion</span></div>
     </div>
   )
