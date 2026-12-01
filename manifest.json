@@ -12,7 +12,8 @@
     "unlimitedStorage",
     "fileSystemProvider",
     "contextMenus",
-    "notifications"
+    "notifications",
+    "alarms"
   ],
   "host_permissions": [
     "https://api.github.com/*",

@@ -11,6 +11,41 @@ import { RpcClient } from "./rpc-client"
 import { SerialTransport } from "./serial-transport"
 import type { FlipperTransport } from "./transport"
 
+interface ReconnectCandidate {
+  kind: TransportKind
+  selectedDevice?: string | number
+}
+
+async function availableCandidates(
+  bluetoothIds: string[],
+  preferred: TransportKind
+): Promise<ReconnectCandidate[]> {
+  if (typeof navigator === "undefined") throw new Error("Browser device APIs are unavailable")
+  const serial: ReconnectCandidate[] = []
+  const bluetooth: ReconnectCandidate[] = []
+  if ("serial" in navigator) {
+    try {
+      const ports = (await navigator.serial.getPorts()).filter((port) => {
+        const info = port.getInfo()
+        return info.usbVendorId === 0x0483 && info.usbProductId === 0x5740
+      })
+      serial.push(...ports.map((_port, index) => ({ kind: "serial" as const, selectedDevice: index })))
+    } catch (error) {
+      console.error("Unable to enumerate authorized USB devices", error)
+    }
+  }
+  if ("bluetooth" in navigator && bluetoothIds.length) {
+    try {
+      const devices = await navigator.bluetooth.getDevices()
+      bluetooth.push(...devices.filter((device) => bluetoothIds.includes(device.id))
+        .map((device) => ({ kind: "bluetooth" as const, selectedDevice: device.id })))
+    } catch (error) {
+      console.error("Unable to enumerate authorized Bluetooth devices", error)
+    }
+  }
+  return preferred === "bluetooth" ? [...bluetooth, ...serial] : [...serial, ...bluetooth]
+}
+
 export class ConnectionHost {
   private transport?: FlipperTransport
   private rpc?: RpcClient
@@ -34,6 +69,9 @@ export class ConnectionHost {
   private reconnectRevision = 0
   private manualRevision = 0
   private reconnectTimer?: ReturnType<typeof setTimeout>
+  private reconnectDelay = 1_000
+  private rememberedBluetooth: string[] = []
+  private preferredTransport: TransportKind = "serial"
 
   constructor(
     private readonly createTransport: (
@@ -42,7 +80,8 @@ export class ConnectionHost {
     ) => FlipperTransport = (kind, selectedDevice) =>
       kind === "bluetooth"
         ? new BluetoothTransport(String(selectedDevice ?? ""))
-        : new SerialTransport(typeof selectedDevice === "number" ? selectedDevice : undefined)
+        : new SerialTransport(typeof selectedDevice === "number" ? selectedDevice : undefined),
+    private readonly candidates: typeof availableCandidates = availableCandidates
   ) {}
 
   getApi(): DeviceApi {
@@ -67,7 +106,8 @@ export class ConnectionHost {
     const revision = this.manualRevision
     return this.withLifecycle(async () => {
       const state = await this.connectNow(kind, selectedDevice, () => revision === this.manualRevision)
-      if (kind === "serial") this.autoReconnectPaused = false
+      this.autoReconnectPaused = false
+      this.preferredTransport = kind
       return state
     })
   }
@@ -97,6 +137,8 @@ export class ConnectionHost {
       await this.api.setDatetime()
       if (isCurrent && !isCurrent()) throw new Error("Connection cancelled")
       this.mode = "rpc"
+      this.preferredTransport = kind
+      this.reconnectDelay = 1_000
       this.setState({
         status: "connected",
         transport: kind,
@@ -147,6 +189,22 @@ export class ConnectionHost {
     }
   }
 
+  configureReconnect(enabled: boolean, paused: boolean, preferred: TransportKind, bluetoothIds: string[]): void {
+    this.autoReconnectStarted = true
+    this.autoReconnectEnabled = enabled
+    this.autoReconnectPaused = paused
+    this.preferredTransport = preferred
+    this.rememberedBluetooth = bluetoothIds
+    if (!enabled || paused) {
+      this.cancelReconnect()
+      if (this.state.status === "connecting" && this.state.reconnecting) {
+        this.setState({ status: "disconnected" })
+      }
+    } else {
+      this.scheduleReconnect(0)
+    }
+  }
+
   pauseAutoReconnect(): void {
     this.manualRevision++
     this.autoReconnectPaused = true
@@ -168,7 +226,7 @@ export class ConnectionHost {
         (this.state.status === "connecting" && !this.state.reconnecting)) return
     const revision = this.reconnectRevision
     if (this.state.status !== "connecting" || !this.state.reconnecting) {
-      this.setState({ status: "connecting", transport: "serial", reconnecting: true, message: "Waiting for USB Flipper…" })
+      this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message: "Waiting for an authorized Flipper…" })
     }
     this.reconnectTimer = setTimeout(() => {
       this.reconnectTimer = undefined
@@ -177,17 +235,40 @@ export class ConnectionHost {
       void this.withLifecycle(async () => {
         if (!isCurrent() || this.state.status === "connected") return
         try {
-          await this.connectNow("serial", undefined, isCurrent, true)
+          const candidates = await this.candidates(this.rememberedBluetooth, this.preferredTransport)
+          if (!isCurrent()) return
+          let retryError: unknown
+          for (const candidate of candidates) {
+            try {
+              await this.connectNow(candidate.kind, candidate.selectedDevice, isCurrent, true)
+              break
+            } catch (error) {
+              if (!isCurrent()) return
+              retryError = error
+              console.warn(`Unable to reconnect ${candidate.kind} device`, error)
+            }
+          }
+          if (isCurrent() && this.getState().status !== "connected") {
+            const message = retryError
+              ? `Waiting for an authorized Flipper… ${errorMessage(retryError)}`
+              : "Waiting for an authorized Flipper…"
+            if (this.state.message !== message) {
+              this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message })
+            }
+          }
         } catch (error) {
           if (isCurrent()) {
-            const message = `Waiting for USB Flipper… ${errorMessage(error)}`
+            const message = `Waiting for an authorized Flipper… ${errorMessage(error)}`
             if (this.state.message !== message) {
-              this.setState({ status: "connecting", transport: "serial", reconnecting: true, message })
+              this.setState({ status: "connecting", transport: this.preferredTransport, reconnecting: true, message })
             }
           }
         }
-        if (isCurrent() && this.getState().status !== "connected") this.scheduleReconnect(1_000)
-      }).catch((error: unknown) => console.error("USB reconnect failed", error))
+        if (isCurrent() && this.getState().status !== "connected") {
+          this.scheduleReconnect(this.reconnectDelay)
+          this.reconnectDelay = Math.min(this.reconnectDelay * 2, 30_000)
+        }
+      }).catch((error: unknown) => console.error("Automatic reconnect failed", error))
     }, delay)
   }
 
@@ -411,8 +492,36 @@ export class ConnectionHost {
           } catch (error) {
             console.error("Unable to close disconnected RPC transport", error)
           }
-          if (kind === "serial") this.scheduleReconnect(1_000)
+          this.scheduleReconnect(1_000)
         })
+      }
+    })
+  }
+
+  async heartbeat(): Promise<void> {
+    await this.withLifecycle(async () => {
+      if (this.state.status !== "connected" || this.mode !== "rpc" || !this.rpc ||
+          this.operations || this.activities.size || this.waitingForCli) return
+      const rpc = this.rpc
+      this.operations++
+      let held = true
+      try {
+        await rpc.request("systemPingRequest", {}, 4_000)
+      } catch (error) {
+        console.error("Flipper heartbeat failed", error)
+        if (this.rpc === rpc) {
+          this.operations--
+          held = false
+          this.notifyIdle()
+          await this.disconnectNow()
+          this.scheduleReconnect(1_000)
+          return
+        }
+      } finally {
+        if (held) {
+          this.operations--
+          this.notifyIdle()
+        }
       }
     })
   }

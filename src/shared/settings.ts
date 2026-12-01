@@ -1,1 +1,6 @@
 export const AUTO_RECONNECT_KEY = "flipperdock.autoReconnect"
+export const BACKGROUND_RECONNECT_KEY = "flipperdock.backgroundReconnect"
+export const AUTO_MOUNT_KEY = "flipperdock.autoMount"
+export const RECONNECT_PAUSED_KEY = "flipperdock.reconnectPaused"
+export const REMEMBERED_BLUETOOTH_KEY = "flipperdock.bluetoothDevices"
+export const LAST_TRANSPORT_KEY = "flipperdock.lastTransport"

@@ -8,6 +8,24 @@ import {
 const host = new ConnectionHost()
 const cliOwners = new Set<string>()
 const screenOwners = new Set<string>()
+let heartbeatTimer: ReturnType<typeof setInterval> | undefined
+let heartbeatPending = false
+
+function setHeartbeat(enabled: boolean): void {
+  if (!enabled && heartbeatTimer) {
+    clearInterval(heartbeatTimer)
+    heartbeatTimer = undefined
+  }
+  if (!enabled || heartbeatTimer) return
+  heartbeatTimer = setInterval(() => {
+    void chrome.runtime.sendMessage({ channel: "flipper-heartbeat" })
+      .catch((error: unknown) => console.error("Background worker heartbeat failed", error))
+    if (heartbeatPending) return
+    heartbeatPending = true
+    void host.heartbeat().catch((error: unknown) => console.error("Device heartbeat failed", error))
+      .finally(() => { heartbeatPending = false })
+  }, 20_000)
+}
 
 chrome.runtime.onConnect.addListener((port) => {
   if (port.name.startsWith("flipper-firmware:")) {
@@ -73,6 +91,20 @@ host.onEvent((event) => {
 
 chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   if (!isFlipperRequest(message) || message.target !== "offscreen") return false
+  if (message.method === "connection.configureReconnect") {
+    const { enabled, paused, preferred, bluetoothIds, background } = message.params ?? {}
+    if (typeof enabled !== "boolean" || typeof paused !== "boolean" ||
+        (preferred !== "serial" && preferred !== "bluetooth") ||
+        !Array.isArray(bluetoothIds) || !bluetoothIds.every((id) => typeof id === "string") ||
+        typeof background !== "boolean") {
+      sendResponse({ channel: "flipper-response", id: message.id, error: "Invalid reconnect configuration" } satisfies FlipperResponse)
+      return false
+    }
+    host.configureReconnect(enabled, paused, preferred, bluetoothIds)
+    setHeartbeat(background && enabled && !paused)
+    sendResponse({ channel: "flipper-response", id: message.id, result: host.getState() } satisfies FlipperResponse)
+    return false
+  }
   if (message.method === "connection.startAutoReconnect" ||
       message.method === "connection.setAutoReconnect") {
     const enabled = message.params?.enabled

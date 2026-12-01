@@ -30,8 +30,9 @@ Mount results and errors appear as notifications.
 - USB serial and Bluetooth discovery, device properties, battery/storage details, and a locate alert.
 - Overview includes a live screen preview that opens Remote Control, a device
   information dialog, and firmware update controls.
-- Automatic reconnection of previously authorized USB devices, controlled by a
-  persistent setting on the Overview page (enabled by default).
+- Settings for automatic reconnection of authorized USB and Bluetooth devices,
+  background reconnect, and automatic ChromeOS Files mounting (all enabled by
+  default for new settings).
 - Interactive USB Flipper CLI with ANSI/VT colors, keyboard input, and device splash.
 - Live Remote Control over USB or Bluetooth, with short/long button presses,
   PNG screenshots, and a desktop unlock request.
@@ -68,13 +69,20 @@ the unit tests.
 ## Current platform notes
 
 - Web Serial is the fully exercised browser transport path.
-- When the app opens, USB auto-reconnect tries the first authorized matching
-  Flipper and retries after unexpected disconnects or firmware reboots while
-  the connection host remains active. With multiple authorized Flippers, this
-  may select a different device. Choose **Choose device** to select a device
-  or **Cancel** to stop retries. A manual disconnect pauses retries until a
-  manual connection, re-enabling the setting, or a fresh host session.
-  Bluetooth connections are not automatically reconnected.
+- Open **Settings** at the bottom of the navigation sidebar to control automatic
+  reconnection, background reconnect, and ChromeOS auto-mounting. Existing USB
+  auto-reconnect preferences are preserved and now apply to both transports.
+- Reconnection tries available previously authorized USB devices and remembered
+  Bluetooth devices, preferring the most recently connected transport. Only one
+  device connects at a time; USB ports may be indistinguishable and a different
+  authorized Flipper may be selected. Pairing still requires a user gesture.
+  **Cancel** or manual disconnect pauses automatic retries across restarts until
+  a successful manual connection or re-enabling automatic reconnection.
+- Background reconnect can maintain and retry a connection with all FlipperDock
+  windows closed. When disabled, the existing connection is left intact but
+  retries stop after the last window closes. Device and worker heartbeats and
+  periodic recovery are best-effort: Chrome shutdown, sleep, revoked permission,
+  or device/OS limitations can interrupt the connection or require pairing again.
 - The Console uses the Flipper's native CLI over USB. Commands such as
   `storage list /ext` are passed through unchanged; `ls` is not a standard
   Flipper command. While the console is open, RPC features, including mounted
@@ -98,8 +106,9 @@ the unit tests.
 - Web Bluetooth follows the Android sequence: select the Flipper, establish GATT, access the protected Flipper service, and confirm the numeric code displayed by ChromeOS and the Flipper. If Chromium/ChromeOS does not show the pairing UI, the browser build lacks a secure-bond UI and the hardware path is not available on that system.
 - DFU recovery remains a browser-specific capability path: normal firmware updates work through Flipper RPC; WebUSB recovery should be hardware-smoke-tested before release on each ChromeOS version.
 - ChromeOS Files mounting is unavailable on non-ChromeOS Chrome distributions and degrades to the in-extension file browser.
-- Disconnecting unmounts Flipper volumes from ChromeOS Files; mount them again
-  manually after reconnecting.
+- Disconnecting unmounts Flipper volumes from ChromeOS Files. By default the
+  preferred available root is mounted on each successful connection. Disabling
+  auto-mount leaves current mounts in place and stops future automatic mounts.
 
 ## Privacy
 

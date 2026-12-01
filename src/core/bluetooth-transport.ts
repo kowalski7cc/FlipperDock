@@ -10,6 +10,7 @@ export class BluetoothTransport implements FlipperTransport {
   readonly kind = "bluetooth"
   private device?: BluetoothDevice
   private server?: BluetoothRemoteGATTServer
+  private rx?: BluetoothRemoteGATTCharacteristic
   private tx?: BluetoothRemoteGATTCharacteristic
   private overflow?: BluetoothRemoteGATTCharacteristic
   private remainingBuffer = 0
@@ -42,8 +43,9 @@ export class BluetoothTransport implements FlipperTransport {
       throw new TransportError("Web Bluetooth is unavailable in this browser")
     }
     const devices = await navigator.bluetooth.getDevices()
-    const device =
-      devices.find((entry) => entry.id === this.selectedDeviceId) ?? devices[0]
+    const device = this.selectedDeviceId
+      ? devices.find((entry) => entry.id === this.selectedDeviceId)
+      : devices[0]
     if (!device?.gatt) {
       throw new TransportError(
         "No authorized Flipper Bluetooth device. Pair Bluetooth from Connect first."
@@ -58,6 +60,8 @@ export class BluetoothTransport implements FlipperTransport {
         error
       )
     }
+    this.device = device
+    this.server = server
     let service: BluetoothRemoteGATTService
     try {
       service = await server.getPrimaryService(SERVICE)
@@ -70,8 +74,7 @@ export class BluetoothTransport implements FlipperTransport {
     const rx = await service.getCharacteristic(RX)
     const tx = await service.getCharacteristic(TX)
     const overflow = await service.getCharacteristic(OVERFLOW)
-    this.device = device
-    this.server = server
+    this.rx = rx
     this.tx = tx
     this.overflow = overflow
     device.addEventListener("gattserverdisconnected", this.handleDisconnect, {
@@ -90,12 +93,14 @@ export class BluetoothTransport implements FlipperTransport {
       this.handleDisconnect
     )
     this.server?.disconnect()
+    this.rx?.removeEventListener("characteristicvaluechanged", this.handleRx)
     this.overflow?.removeEventListener(
       "characteristicvaluechanged",
       this.handleOverflow
     )
     this.device = undefined
     this.server = undefined
+    this.rx = undefined
     this.tx = undefined
     this.overflow = undefined
   }

@@ -5,18 +5,25 @@ release:
 
 1. Chrome desktop and ChromeOS with Web Serial authorization, disconnect,
    reconnect, and an unplug during each major transfer.
-   Verify auto-reconnect on app launch, unplug/replug and firmware reboot with
-   an authorized device; the default-on setting persists across app launches.
+   Verify auto-reconnect on browser startup, unplug/replug and firmware reboot
+   with authorized USB and Bluetooth devices; settings persist across app launches.
    Disable and re-enable it, cancel a retry, manually disconnect, connect
-   manually while retrying, and open multiple app tabs. Confirm no chooser is
-   opened automatically and that Bluetooth connections are not interrupted.
-   With multiple authorized USB devices, verify that the first matching port is
-   selected. Confirm disconnected ChromeOS Files volumes stay unmounted until
-   explicitly mounted again.
+   manually while retrying, and open multiple app tabs. Verify cancellation
+   remains paused across browser restart and re-enabling reconnect clears it.
+   Close all app and popup windows and verify background reconnection and idle
+   operation with the setting enabled; disable it and verify an existing session
+   remains connected but retries stop while windows are closed. Confirm no chooser
+   opens automatically. Test multiple authorized USB and remembered Bluetooth
+   devices, transport preference and fallback, and revoked permissions.
+   On ChromeOS verify automatic mounting after every connection, no duplicate
+   mounts, unmount on disconnect, and that disabling auto-mount retains an
+   existing mount but prevents later automatic mounts.
 2. Current firmware with `/ext` storage and an older firmware exposing `/int`.
    Confirm only available roots are shown and mounted.
-3. Web Bluetooth pairing, reconnect, GATT MTU fragmentation, RPC timeout,
-   battery metadata, and disconnect recovery.
+3. Web Bluetooth pairing, remembered-device reconnect after browser restart,
+   GATT MTU fragmentation, RPC timeout, battery metadata, and disconnect
+   recovery. Test system sleep and extension reload; note that continuity and
+   retained browser permissions are not guaranteed.
 4. USB CLI: open while connected and verify the device's splash, colors,
    native `help` and `storage list /ext` output, editing/history keys, paste,
    Ctrl+C and copy. Verify a command with spaces is passed unchanged and `ls`

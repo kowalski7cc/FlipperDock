@@ -1,15 +1,22 @@
 import { errorMessage } from "./shared/errors"
-import { AUTO_RECONNECT_KEY } from "./shared/settings"
+import {
+  AUTO_MOUNT_KEY, AUTO_RECONNECT_KEY, BACKGROUND_RECONNECT_KEY, LAST_TRANSPORT_KEY,
+  RECONNECT_PAUSED_KEY, REMEMBERED_BLUETOOTH_KEY
+} from "./shared/settings"
+import { preferredStorageRoot } from "./shared/storage-root"
 import {
   isFlipperEvent,
   isFlipperRequest,
   type FlipperRequest,
-  type FlipperResponse
+  type FlipperResponse,
+  type ConnectionState,
+  type TransportKind
 } from "./shared/types"
 import { FlipperProvider } from "./provider"
 import { handleMenuClick, notifyMenu, registerMenu } from "./menu"
 
 const OFFSCREEN_URL = "dist/offscreen.html"
+const RECONNECT_ALARM = "flipperdock.reconnect"
 let offscreenPromise: Promise<void> | undefined
 
 async function ensureOffscreen(): Promise<void> {
@@ -53,27 +60,78 @@ async function invokeOffscreen(
 }
 
 let preferenceTransition: Promise<unknown> = Promise.resolve()
+const uiPorts = new Set<chrome.runtime.Port>()
 function queuePreference<T>(operation: () => Promise<T>): Promise<T> {
   const result = preferenceTransition.then(operation)
   preferenceTransition = result.catch(() => undefined)
   return result
 }
 
+async function configureReconnect(forceHost = false): Promise<FlipperResponse | undefined> {
+  const stored = await chrome.storage.local.get([
+    AUTO_RECONNECT_KEY, BACKGROUND_RECONNECT_KEY, RECONNECT_PAUSED_KEY,
+    REMEMBERED_BLUETOOTH_KEY, LAST_TRANSPORT_KEY
+  ])
+  const background = stored[BACKGROUND_RECONNECT_KEY] !== false
+  const enabled = stored[AUTO_RECONNECT_KEY] !== false && (background || uiPorts.size > 0)
+  const paused = stored[RECONNECT_PAUSED_KEY] === true
+  if (background && enabled && !paused) {
+    if (!await chrome.alarms.get(RECONNECT_ALARM)) {
+      await chrome.alarms.create(RECONNECT_ALARM, { periodInMinutes: 1 })
+    }
+  } else {
+    await chrome.alarms.clear(RECONNECT_ALARM)
+  }
+  const contexts = await chrome.runtime.getContexts({ contextTypes: ["OFFSCREEN_DOCUMENT"] })
+  const exists = Boolean(offscreenPromise) || contexts.some((context) => context.documentUrl?.endsWith(OFFSCREEN_URL))
+  if (!exists && !forceHost && !(enabled && background && !paused)) return undefined
+  const ids: unknown = stored[REMEMBERED_BLUETOOTH_KEY]
+  const response = await invokeOffscreen({
+    channel: "flipper",
+    target: "offscreen",
+    id: crypto.randomUUID(),
+    method: "connection.configureReconnect",
+    params: {
+      enabled,
+      paused,
+      background,
+      preferred: stored[LAST_TRANSPORT_KEY] === "bluetooth" ? "bluetooth" : "serial",
+      bluetoothIds: Array.isArray(ids) ? ids.filter((id): id is string => typeof id === "string") : []
+    }
+  })
+  if (response.error) throw new Error(response.error)
+  return response
+}
+
+function refreshReconnect(forceHost = false): void {
+  void queuePreference(() => configureReconnect(forceHost)).catch((error: unknown) => {
+    console.error("Unable to configure automatic reconnection", error)
+  })
+}
+
 chrome.storage.onChanged.addListener((changes, area) => {
-  const change = changes[AUTO_RECONNECT_KEY]
-  if (area !== "local" || !change) return
+  if (area !== "local" || (!changes[AUTO_RECONNECT_KEY] && !changes[BACKGROUND_RECONNECT_KEY])) return
   void queuePreference(async () => {
-    const contexts = await chrome.runtime.getContexts({ contextTypes: ["OFFSCREEN_DOCUMENT"] })
-    if (!offscreenPromise && !contexts.some((context) => context.documentUrl?.endsWith(OFFSCREEN_URL))) return
-    const response = await invokeOffscreen({
-      channel: "flipper",
-      target: "offscreen",
-      id: crypto.randomUUID(),
-      method: "connection.setAutoReconnect",
-      params: { enabled: change.newValue !== false }
-    })
-    if (response.error) throw new Error(response.error)
-  }).catch((error: unknown) => console.error("Unable to update USB auto-reconnect", error))
+    if (changes[AUTO_RECONNECT_KEY]?.newValue === true) {
+      await chrome.storage.local.set({ [RECONNECT_PAUSED_KEY]: false })
+    }
+    await configureReconnect()
+  }).catch((error: unknown) => console.error("Unable to update automatic reconnection", error))
+})
+
+chrome.runtime.onConnect.addListener((port) => {
+  if (port.name !== "flipper-ui") return
+  uiPorts.add(port)
+  refreshReconnect(true)
+  port.onDisconnect.addListener(() => {
+    uiPorts.delete(port)
+    refreshReconnect()
+  })
+})
+
+chrome.runtime.onStartup.addListener(() => refreshReconnect())
+chrome.alarms.onAlarm.addListener((alarm) => {
+  if (alarm.name === RECONNECT_ALARM) refreshReconnect()
 })
 
 const provider = new FlipperProvider(async (method, params = {}) => {
@@ -87,6 +145,14 @@ const provider = new FlipperProvider(async (method, params = {}) => {
   if (response.error) throw new Error(response.error)
   return response.result
 })
+
+async function providerState(): Promise<ConnectionState> {
+  const response = await invokeOffscreen({
+    channel: "flipper", target: "offscreen", id: crypto.randomUUID(), method: "connection.state"
+  })
+  if (response.error) throw new Error(response.error)
+  return response.result as ConnectionState
+}
 
 let providerTransition: Promise<unknown> = Promise.resolve()
 function queueProvider<T>(operation: () => Promise<T>): Promise<T> {
@@ -104,6 +170,7 @@ chrome.action.onClicked.addListener(() => {
 })
 
 chrome.runtime.onInstalled.addListener((details) => {
+  refreshReconnect()
   void registerMenu().catch((error: unknown) => {
     console.error("Unable to register extension menu", error)
     void notifyMenu(`Unable to register extension menu: ${errorMessage(error)}`).catch((notificationError: unknown) =>
@@ -128,9 +195,16 @@ chrome.contextMenus.onClicked.addListener((info) => {
   })
 })
 
+let connectionRevision = 0
+let manualConnectionRevision = 0
 chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+  if (message?.channel === "flipper-heartbeat") {
+    sendResponse({ ok: true })
+    return false
+  }
   if (isFlipperEvent(message)) {
-    const state = message.detail as { status?: string } | undefined
+    const state = message.detail as ConnectionState | undefined
+    if (message.event === "connection-state") connectionRevision++
     if (
       message.event === "connection-state" &&
       (state?.status === "disconnected" || state?.status === "error")
@@ -139,20 +213,77 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
         console.error("Unable to unmount Flipper Files mounts", error)
       })
     }
+    if (message.event === "connection-state" && state?.status === "connected" && state.device) {
+      const revision = connectionRevision
+      if (state.transport) {
+        const transport = state.transport
+        void queuePreference(async () => {
+          if (revision === connectionRevision) await chrome.storage.local.set({ [LAST_TRANSPORT_KEY]: transport })
+        }).catch((error: unknown) => console.error("Unable to remember the connected transport", error))
+      }
+      void queueProvider(async () => {
+        const [platform, stored] = await Promise.all([
+          chrome.runtime.getPlatformInfo(),
+          chrome.storage.local.get(AUTO_MOUNT_KEY)
+        ])
+        if (revision !== connectionRevision || platform.os !== "cros" || stored[AUTO_MOUNT_KEY] === false) return
+        const current = await providerState()
+        if (revision !== connectionRevision || current.status !== "connected" || !current.device) return
+        await provider.commandForApp("provider.mount", { root: preferredStorageRoot(current.device) })
+      }).catch((error: unknown) => {
+        const message = `Unable to automatically mount Flipper storage: ${errorMessage(error)}`
+        console.error(message, error)
+        void notifyMenu(message).catch((notificationError: unknown) => console.error("Unable to show mount notification", notificationError))
+      })
+    }
     return false
   }
   if (!isFlipperRequest(message) || message.target !== "background") return false
   if (message.method === "connection.startAutoReconnect") {
     void queuePreference(async () => {
-      const stored = await chrome.storage.local.get(AUTO_RECONNECT_KEY)
-      return invokeOffscreen({
-        ...message,
-        params: { ...message.params, enabled: stored[AUTO_RECONNECT_KEY] !== false }
-      })
+      const response = await configureReconnect(true)
+      return { ...response, id: message.id }
     }).then(sendResponse, (error: unknown) => sendResponse({
       channel: "flipper-response",
       id: message.id,
       error: errorMessage(error)
+    } satisfies FlipperResponse))
+    return true
+  }
+  if (message.method === "connection.pauseAutoReconnect" || message.method === "connection.disconnect") {
+    manualConnectionRevision++
+    void queuePreference(async () => {
+      await chrome.storage.local.set({ [RECONNECT_PAUSED_KEY]: true })
+      const response = await invokeOffscreen(message)
+      await configureReconnect()
+      return response
+    }).then(sendResponse, (error: unknown) => sendResponse({
+      channel: "flipper-response", id: message.id, error: errorMessage(error)
+    } satisfies FlipperResponse))
+    return true
+  }
+  if (message.method === "connection.connect") {
+    const revision = manualConnectionRevision
+    void (async () => {
+      const response = await invokeOffscreen(message)
+      if (response.error) return response
+      await queuePreference(async () => {
+        if (revision !== manualConnectionRevision) throw new Error("Connection cancelled")
+        const kind = message.params?.transport as TransportKind
+        const stored = await chrome.storage.local.get(REMEMBERED_BLUETOOTH_KEY)
+        const existing: unknown = stored[REMEMBERED_BLUETOOTH_KEY]
+        const ids = Array.isArray(existing) ? existing.filter((id): id is string => typeof id === "string") : []
+        const selected = message.params?.selectedDevice
+        if (kind === "bluetooth" && typeof selected === "string" && !ids.includes(selected)) ids.push(selected)
+        if (revision !== manualConnectionRevision) throw new Error("Connection cancelled")
+        await chrome.storage.local.set({
+          [RECONNECT_PAUSED_KEY]: false, [LAST_TRANSPORT_KEY]: kind, [REMEMBERED_BLUETOOTH_KEY]: ids
+        })
+        await configureReconnect()
+      })
+      return response
+    })().then(sendResponse, (error: unknown) => sendResponse({
+      channel: "flipper-response", id: message.id, error: errorMessage(error)
     } satisfies FlipperResponse))
     return true
   }

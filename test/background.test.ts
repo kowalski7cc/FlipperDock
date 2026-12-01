@@ -20,6 +20,7 @@ test("concurrent requests wait for the offscreen host to finish starting", async
   const updated = new Promise<void>((resolve) => { settingUpdated = resolve })
   const messages: FlipperRequest[] = []
   let preferenceReads = 0
+  let configurationCalls = 0
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
@@ -28,10 +29,12 @@ test("concurrent requests wait for the offscreen host to finish starting", async
         getContexts: async () => created ? [{ documentUrl: "chrome-extension://test/dist/offscreen.html" }] : [],
         sendMessage: async (message: FlipperRequest) => {
           messages.push(message)
-          if (message.method === "connection.setAutoReconnect") settingUpdated()
+          if (message.method === "connection.configureReconnect" && ++configurationCalls === 2) settingUpdated()
           return ready ? { channel: "flipper-response", id: message.id, result: "ready" } : undefined
         },
         onInstalled: listener,
+        onStartup: listener,
+        onConnect: listener,
         onMessage: { addListener: (callback: typeof onMessage) => { onMessage = callback } }
       },
       offscreen: {
@@ -42,9 +45,15 @@ test("concurrent requests wait for the offscreen host to finish starting", async
           ready = true
         }
       },
+      alarms: {
+        onAlarm: listener,
+        get: async () => ({ name: "flipperdock.reconnect" }),
+        create: async () => undefined,
+        clear: async () => true
+      },
       storage: {
         onChanged: { addListener: (callback: typeof onChanged) => { onChanged = callback } },
-        local: { get: async () => {
+        local: { set: async () => undefined, get: async () => {
           preferenceReadStarted()
           return preferenceReads++ === 0 ? preference : {}
         } }
@@ -90,15 +99,15 @@ test("concurrent requests wait for the offscreen host to finish starting", async
     await updated
     assert.deepEqual(messages.filter((message) => message.method.startsWith("connection.") &&
       message.method !== "connection.state").map(({ method, params }) => ({ method, params })), [
-      { method: "connection.startAutoReconnect", params: { enabled: false } },
-      { method: "connection.setAutoReconnect", params: { enabled: true } }
+      { method: "connection.configureReconnect", params: { enabled: false, paused: false, background: true, preferred: "serial", bluetoothIds: [] } },
+      { method: "connection.configureReconnect", params: { enabled: true, paused: false, background: true, preferred: "serial", bluetoothIds: [] } }
     ])
     await new Promise<unknown>((resolve) => {
       onMessage!({
         channel: "flipper", target: "background", id: "default", method: "connection.startAutoReconnect"
       }, {}, resolve)
     })
-    assert.deepEqual(messages.at(-1)?.params, { enabled: true })
+    assert.deepEqual(messages.at(-1)?.params, { enabled: true, paused: false, background: true, preferred: "serial", bluetoothIds: [] })
   } finally {
     finishCreation()
     finishPreferenceRead({})

@@ -41,7 +41,7 @@ export class SerialTransport implements FlipperTransport {
       return info.usbVendorId === 0x0483 && info.usbProductId === 0x5740
     })
     const selectedIndex = this.selectedPortIndex ?? 0
-    const port = ports[selectedIndex] ?? ports[0]
+    const port = ports[selectedIndex]
     if (!port) {
       throw new TransportError(
         "No authorized Flipper serial port. Use Connect to grant access."

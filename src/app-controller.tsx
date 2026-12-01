@@ -9,7 +9,7 @@ import {
   type FirmwareChannel
 } from "./features/firmware"
 import { errorMessage } from "./shared/errors"
-import { AUTO_RECONNECT_KEY } from "./shared/settings"
+import { AUTO_MOUNT_KEY, AUTO_RECONNECT_KEY, BACKGROUND_RECONNECT_KEY } from "./shared/settings"
 import { preferredStorageRoot } from "./shared/storage-root"
 import type {
   ConnectionState,
@@ -54,7 +54,6 @@ let appsView: AppsView | undefined
 let currentView = "dashboard"
 let navigationRevision = 0
 let connectionRevision = 0
-let autoReconnectSettingRevision = 0
 let firmwareChannels: FirmwareChannel[] = []
 let firmwareRevision = 0
 let firmwareBusy = false
@@ -777,7 +776,7 @@ function setupFirmware(): void {
       started = true
       firmwareAwaitingReboot = connection.status === "connected" && connectionRevision === revision
       const autoReconnect = byId<HTMLInputElement>("auto-reconnect").checked
-      showToast(device.transport === "serial" && autoReconnect
+      showToast(autoReconnect
         ? "Firmware update started. FlipperDock will reconnect after reboot."
         : "Firmware update started. Reconnect manually after reboot.")
     } finally {
@@ -882,25 +881,40 @@ window.addEventListener("flipperdock-pairing", (event) => {
   if (detail.message) showToast(detail.message)
 })
 const autoReconnectInput = byId<HTMLInputElement>("auto-reconnect")
+const settingsInputs = [
+  [AUTO_RECONNECT_KEY, autoReconnectInput],
+  [BACKGROUND_RECONNECT_KEY, byId<HTMLInputElement>("background-reconnect")],
+  [AUTO_MOUNT_KEY, byId<HTMLInputElement>("auto-mount")]
+] as const
+const settingRevisions = new Map<string, number>()
+button("settings-button").addEventListener("click", () => {
+  byId<HTMLDialogElement>("settings-dialog").showModal()
+})
 chrome.storage.onChanged.addListener((changes, area) => {
-  if (area === "local" && changes[AUTO_RECONNECT_KEY]) {
-    autoReconnectSettingRevision++
-    autoReconnectInput.checked = changes[AUTO_RECONNECT_KEY].newValue !== false
+  if (area !== "local") return
+  for (const [key, input] of settingsInputs) {
+    if (!changes[key]) continue
+    settingRevisions.set(key, (settingRevisions.get(key) ?? 0) + 1)
+    input.checked = changes[key].newValue !== false
   }
 })
-autoReconnectInput.addEventListener("change", () => {
-  void chrome.storage.local.set({ [AUTO_RECONNECT_KEY]: autoReconnectInput.checked }).catch((error: unknown) => {
-    autoReconnectInput.checked = !autoReconnectInput.checked
-    showToast(`Unable to save auto-reconnect setting: ${errorMessage(error)}`, "error")
+for (const [key, input] of settingsInputs) {
+  input.addEventListener("change", () => {
+    const checked = input.checked
+    const revision = settingRevisions.get(key) ?? 0
+    void chrome.storage.local.set({ [key]: checked }).catch((error: unknown) => {
+      if ((settingRevisions.get(key) ?? 0) === revision) input.checked = !checked
+      showToast(`Unable to save setting: ${errorMessage(error)}`, "error")
+    })
   })
-})
+}
 void (async () => {
-  const settingRevision = autoReconnectSettingRevision
-  const stored = await chrome.storage.local.get(AUTO_RECONNECT_KEY)
-  if (settingRevision === autoReconnectSettingRevision) {
-    autoReconnectInput.checked = stored[AUTO_RECONNECT_KEY] !== false
+  const revisions = new Map(settingRevisions)
+  const stored = await chrome.storage.local.get(settingsInputs.map(([key]) => key))
+  for (const [key, input] of settingsInputs) {
+    if ((revisions.get(key) ?? 0) === (settingRevisions.get(key) ?? 0)) input.checked = stored[key] !== false
+    input.disabled = false
   }
-  autoReconnectInput.disabled = false
   const revision = connectionRevision
   const state = await bridge.call<ConnectionState>("connection.startAutoReconnect")
   if (revision === connectionRevision) updateConnection(state)

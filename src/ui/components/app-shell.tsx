@@ -109,10 +109,6 @@ function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
           <pre id="firmware-output" className="firmware-output" aria-live="polite" />
         </section>
       </div>
-      <section className="card">
-        <label><input id="auto-reconnect" type="checkbox" disabled /> Automatically reconnect USB devices</label>
-        <p>Reconnects previously authorized USB devices. Bluetooth connections are not reconnected automatically.</p>
-      </section>
       <section className="card activity-card">
         <div className="section-heading flex items-center justify-between gap-3">
           <h2>Activity</h2>
@@ -344,6 +340,7 @@ export function AppShell(): React.JSX.Element {
               </button>
             )
           })}
+          <button id="settings-button" className="nav-item settings-button" type="button">Settings</button>
         </nav>
         <main id="content" className="content min-w-0" tabIndex={-1}>
           <PageContent activeView={activeView} />
@@ -364,6 +361,19 @@ export function AppShell(): React.JSX.Element {
           <form method="dialog"><button className="button button--small" type="submit">Close</button></form>
         </div>
         <div id="device-details-content" />
+      </dialog>
+      <dialog id="settings-dialog" aria-labelledby="settings-title">
+        <div className="section-heading">
+          <h2 id="settings-title">Settings</h2>
+          <form method="dialog"><button className="button button--small" type="submit">Close</button></form>
+        </div>
+        <div className="settings-options">
+          <label><input id="auto-reconnect" type="checkbox" disabled /> Automatically reconnect USB and Bluetooth devices</label>
+          <label><input id="background-reconnect" type="checkbox" disabled /> Reconnect in the background</label>
+          <p>Keep trying when FlipperDock windows are closed. Browser and device availability may limit reconnection.</p>
+          <label><input id="auto-mount" type="checkbox" disabled /> Automatically mount storage on ChromeOS</label>
+          <p>Mount the preferred storage when a device connects.</p>
+        </div>
       </dialog>
     </>
   )

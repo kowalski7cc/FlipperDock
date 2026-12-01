@@ -11,6 +11,7 @@ import {
 import { decodeMain, encodeMain } from "../src/core/protobuf-codec"
 import { RpcClient } from "../src/core/rpc-client"
 import { SerialTransport } from "../src/core/serial-transport"
+import { BluetoothTransport } from "../src/core/bluetooth-transport"
 import { MemoryTransport } from "../src/core/transport"
 
 test("serial reconnect selects the first authorized matching USB port", async () => {
@@ -46,6 +47,22 @@ test("serial reconnect selects the first authorized matching USB port", async ()
     await transport.open()
     assert.deepEqual([unrelated.opens, first.opens, second.opens], [0, 1, 0])
     await transport.close()
+    await assert.rejects(new SerialTransport(2).open(), /No authorized Flipper serial port/)
+    assert.deepEqual([unrelated.opens, first.opens, second.opens], [0, 1, 0])
+  } finally {
+    if (descriptor) Object.defineProperty(globalThis, "navigator", descriptor)
+    else Reflect.deleteProperty(globalThis, "navigator")
+  }
+})
+
+test("Bluetooth reconnect does not substitute an unrelated authorized device", async () => {
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, "navigator")
+  Object.defineProperty(globalThis, "navigator", {
+    configurable: true,
+    value: { bluetooth: { getDevices: async () => [{ id: "other" }] } }
+  })
+  try {
+    await assert.rejects(new BluetoothTransport("missing").open(), /No authorized Flipper Bluetooth device/)
   } finally {
     if (descriptor) Object.defineProperty(globalThis, "navigator", descriptor)
     else Reflect.deleteProperty(globalThis, "navigator")

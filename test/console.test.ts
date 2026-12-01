@@ -406,6 +406,8 @@ class ReconnectTransport extends DeviceTransport {
   }
 }
 
+const serialCandidates = async (): Promise<Array<{ kind: "serial" }>> => [{ kind: "serial" }]
+
 test("USB auto-reconnect retries sequentially and recovers after RPC loss", async () => {
   const transports: ReconnectTransport[] = []
   const selections: Array<string | number | undefined> = []
@@ -415,7 +417,7 @@ test("USB auto-reconnect retries sequentially and recovers after RPC loss", asyn
     if (!transports.length) transport.failOpenAt.add(1)
     transports.push(transport)
     return transport
-  })
+  }, serialCandidates)
   try {
     host.startAutoReconnect(true)
     host.startAutoReconnect(true)
@@ -438,7 +440,7 @@ test("USB auto-reconnect recovers from CLI disconnect", async () => {
     const transport = new ReconnectTransport()
     transports.push(transport)
     return transport
-  })
+  }, serialCandidates)
 
   try {
     host.startAutoReconnect(true)
@@ -458,7 +460,7 @@ test("USB loss while CLI waits for an RPC operation also triggers reconnect", as
     const transport = new ReconnectTransport()
     transports.push(transport)
     return transport
-  })
+  }, serialCandidates)
   try {
     host.startAutoReconnect(true)
     await waitUntil(() => host.getState().status === "connected")
@@ -483,7 +485,7 @@ test("manual disconnect pauses retries until re-enabled or explicitly connected"
     const transport = new ReconnectTransport()
     transports.push(transport)
     return transport
-  })
+  }, serialCandidates)
   try {
     host.startAutoReconnect(true)
     await waitUntil(() => host.getState().status === "connected")
@@ -508,7 +510,7 @@ test("disabling auto-reconnect cancels an in-flight attempt without publishing a
   const gate = new Promise<void>((resolve) => { release = resolve })
   const transport = new ReconnectTransport()
   transport.gate = gate
-  const host = new ConnectionHost(() => transport)
+  const host = new ConnectionHost(() => transport, serialCandidates)
   const states: string[] = []
   host.onEvent((event) => {
     if (event.event === "connection-state") states.push((event.detail as { status: string }).status)
@@ -547,7 +549,7 @@ test("manual connection supersedes an in-flight automatic attempt", async () => 
   const host = new ConnectionHost((_kind, selected) => {
     selections.push(selected)
     return selections.length === 1 ? automatic : manual
-  })
+  }, serialCandidates)
   try {
     host.startAutoReconnect(true)
     await waitUntil(() => selections.length === 1)
@@ -591,4 +593,97 @@ test("auto-reconnect does not replace a Bluetooth connection", async () => {
   assert.equal(host.getState().status, "connected")
   assert.equal(transport.opens, 1)
   await host.disconnect()
+})
+
+test("reconnect tries remembered Bluetooth before USB and falls back after failure", async () => {
+  const attempts: Array<[TransportKind, string | number | undefined]> = []
+  const bluetooth = new ReconnectTransport("bluetooth")
+  bluetooth.failOpenAt.add(1)
+  const usb = new ReconnectTransport("serial")
+  const host = new ConnectionHost((kind, selected) => {
+    attempts.push([kind, selected])
+    return kind === "bluetooth" ? bluetooth : usb
+  }, async (ids, preferred) => {
+    assert.deepEqual(ids, ["remembered"])
+    assert.equal(preferred, "bluetooth")
+    return [
+      { kind: "bluetooth", selectedDevice: "remembered" },
+      { kind: "serial", selectedDevice: 0 }
+    ]
+  })
+  try {
+    host.configureReconnect(true, false, "bluetooth", ["remembered"])
+    await waitUntil(() => host.getState().status === "connected")
+    assert.deepEqual(attempts, [["bluetooth", "remembered"], ["serial", 0]])
+    assert.equal(host.getState().transport, "serial")
+    assert.equal(bluetooth.connected, false)
+  } finally {
+    await host.disconnect()
+  }
+})
+
+test("Bluetooth link loss reconnects a remembered device", async () => {
+  const transports: ReconnectTransport[] = []
+  const host = new ConnectionHost(() => {
+    const transport = new ReconnectTransport("bluetooth")
+    transports.push(transport)
+    return transport
+  }, async () => [{ kind: "bluetooth", selectedDevice: "remembered" }])
+  try {
+    host.configureReconnect(true, false, "bluetooth", ["remembered"])
+    await waitUntil(() => host.getState().status === "connected")
+    transports[0]!.disconnect()
+    await waitUntil(() => transports.length === 2 && host.getState().status === "connected")
+    assert.equal(host.getState().transport, "bluetooth")
+  } finally {
+    await host.disconnect()
+  }
+})
+
+test("persisted reconnect pause and background disable suppress automatic attempts", async () => {
+  let attempts = 0
+  const host = new ConnectionHost(() => {
+    attempts++
+    return new ReconnectTransport()
+  }, serialCandidates)
+  try {
+    host.configureReconnect(true, true, "serial", [])
+    await new Promise((resolve) => setTimeout(resolve, 30))
+    assert.equal(attempts, 0)
+    host.configureReconnect(false, false, "serial", [])
+    await new Promise((resolve) => setTimeout(resolve, 30))
+    assert.equal(attempts, 0)
+    host.configureReconnect(true, false, "serial", [])
+    await waitUntil(() => host.getState().status === "connected")
+    assert.equal(attempts, 1)
+    host.configureReconnect(false, false, "serial", [])
+    assert.equal(host.getState().status, "connected")
+  } finally {
+    await host.disconnect()
+  }
+})
+
+test("heartbeat uses RPC ping and skips active device operations", async () => {
+  const transport = new DeviceTransport("bluetooth")
+  const host = new ConnectionHost(() => transport)
+  const pings = (): number => transport.writes.filter((data) => decodeMain(data).content === "systemPingRequest").length
+  try {
+    await host.connect("bluetooth", "device")
+    const initial = pings()
+    await host.heartbeat()
+    assert.equal(pings(), initial + 1)
+    transport.holdListing = true
+    const listing = host.command("storage.list", { path: "/ext" })
+    await new Promise((resolve) => setTimeout(resolve, 0))
+    await host.heartbeat()
+    assert.equal(pings(), initial + 1)
+    transport.finishListing()
+    await listing
+    host.beginActivity("firmware")
+    await host.heartbeat()
+    assert.equal(pings(), initial + 1)
+    host.endActivity("firmware")
+  } finally {
+    await host.disconnect()
+  }
 })
