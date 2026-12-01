@@ -204,7 +204,7 @@ function renderDevice(device: DeviceInfo): void {
   const color = device.hardware?.["hardware_color"]
   byId("overview-illustration").dataset.color =
     color === "1" ? "black" : color === "3" ? "transparent" : "white"
-  byId("device-summary").textContent = `${device.name} is connected through ${device.transport === "bluetooth" ? "Bluetooth" : "USB"}.`
+  byId("device-summary").textContent = `is connected through ${device.transport === "bluetooth" ? "Bluetooth" : "USB"}.`
   const roots = device.storage?.map((root) => root.path) ?? []
   button("mount-button").disabled = roots.length === 0
   if (!roots.some((root) => currentPath === root || currentPath.startsWith(`${root}/`))) {

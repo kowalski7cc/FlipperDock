@@ -74,6 +74,8 @@ test("pages render one page title without eyebrow duplicates or the overview blo
   const read = (file: string): Promise<string> => readFile(new URL(file, import.meta.url), "utf8")
   const [shell, apps, styles] = await Promise.all([read("../src/ui/components/app-shell.tsx"), read("../src/ui/components/apps-screen.tsx"), read("../styles/app.css")])
   assert.doesNotMatch(shell + apps + styles, /eyebrow|dolphin-ornament|Keys and dumps/)
+  assert.match(shell, /id="dashboard-title" className="page-title overview-title"/)
+  assert.match(styles, /\.overview-title\s*\{[^}]*text-align:\s*center;/)
   assert.match(shell, /<h1 className="page-title">NFC utilities<\/h1>/)
   assert.match(styles, /\.apps-heading\s*\{[^}]*align-items:\s*flex-start;/)
 })

@@ -57,7 +57,7 @@ function PageHeader(): React.JSX.Element {
 function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
   return (
     <section id="view-dashboard" className={className} hidden={hidden} aria-labelledby="dashboard-title">
-      <h1 id="dashboard-title" className="page-title">Flipper Zero</h1>
+      <h1 id="dashboard-title" className="page-title overview-title">Flipper Zero</h1>
       <div className="overview-device">
         <p id="device-summary">Connect a Flipper Zero over USB or Bluetooth to begin.</p>
         <div id="overview-illustration" className="overview-illustration" data-color="white" data-connected="false">

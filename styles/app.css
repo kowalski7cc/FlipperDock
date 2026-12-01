@@ -67,6 +67,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .hero { display: grid; grid-template-columns: minmax(300px, 1fr) 360px; align-items: center; gap: 50px; min-height: 300px; padding: 36px; overflow: hidden; border-radius: 20px; color: #fff; background: radial-gradient(circle at 80% 10%, #43403c, #181716 58%); box-shadow: var(--shadow); }
 h1 { margin: 6px 0 12px; max-width: 700px; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.12; }
 .page-title { margin: 0 0 10px; font-size: 19px; line-height: 1.25; }
+.overview-title { width: 100%; max-width: none; text-align: center; text-box: trim-both cap alphabetic; }
 h2, h3, p { margin-top: 0; }
 .hero p { max-width: 660px; color: #d9d5d0; }
 .hero__actions { display: flex; gap: 10px; margin-top: 24px; }
