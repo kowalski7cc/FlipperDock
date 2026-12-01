@@ -1,0 +1,62 @@
+export interface InfraredSignal {
+  name: string
+  type: string
+  protocol: string
+  address: string
+  command: string
+  frequency?: number
+  data?: number[]
+}
+
+export function parseInfraredFile(text: string): InfraredSignal[] {
+  const blocks = text
+    .split(/\r?\n(?=name:)/)
+    .map((block) => block.trim())
+    .filter(Boolean)
+  const signals: InfraredSignal[] = []
+  for (const block of blocks) {
+    const fields = new Map<string, string>()
+    let data: number[] | undefined
+    for (const line of block.split(/\r?\n/)) {
+      const index = line.indexOf(":")
+      if (index < 0) continue
+      const key = line.slice(0, index).trim().toLowerCase()
+      const value = line.slice(index + 1).trim()
+      if (key === "data") data = value.split(/\s+/).map(Number).filter(Number.isFinite)
+      else fields.set(key, value)
+    }
+    if (!fields.has("name")) continue
+    signals.push({
+      name: fields.get("name") ?? "Unnamed",
+      type: fields.get("type") ?? "",
+      protocol: fields.get("protocol") ?? "",
+      address: fields.get("address") ?? "",
+      command: fields.get("command") ?? "",
+      frequency: fields.has("frequency") ? Number(fields.get("frequency")) : undefined,
+      data
+    })
+  }
+  return signals
+}
+
+export function serializeInfraredSignal(signal: InfraredSignal): string {
+  const lines = [
+    "name: " + signal.name,
+    "type: " + signal.type,
+    signal.protocol && "protocol: " + signal.protocol,
+    signal.address && "address: " + signal.address,
+    signal.command && "command: " + signal.command,
+    signal.frequency && "frequency: " + signal.frequency,
+    signal.data?.length ? "data: " + signal.data.join(" ") : ""
+  ]
+  return lines.filter(Boolean).join("\n")
+}
+
+export function serializeInfraredFile(signals: InfraredSignal[], name: string): string {
+  return [
+    "Filetype: IR signals file",
+    "Version: 1",
+    `# ${name}`,
+    ...signals.map(serializeInfraredSignal)
+  ].join("\n#\n")
+}

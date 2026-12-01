@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "FlipperDock for Flipper Zero" },
+  "extensionDescription": { "message": "Manage, explore, update, and control your Flipper Zero from Chrome and ChromeOS." },
+  "actionTitle": { "message": "Open FlipperDock" }
+}

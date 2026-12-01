@@ -1,0 +1,133 @@
+import { ConnectionHost } from "./core/connection-host"
+import { errorMessage } from "./shared/errors"
+import {
+  isFlipperRequest,
+  type FlipperResponse
+} from "./shared/types"
+
+const host = new ConnectionHost()
+const cliOwners = new Set<string>()
+const screenOwners = new Set<string>()
+
+chrome.runtime.onConnect.addListener((port) => {
+  if (port.name.startsWith("flipper-firmware:")) {
+    const owner = port.name.slice("flipper-firmware:".length)
+    if (!owner) {
+      port.postMessage({ error: "Missing firmware activity owner" })
+      return
+    }
+    let disconnected = false
+    port.onDisconnect.addListener(() => {
+      disconnected = true
+      host.endActivity(owner)
+    })
+    void host.beginFirmwareActivity(owner).then(() => {
+      if (disconnected) host.endActivity(owner)
+      else port.postMessage({ ready: true })
+    }).catch((error: unknown) => {
+      if (!disconnected) port.postMessage({ error: errorMessage(error) })
+    })
+    return
+  }
+  if (port.name.startsWith("flipper-screen:")) {
+    const owner = port.name.slice("flipper-screen:".length)
+    if (!owner || screenOwners.has(owner)) return
+    screenOwners.add(owner)
+    port.onDisconnect.addListener(() => {
+      screenOwners.delete(owner)
+      void host.stopScreen(owner).catch((error: unknown) => {
+        console.error("Unable to stop screen stream after the remote closed", error)
+      })
+    })
+    port.postMessage({ ready: true })
+    return
+  }
+  if (port.name.startsWith("flipper-activity:")) {
+    const owner = port.name.slice("flipper-activity:".length)
+    try {
+      if (!owner) throw new Error("Missing activity owner")
+      host.beginActivity(owner)
+      port.onDisconnect.addListener(() => host.endActivity(owner))
+      port.postMessage({ ready: true })
+    } catch (error) {
+      port.postMessage({ error: errorMessage(error) })
+    }
+    return
+  }
+  if (!port.name.startsWith("flipper-cli:")) return
+  const owner = port.name.slice("flipper-cli:".length)
+  if (!owner || cliOwners.has(owner)) return
+  cliOwners.add(owner)
+  port.onDisconnect.addListener(() => {
+    cliOwners.delete(owner)
+    void host.leaveCli(owner).catch((error) => {
+      console.error("Unable to restore RPC after the console closed", error)
+    })
+  })
+  port.postMessage({ ready: true })
+})
+
+host.onEvent((event) => {
+  void chrome.runtime.sendMessage(event)
+})
+
+chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+  if (!isFlipperRequest(message) || message.target !== "offscreen") return false
+  if (message.method === "connection.startAutoReconnect" ||
+      message.method === "connection.setAutoReconnect") {
+    const enabled = message.params?.enabled
+    if (typeof enabled !== "boolean") {
+      sendResponse({
+        channel: "flipper-response",
+        id: message.id,
+        error: "Auto-reconnect setting must be a boolean"
+      } satisfies FlipperResponse)
+      return false
+    }
+    if (message.method === "connection.startAutoReconnect") host.startAutoReconnect(enabled)
+    else host.setAutoReconnect(enabled)
+    sendResponse({ channel: "flipper-response", id: message.id, result: host.getState() } satisfies FlipperResponse)
+    return false
+  }
+  if (
+    message.method === "console.enter" &&
+    (typeof message.params?.owner !== "string" || !cliOwners.has(message.params.owner))
+  ) {
+    sendResponse({
+      channel: "flipper-response",
+      id: message.id,
+      error: "Console tab is no longer available"
+    } satisfies FlipperResponse)
+    return false
+  }
+  if (
+    message.method === "screen.start" &&
+    (typeof message.params?.owner !== "string" || !screenOwners.has(message.params.owner))
+  ) {
+    sendResponse({
+      channel: "flipper-response",
+      id: message.id,
+      error: "Remote tab is no longer available"
+    } satisfies FlipperResponse)
+    return false
+  }
+  void host.command(message.method, message.params ?? {}).then(
+    (result) => {
+      const response: FlipperResponse = {
+        channel: "flipper-response",
+        id: message.id,
+        result
+      }
+      sendResponse(response)
+    },
+    (error) => {
+      const response: FlipperResponse = {
+        channel: "flipper-response",
+        id: message.id,
+        error: errorMessage(error)
+      }
+      sendResponse(response)
+    }
+  )
+  return true
+})

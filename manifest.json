@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "short_name": "FlipperDock",
+  "description": "__MSG_extensionDescription__",
+  "version": "0.1.0",
+  "minimum_chrome_version": "116",
+  "default_locale": "en",
+  "permissions": [
+    "offscreen",
+    "storage",
+    "unlimitedStorage",
+    "fileSystemProvider",
+    "notifications"
+  ],
+  "optional_host_permissions": [
+    "https://update.flipperzero.one/*",
+    "https://catalog.flipperzero.one/*",
+    "https://infrared.flipperzero.one/*",
+    "https://cdn.flipper.net/*",
+    "https://api.github.com/*",
+    "https://raw.githubusercontent.com/flipperdevices/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "background": {
+    "service_worker": "dist/background.js"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__"
+  },
+  "icons": {
+    "16": "icons/16x16.png",
+    "32": "icons/32x32.png",
+    "48": "icons/48x48.png",
+    "128": "icons/128x128.png"
+  },
+  "file_system_provider_capabilities": {
+    "configurable": true,
+    "source": "device",
+    "multiple_mounts": true
+  }
+}

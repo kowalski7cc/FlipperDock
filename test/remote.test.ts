@@ -1,0 +1,189 @@
+import assert from "node:assert/strict"
+import test from "node:test"
+import { decodeScreenFrame } from "../src/ui/screen-frame"
+import { RemoteInput } from "../src/ui/remote-input"
+import { RemoteFullscreen, type RemoteFullscreenHost } from "../src/ui/remote-fullscreen"
+import { OverviewScreen } from "../src/ui/overview-screen"
+import type { FlipperBridge } from "../src/ui/bridge"
+
+test("overview releases a pending stream start before navigation completes", async () => {
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  let finishStart: (() => void) | undefined
+  const calls: string[] = []
+  const port = {
+    onMessage: { addListener: (listener: (message: unknown) => void) => queueMicrotask(() => listener({ ready: true })) },
+    onDisconnect: { addListener: () => undefined },
+    disconnect: () => undefined
+  }
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: { runtime: { connect: () => port } }
+  })
+  const bridge = {
+    onEvent: () => () => undefined,
+    call: async (method: string) => {
+      calls.push(method)
+      if (method === "screen.start") await new Promise<void>((resolve) => { finishStart = resolve })
+    }
+  } as unknown as FlipperBridge
+  const canvas = {
+    width: 128,
+    height: 64,
+    getContext: () => ({ clearRect: () => undefined })
+  } as unknown as HTMLCanvasElement
+  const status = { textContent: "" } as HTMLElement
+  const retry = { hidden: true, addEventListener: () => undefined } as unknown as HTMLButtonElement
+  try {
+    const preview = new OverviewScreen(bridge, canvas, status, retry)
+    preview.connectionChanged({ status: "connected" })
+    const showing = preview.show()
+    for (let attempt = 0; attempt < 20 && !finishStart; attempt++) {
+      await new Promise((resolve) => setTimeout(resolve, 0))
+    }
+    assert.ok(finishStart)
+    const hiding = preview.hide()
+    finishStart()
+    await Promise.all([showing, hiding])
+    assert.deepEqual(calls, ["connection.state", "screen.start", "screen.stop"])
+  } finally {
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
+  }
+})
+
+test("screen decoding handles pixel packing and all orientations", () => {
+  const bytes = Array<number>(1024).fill(0)
+  bytes[0] = 1
+  bytes[128 + 10] = 4
+  const cases = [
+    { orientation: "HORIZONTAL", width: 128, height: 64, x: 0, y: 0 },
+    { orientation: "HORIZONTAL_FLIP", width: 128, height: 64, x: 127, y: 63 },
+    { orientation: "VERTICAL", width: 64, height: 128, x: 63, y: 0 },
+    { orientation: "VERTICAL_FLIP", width: 64, height: 128, x: 0, y: 127 }
+  ]
+  for (const item of cases) {
+    const frame = decodeScreenFrame({ data: bytes, orientation: item.orientation })
+    assert.equal(frame.width, item.width)
+    assert.equal(frame.height, item.height)
+    const offset = (item.y * item.width + item.x) * 4
+    assert.deepEqual(Array.from(frame.data.slice(offset, offset + 4)), [0, 0, 0, 255])
+  }
+  const frame = decodeScreenFrame({ data: bytes, orientation: 0 })
+  assert.deepEqual(Array.from(frame.data.slice((10 * 128 + 10) * 4, (10 * 128 + 10) * 4 + 4)), [0, 0, 0, 255])
+  assert.deepEqual(Array.from(frame.data.slice(4, 8)), [255, 130, 1, 255])
+})
+
+test("screen decoding rejects malformed frames and orientations", () => {
+  assert.throws(() => decodeScreenFrame({ data: [1], orientation: 0 }), /data/)
+  const bytes = Array<number>(1024).fill(0)
+  bytes[10] = 256
+  assert.throws(() => decodeScreenFrame({ data: bytes, orientation: 0 }), /data/)
+  assert.throws(() => decodeScreenFrame({ data: Array<number>(1024).fill(0), orientation: 4 }), /orientation/)
+})
+
+test("remote controls send ordered short and cancelled input events", () => {
+  const events: Array<[number, number]> = []
+  const input = new RemoteInput((key, type) => events.push([key, type]))
+  input.press(0)
+  input.press(0)
+  input.release(0)
+  input.press(5)
+  input.releaseAll()
+  assert.deepEqual(events, [[0, 0], [0, 2], [0, 1], [5, 0], [5, 1]])
+})
+
+test("held remote input sends long and repeat events before release", async () => {
+  const events: number[] = []
+  const input = new RemoteInput((_key, type) => events.push(type))
+  input.press(4)
+  await new Promise((resolve) => setTimeout(resolve, 750))
+  input.release(4)
+  assert.deepEqual(events, [0, 3, 4, 1])
+})
+
+test("fullscreen locks Escape and releases the lock and held inputs on exit", async () => {
+  let active = false
+  let unlocked = 0
+  let released = 0
+  const notices: Array<[boolean, string]> = []
+  const host: RemoteFullscreenHost = {
+    active: () => active,
+    enter: async () => { active = true; fullscreen.changed() },
+    exit: async () => { active = false; fullscreen.changed() },
+    lock: async () => undefined,
+    unlock: () => { unlocked++ }
+  }
+  const fullscreen = new RemoteFullscreen(host, (state, notice) => notices.push([state, notice]), () => { released++ })
+  fullscreen.show()
+  await fullscreen.toggle()
+  assert.equal(fullscreen.locked, true)
+  assert.match(notices.at(-1)?.[1] ?? "", /Hold Escape/)
+  await fullscreen.toggle()
+  assert.equal(fullscreen.locked, false)
+  assert.equal(unlocked, 1)
+  assert.equal(released, 2)
+  assert.deepEqual(notices.at(-1), [false, ""])
+})
+
+test("fullscreen errors and unavailable or rejected keyboard lock are reported independently", async () => {
+  let active = false
+  const notices: string[] = []
+  const host: RemoteFullscreenHost = {
+    active: () => active,
+    enter: async () => { throw new Error("blocked") },
+    exit: async () => { active = false; fullscreen.changed() }
+  }
+  const fullscreen = new RemoteFullscreen(host, (_state, notice) => notices.push(notice), () => undefined)
+  fullscreen.show()
+  await fullscreen.toggle()
+  assert.match(notices.at(-1) ?? "", /Unable to enter fullscreen: blocked/)
+  active = true
+  fullscreen.changed()
+  assert.match(notices.at(-1) ?? "", /unavailable.*Backspace/)
+  host.lock = async () => { throw new Error("denied") }
+  fullscreen.changed()
+  await Promise.resolve()
+  assert.match(notices.at(-1) ?? "", /denied.*Backspace/)
+  await fullscreen.hide()
+  assert.equal(active, false)
+})
+
+test("leaving during fullscreen entry exits and late keyboard locks are released", async () => {
+  let active = false
+  let finishEnter: (() => void) | undefined
+  let finishLock: (() => void) | undefined
+  let unlocks = 0
+  const host: RemoteFullscreenHost = {
+    active: () => active,
+    enter: () => new Promise<void>((resolve) => {
+      finishEnter = () => { active = true; fullscreen.changed(); resolve() }
+    }),
+    exit: async () => { active = false; fullscreen.changed() },
+    lock: () => new Promise<void>((resolve) => { finishLock = resolve }),
+    unlock: () => { unlocks++ }
+  }
+  const fullscreen = new RemoteFullscreen(host, () => undefined, () => undefined)
+  fullscreen.show()
+  const entering = fullscreen.toggle()
+  finishEnter?.()
+  const leaving = fullscreen.hide()
+  await entering
+  await leaving
+  finishLock?.()
+  await Promise.resolve()
+  assert.equal(active, false)
+  assert.equal(fullscreen.locked, false)
+  assert.equal(unlocks, 2)
+})
+
+test("a failed fullscreen exit is reported and prevents navigation", async () => {
+  const notices: string[] = []
+  const fullscreen = new RemoteFullscreen({
+    active: () => true,
+    enter: async () => undefined,
+    exit: async () => { throw new Error("exit blocked") }
+  }, (_state, notice) => notices.push(notice), () => undefined)
+  fullscreen.show()
+  await assert.rejects(fullscreen.hide(), /fullscreen is active/)
+  assert.match(notices.at(-1) ?? "", /Unable to exit fullscreen: exit blocked/)
+})

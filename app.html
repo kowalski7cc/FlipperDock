@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FlipperDock</title>
+  <link rel="stylesheet" href="dist/xterm.css">
+  <link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">F</span>
+        <div><strong>FlipperDock</strong><span>Chrome companion</span></div>
+      </div>
+      <div id="connection-status" class="connection-status" data-state="disconnected" role="status" aria-live="polite">
+        <span class="status-dot"></span><span class="status-label">Disconnected</span>
+      </div>
+      <div class="connection-actions">
+        <select id="transport-select" aria-label="Connection transport">
+          <option value="serial">USB</option>
+          <option value="bluetooth">Bluetooth</option>
+        </select>
+        <button id="manual-connect-button" class="button" hidden>Choose device</button>
+        <button id="connect-button" class="button button--primary">Connect</button>
+      </div>
+    </header>
+    <aside class="sidebar" aria-label="Primary navigation">
+      <button class="nav-item active" data-view="dashboard">Overview</button>
+      <button class="nav-item" data-view="files">Files</button>
+      <button class="nav-item" data-view="console">Console</button>
+      <button class="nav-item" data-view="remote">Remote</button>
+      <button class="nav-item" data-view="nfc">NFC tools</button>
+      <button class="nav-item" data-view="pulse">Pulse plotter</button>
+      <button class="nav-item" data-view="infrared">Infrared</button>
+      <button class="nav-item" data-view="apps">Apps</button>
+    </aside>
+    <main id="content" class="content" tabindex="-1">
+      <section id="view-dashboard" class="view active" aria-labelledby="dashboard-title">
+        <div class="overview-device">
+          <p class="eyebrow">Your device</p>
+          <h1 id="dashboard-title">Flipper Zero</h1>
+          <p id="device-summary">Connect a Flipper Zero over USB or Bluetooth to begin.</p>
+          <div id="overview-illustration" class="overview-illustration" data-color="white" data-connected="false">
+            <button id="overview-screen-button" class="overview-screen-button" aria-label="Open Remote Control">
+              <canvas id="overview-canvas" width="128" height="64" aria-hidden="true"></canvas>
+            </button>
+          </div>
+          <p id="overview-screen-status" role="status" aria-live="polite">Connect a Flipper to view its screen.</p>
+          <button id="overview-screen-retry" class="button button--small" hidden>Retry screen</button>
+          <div class="overview-actions">
+            <button id="alert-button" class="button" disabled>Play alert</button>
+            <button id="mount-button" class="button" disabled>Mount in Files</button>
+          </div>
+        </div>
+        <div class="overview-grid">
+          <section class="card overview-info" aria-labelledby="device-info-title">
+            <div class="section-heading"><h2 id="device-info-title">Device Info</h2><button id="device-details-button" class="button button--small" disabled>Advanced details</button></div>
+            <dl class="info-list">
+              <div><dt>Firmware</dt><dd data-info="firmware">—</dd></div>
+              <div><dt>Build date</dt><dd data-info="build-date">—</dd></div>
+              <div><dt>SD card</dt><dd data-info="storage">—</dd></div>
+              <div><dt>Hardware</dt><dd data-info="hardware">—</dd></div>
+              <div><dt>Radio</dt><dd data-info="radio">—</dd></div>
+              <div><dt>Battery</dt><dd data-info="battery">—</dd></div>
+            </dl>
+          </section>
+          <section id="firmware-section" class="card firmware-panel" tabindex="-1" aria-labelledby="firmware-title">
+            <h2 id="firmware-title">Firmware Update</h2>
+            <p id="firmware-status" role="status" aria-live="polite">Check for firmware updates.</p>
+            <p>Selected release: <strong id="firmware-selected">Not loaded</strong></p>
+            <div class="firmware-actions">
+              <button id="firmware-refresh" class="button">Check for updates</button>
+              <button id="firmware-install" class="button button--primary" disabled>Install firmware</button>
+            </div>
+            <label class="firmware-file">Install from file <input id="firmware-file" type="file" accept=".tgz,.tar.gz"></label>
+            <button id="firmware-inspect" class="button button--small">Inspect local bundle</button>
+            <details class="firmware-advanced">
+              <summary>Advanced options</summary>
+              <label>Update channel<select id="firmware-channel">
+                <option value="release">Stable (recommended)</option>
+                <option value="release-candidate">RC (pre-release)</option>
+                <option value="development">Development (unstable)</option>
+              </select></label>
+              <label>Release<select id="firmware-version"></select></label>
+            </details>
+            <pre id="firmware-output" class="firmware-output" aria-live="polite"></pre>
+          </section>
+        </div>
+        <section class="card">
+          <label><input id="auto-reconnect" type="checkbox" disabled> Automatically reconnect USB devices</label>
+          <p>Reconnects previously authorized USB devices. Bluetooth connections are not reconnected automatically.</p>
+        </section>
+        <section class="card activity-card">
+          <div class="section-heading"><h2>Activity</h2><button id="clear-log-button" class="button button--small">Clear</button></div>
+          <ol id="activity-log" class="activity-log"></ol>
+        </section>
+      </section>
+      <section id="view-files" class="view" hidden></section>
+      <section id="view-console" class="view" hidden></section>
+      <section id="view-remote" class="view" hidden></section>
+      <section id="view-nfc" class="view" hidden></section>
+      <section id="view-pulse" class="view" hidden></section>
+      <section id="view-infrared" class="view" hidden></section>
+      <section id="view-apps" class="view" hidden></section>
+    </main>
+    <div id="toast-region" class="toast-region" aria-live="polite"></div>
+  </div>
+  <dialog id="progress-dialog">
+    <form method="dialog">
+      <h2 id="progress-title">Working</h2>
+      <p id="progress-message"></p>
+      <progress id="progress-bar" max="100"></progress>
+      <button id="progress-close" class="button" value="close" disabled>Close</button>
+    </form>
+  </dialog>
+  <dialog id="device-details-dialog" aria-labelledby="device-details-title">
+    <div class="section-heading"><h2 id="device-details-title">Device Info</h2><form method="dialog"><button class="button button--small">Close</button></form></div>
+    <div id="device-details-content"></div>
+  </dialog>
+  <script type="module" src="dist/app.js"></script>
+</body>
+</html>
