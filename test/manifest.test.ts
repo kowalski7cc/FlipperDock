@@ -11,6 +11,7 @@ test("MV3 manifest exposes the required provider and offscreen runtime", async (
   assert.ok(manifest.permissions.includes("offscreen"))
   assert.ok(manifest.permissions.includes("contextMenus"))
   assert.equal(manifest.background.service_worker, "dist/background.js")
+  assert.equal(manifest.background.type, "module")
   assert.equal(manifest.file_system_provider_capabilities.configurable, true)
   assert.ok(
     !manifest.content_security_policy.extension_pages
@@ -33,10 +34,10 @@ test("protobuf bindings are static and MV3 CSP-safe", async () => {
 })
 
 test("firmware channels are initially collapsed and stable is the first choice", async () => {
-  const html = await readFile(new URL("../app.html", import.meta.url), "utf8")
-  assert.doesNotMatch(html, /data-view="update"/)
-  assert.match(html, /id="firmware-section"/)
-  const advanced = html.match(/<details class="firmware-advanced">([\s\S]*?)<\/details>/)?.[1]
+  const shell = await readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8")
+  assert.doesNotMatch(shell, /data-view="update"/)
+  assert.match(shell, /id="firmware-section"/)
+  const advanced = shell.match(/<details className="firmware-advanced">([\s\S]*?)<\/details>/)?.[1]
   assert.ok(advanced)
   const channel = advanced.match(/<select id="firmware-channel">([\s\S]*?)<\/select>/)?.[1]
   assert.ok(channel)

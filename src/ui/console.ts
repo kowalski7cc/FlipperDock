@@ -5,8 +5,9 @@ import type { ConnectionState } from "../shared/types"
 import type { FlipperBridge } from "./bridge"
 
 export class ConsoleView {
+  private readonly reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)")
   private readonly terminal = new Terminal({
-    cursorBlink: true,
+    cursorBlink: !this.reducedMotion.matches,
     fontFamily: '"Cascadia Code", Consolas, monospace',
     fontSize: 14,
     scrollback: 10_000,
@@ -25,16 +26,17 @@ export class ConsoleView {
   private writes: Promise<void> = Promise.resolve()
 
   constructor(private readonly bridge: FlipperBridge, container: HTMLElement, compact = false) {
-    container.innerHTML = `
-      ${compact ? "" : '<p class="eyebrow">Device console</p><h1>CLI console</h1><p>Commands are sent directly to the Flipper. Try <code>help</code> or <code>storage list /ext</code>.</p>'}
-      <p id="console-status" role="status" aria-live="polite"></p>
-      <div id="terminal" class="console-terminal" aria-label="Flipper CLI terminal"></div>
-      <div class="toolbar console-toolbar"><button id="console-copy" class="button">Copy output</button><button id="console-fullscreen" class="button" aria-pressed="false">Fullscreen</button></div>
-    `
+    void compact
+    this.reducedMotion.addEventListener("change", (event) => {
+      this.terminal.options.cursorBlink = !event.matches
+    })
     const element = container.querySelector<HTMLElement>("#terminal")!
     this.status = container.querySelector<HTMLElement>("#console-status")!
     this.terminal.loadAddon(this.fit)
     this.terminal.open(element)
+    element.querySelector(".xterm-helper-textarea")?.setAttribute("aria-describedby", "terminal-keyboard-help")
+    // Keyboard-trap escape (WCAG 2.1.2): Tab belongs to the device CLI, Shift+Tab keeps native focus navigation.
+    this.terminal.attachCustomKeyEventHandler((event) => !(event.key === "Tab" && event.shiftKey))
     this.terminal.onData((data) => {
       if (!this.active || !this.owner) return
       const owner = this.owner

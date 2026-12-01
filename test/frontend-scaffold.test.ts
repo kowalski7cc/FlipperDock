@@ -1,0 +1,79 @@
+import assert from "node:assert/strict"
+import { readFile } from "node:fs/promises"
+import test from "node:test"
+
+test("Vite build preserves the extension entry names and Chrome minimum", async () => {
+  const config = await readFile(new URL("../vite.config.mts", import.meta.url), "utf8")
+  const manifest = JSON.parse(
+    await readFile(new URL("../manifest.json", import.meta.url), "utf8")
+  ) as { background: { service_worker: string; type: string } }
+
+  assert.match(config, /target:\s*"chrome116"/)
+  for (const entry of ["app", "popup", "offscreen", "background", "mfkey"]) {
+    assert.match(config, new RegExp(`${entry}:`))
+  }
+  assert.match(config, /entryFileNames:\s*"\[name\]\.js"/)
+  assert.equal(manifest.background.service_worker, "dist/background.js")
+  assert.equal(manifest.background.type, "module")
+})
+
+test("React page shells expose the compact popup titles and system preferences", async () => {
+  const [app, popup, styles, apps, viewComponents] = await Promise.all([
+    readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../styles/app.css", import.meta.url), "utf8"),
+    readFile(new URL("../src/ui/components/apps-screen.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/ui/components/view-components.tsx", import.meta.url), "utf8")
+  ])
+  const [appEntry, popupEntry, nfcTool] = await Promise.all([
+    readFile(new URL("../src/app.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/popup.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/tools/nfc.ts", import.meta.url), "utf8")
+  ])
+
+  assert.match(app, /<nav className="sidebar[^"]*" aria-label="Primary">/)
+  assert.match(app, /href="#content">Skip to main content/)
+  assert.match(popup, /id="popup-title" className="sr-only"/)
+  assert.match(appEntry, /createRoot\(root\)/)
+  assert.match(popupEntry, /createRoot\(root\)/)
+  assert.match(app, /<h1 className="page-title">Remote control<\/h1>/)
+  assert.match(app, /<h1 className="page-title">Device console<\/h1>/)
+  assert.match(app, /<h1 id="popup-title" className="sr-only">\{title\}<\/h1>/)
+  assert.match(app, /flipperdock:navigate/)
+  assert.match(app, /id="apps-react-root"/)
+  assert.match(apps, /export function AppsScreen/)
+  assert.match(apps, /aria-pressed=\{mode === "catalog"\}/)
+  assert.match(viewComponents, /export function FileRows/)
+  assert.doesNotMatch(appEntry, /dangerouslySetInnerHTML/)
+  assert.doesNotMatch(popupEntry, /dangerouslySetInnerHTML/)
+  assert.match(styles, /color-scheme:\s*light dark/)
+  assert.match(styles, /prefers-color-scheme:\s*dark/)
+  assert.match(styles, /prefers-reduced-motion:\s*reduce/)
+  assert.match(nfcTool, /new Worker\([\s\S]*type:\s*"module"/)
+})
+
+test("console fit measures a bounded flex box with padding on xterm", async () => {
+  const [styles, consoleView] = await Promise.all([
+    readFile(new URL("../styles/app.css", import.meta.url), "utf8"),
+    readFile(new URL("../src/ui/console.ts", import.meta.url), "utf8")
+  ])
+  const terminalRule = styles.match(/\.console-terminal\s*\{([^}]*)\}/)?.[1] ?? ""
+  assert.match(styles, /pre\.terminal\s*\{/)
+  assert.doesNotMatch(styles, /(?:^|\n)\.terminal\s*\{/)
+  assert.doesNotMatch(terminalRule, /padding/)
+  assert.match(styles, /\.console-terminal \.xterm\s*\{[^}]*height:\s*100%;[^}]*padding:\s*18px/)
+  assert.match(styles, /\.popup\[data-view="console"\] \.console-panel\s*\{[^}]*min-height:\s*0;[^}]*display:\s*flex/)
+  assert.match(styles, /\.popup\[data-view="console"\] \.console-terminal:not\(:fullscreen\)\s*\{[^}]*flex:\s*1 1 0/)
+  assert.match(consoleView, /attachCustomKeyEventHandler\(\(event\) => !\(event\.key === "Tab" && event\.shiftKey\)\)/)
+  assert.match(await readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8"), /id="terminal" className="console-terminal" role="group" aria-label=/)
+  assert.match(consoleView, /cursorBlink:\s*!this\.reducedMotion\.matches/)
+  assert.match(consoleView, /this\.terminal\.options\.cursorBlink\s*=\s*!event\.matches/)
+})
+
+test("pages render one page title without eyebrow duplicates or the overview blob", async () => {
+  const read = (file: string): Promise<string> => readFile(new URL(file, import.meta.url), "utf8")
+  const [shell, apps, styles] = await Promise.all([read("../src/ui/components/app-shell.tsx"), read("../src/ui/components/apps-screen.tsx"), read("../styles/app.css")])
+  assert.doesNotMatch(shell + apps + styles, /eyebrow|dolphin-ornament|Keys and dumps/)
+  assert.match(shell, /<h1 className="page-title">NFC utilities<\/h1>/)
+  assert.match(styles, /\.apps-heading\s*\{[^}]*align-items:\s*flex-start;/)
+})

@@ -1,0 +1,405 @@
+{
+  "browser": "Chromium 159.0.8154.6",
+  "method": "axe-core via existing @axe-core/playwright, WCAG 2 A/AA, 2.1 A/AA, 2.2 AA, settled 300ms after navigation",
+  "scans": [
+    {
+      "label": "Overview",
+      "scheme": "light",
+      "passes": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Files",
+      "scheme": "light",
+      "passes": 25,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        },
+        {
+          "id": "th-has-data-cells",
+          "help": "Table headers in a data table must refer to data cells",
+          "targets": [
+            [
+              "table"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Console",
+      "scheme": "light",
+      "passes": 25,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "help": "Elements must only use permitted ARIA attributes",
+          "targets": [
+            [
+              "#terminal"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Remote",
+      "scheme": "light",
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ],
+            [
+              "#remote-status"
+            ],
+            [
+              ".remote-hint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "NFC tools",
+      "scheme": "light",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Pulse plotter",
+      "scheme": "light",
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Infrared",
+      "scheme": "light",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Apps",
+      "scheme": "light",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "popup-remote",
+      "scheme": "light",
+      "passes": 20,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              "#remote-status"
+            ],
+            [
+              ".remote-hint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "popup-console",
+      "scheme": "light",
+      "passes": 22,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "help": "Elements must only use permitted ARIA attributes",
+          "targets": [
+            [
+              "#terminal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Overview",
+      "scheme": "dark",
+      "passes": 28,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Files",
+      "scheme": "dark",
+      "passes": 25,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        },
+        {
+          "id": "th-has-data-cells",
+          "help": "Table headers in a data table must refer to data cells",
+          "targets": [
+            [
+              "table"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Console",
+      "scheme": "dark",
+      "passes": 25,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "help": "Elements must only use permitted ARIA attributes",
+          "targets": [
+            [
+              "#terminal"
+            ]
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Remote",
+      "scheme": "dark",
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ],
+            [
+              "#remote-status"
+            ],
+            [
+              ".remote-hint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "NFC tools",
+      "scheme": "dark",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Pulse plotter",
+      "scheme": "dark",
+      "passes": 23,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Infrared",
+      "scheme": "dark",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Apps",
+      "scheme": "dark",
+      "passes": 24,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              ".brand__mark"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "popup-remote",
+      "scheme": "dark",
+      "passes": 20,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "targets": [
+            [
+              "#remote-status"
+            ],
+            [
+              ".remote-hint"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "popup-console",
+      "scheme": "dark",
+      "passes": 22,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "help": "Elements must only use permitted ARIA attributes",
+          "targets": [
+            [
+              "#terminal"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "scans": 20,
+    "violations": 0,
+    "incomplete": 24
+  }
+}

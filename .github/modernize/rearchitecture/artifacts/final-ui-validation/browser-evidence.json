@@ -1,0 +1,318 @@
+{
+  "browser": {
+    "name": "Playwright Chromium",
+    "version": "159.0.8154.6",
+    "executablePath": "/home/kowalski7cc/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome",
+    "mode": "headful for extension contexts"
+  },
+  "package": {
+    "extensionId": "einahbpjnhdkajnagholfjelacfgobbi",
+    "url": "chrome-extension://einahbpjnhdkajnagholfjelacfgobbi/dist/app.html",
+    "appStatus": 200
+  },
+  "light": {
+    "scheme": "light dark",
+    "meta": "light dark",
+    "background": "rgb(243, 246, 247)",
+    "color": "rgb(32, 42, 48)",
+    "dark": false,
+    "reduced": false,
+    "transition": "0.3s",
+    "navTransition": "0.14s, 0.14s, 0.14s"
+  },
+  "dark": {
+    "scheme": "light dark",
+    "meta": "light dark",
+    "background": "rgb(17, 23, 25)",
+    "color": "rgb(237, 242, 244)",
+    "dark": true,
+    "reduced": false
+  },
+  "navigation": [
+    {
+      "label": "Overview",
+      "key": "dashboard",
+      "visible": true,
+      "activeViews": [
+        "view-dashboard"
+      ],
+      "current": [
+        "dashboard"
+      ],
+      "h1": [
+        "Flipper Zero"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1425,
+        "content": 1205
+      }
+    },
+    {
+      "label": "Files",
+      "key": "files",
+      "visible": true,
+      "activeViews": [
+        "view-files"
+      ],
+      "current": [
+        "files"
+      ],
+      "h1": [
+        "Flipper files"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "Console",
+      "key": "console",
+      "visible": true,
+      "activeViews": [
+        "view-console"
+      ],
+      "current": [
+        "console"
+      ],
+      "h1": [
+        "Device console"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "Remote",
+      "key": "remote",
+      "visible": true,
+      "activeViews": [
+        "view-remote"
+      ],
+      "current": [
+        "remote"
+      ],
+      "h1": [
+        "Remote control"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "NFC tools",
+      "key": "nfc",
+      "visible": true,
+      "activeViews": [
+        "view-nfc"
+      ],
+      "current": [
+        "nfc"
+      ],
+      "h1": [
+        "Keys and dumps"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "Pulse plotter",
+      "key": "pulse",
+      "visible": true,
+      "activeViews": [
+        "view-pulse"
+      ],
+      "current": [
+        "pulse"
+      ],
+      "h1": [
+        "Pulse plotter"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "Infrared",
+      "key": "infrared",
+      "visible": true,
+      "activeViews": [
+        "view-infrared"
+      ],
+      "current": [
+        "infrared"
+      ],
+      "h1": [
+        "Remote library and blaster"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    },
+    {
+      "label": "Apps",
+      "key": "apps",
+      "visible": true,
+      "activeViews": [
+        "view-apps"
+      ],
+      "current": [
+        "apps"
+      ],
+      "h1": [
+        "Apps"
+      ],
+      "width": {
+        "inner": 1440,
+        "document": 1440,
+        "content": 1220
+      }
+    }
+  ],
+  "narrow": [
+    {
+      "key": "dashboard",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "files",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "console",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "remote",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "nfc",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "pulse",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "infrared",
+      "documentWidth": 375,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    },
+    {
+      "key": "apps",
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "overflow": false,
+      "viewVisible": true
+    }
+  ],
+  "popupResults": [
+    {
+      "view": "remote",
+      "title": "Remote control",
+      "heading": "Remote control",
+      "bodyBackground": "rgb(243, 246, 247)",
+      "scheme": "light dark",
+      "width": {
+        "inner": 400,
+        "document": 400
+      },
+      "namedH1": [
+        "Remote control"
+      ],
+      "darkAndReduced": {
+        "dark": true,
+        "reduced": true,
+        "background": "rgb(17, 23, 25)",
+        "scheme": "light dark"
+      }
+    },
+    {
+      "view": "console",
+      "title": "Device console",
+      "heading": "Device console",
+      "bodyBackground": "rgb(243, 246, 247)",
+      "scheme": "light dark",
+      "width": {
+        "inner": 400,
+        "document": 400
+      },
+      "namedH1": [
+        "Device console"
+      ],
+      "darkAndReduced": {
+        "dark": true,
+        "reduced": true,
+        "background": "rgb(17, 23, 25)",
+        "scheme": "light dark"
+      }
+    }
+  ],
+  "recordings": [
+    {
+      "name": "default",
+      "before": {
+        "reduced": false,
+        "hoverTransition": "0.3s",
+        "spinnerAnimation": "spin",
+        "spinnerDuration": "0.8s",
+        "navTransition": "0.14s, 0.14s, 0.14s"
+      },
+      "after": {
+        "hoveredOpacity": "1",
+        "connectedFixture": "true"
+      },
+      "video": "/home/kowalski7cc/Progetti/FlipperDock/.github/modernize/rearchitecture/artifacts/final-ui-validation/recordings/overview-hover-default.webm"
+    },
+    {
+      "name": "reduced",
+      "before": {
+        "reduced": true,
+        "hoverTransition": "0s",
+        "spinnerAnimation": "none",
+        "spinnerDuration": "0s",
+        "navTransition": "0.14s, 0.14s, 0.14s"
+      },
+      "after": {
+        "hoveredOpacity": "1",
+        "connectedFixture": "true"
+      },
+      "video": "/home/kowalski7cc/Progetti/FlipperDock/.github/modernize/rearchitecture/artifacts/final-ui-validation/recordings/overview-hover-reduced.webm"
+    }
+  ],
+  "consoleAndPageErrors": []
+}

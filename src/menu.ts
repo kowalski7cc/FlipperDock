@@ -33,7 +33,7 @@ const WINDOW_IDS_KEY = "flipperdock.popupWindows"
 
 export function openViewWindow(view: View): Promise<void> {
   const operation = windowTransition.then(async () => {
-    const url = chrome.runtime.getURL(`popup.html?view=${view}`)
+    const url = chrome.runtime.getURL(`dist/popup.html?view=${view}`)
     const [windows, stored, contexts] = await Promise.all([
       chrome.windows.getAll({ windowTypes: ["popup"] }),
       chrome.storage.session.get(WINDOW_IDS_KEY),

@@ -11,7 +11,10 @@ npm run typecheck
 npm test
 ```
 
-Load the repository folder as an unpacked extension from `chrome://extensions`.
+The Vite build writes the loadable extension pages and scripts to `dist/` while
+keeping the Manifest V3 worker, offscreen document, and popup entry names stable.
+Load the repository folder as an unpacked extension from `chrome://extensions`
+after building, or create the distributable archive with `npm run package`.
 
 Web Serial, Web Bluetooth, and WebUSB prompts require a user gesture and a supported Chromium-based browser. ChromeOS storage mounting uses the `fileSystemProvider` extension API.
 

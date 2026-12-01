@@ -9,7 +9,7 @@ import {
 import { FlipperProvider } from "./provider"
 import { handleMenuClick, notifyMenu, registerMenu } from "./menu"
 
-const OFFSCREEN_URL = "offscreen.html"
+const OFFSCREEN_URL = "dist/offscreen.html"
 let offscreenPromise: Promise<void> | undefined
 
 async function ensureOffscreen(): Promise<void> {
@@ -100,7 +100,7 @@ void queueProvider(() => provider.restore()).catch((error) => {
 })
 
 chrome.action.onClicked.addListener(() => {
-  void chrome.tabs.create({ url: chrome.runtime.getURL("app.html") })
+  void chrome.tabs.create({ url: chrome.runtime.getURL("dist/app.html") })
 })
 
 chrome.runtime.onInstalled.addListener((details) => {
@@ -111,7 +111,7 @@ chrome.runtime.onInstalled.addListener((details) => {
     )
   })
   if (details.reason === "install") {
-    void chrome.tabs.create({ url: chrome.runtime.getURL("app.html") })
+    void chrome.tabs.create({ url: chrome.runtime.getURL("dist/app.html") })
   }
 })
 

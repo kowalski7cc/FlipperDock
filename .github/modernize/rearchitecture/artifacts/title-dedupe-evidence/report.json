@@ -1,0 +1,668 @@
+{
+  "views": [
+    {
+      "label": "dashboard/light",
+      "title": {
+        "text": "Flipper Zero",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 32,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Flipper Zero",
+        "Connect a Flipper Zero over USB or Bluetooth to begin.",
+        "Connect a Flipper to view its screen.",
+        "Play alert",
+        "Mount in Files",
+        "Device Info",
+        "Advanced details",
+        "Firmware",
+        "—",
+        "Build date",
+        "—",
+        "SD card",
+        "—",
+        "Hardware",
+        "—",
+        "Radio",
+        "—",
+        "Battery",
+        "—",
+        "Firmware Update",
+        "Connect a Flipper to install firmware.",
+        "Selected release:",
+        "Stable (recommended) · Unavailable",
+        "Check for updates",
+        "Install firmware",
+        "Install from file",
+        "Inspect local bundle",
+        "Advanced options",
+        "Update channel",
+        "Release",
+        "Automatically reconnect USB devices",
+        "Reconnects previously authorized USB devices. Bluetooth connections are not reco",
+        "Activity",
+        "Clear"
+      ]
+    },
+    {
+      "label": "files/light",
+      "title": {
+        "text": "Flipper files",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Flipper files",
+        "Refresh",
+        "Parent",
+        "Upload",
+        "Sync folder locally",
+        "Cached files",
+        "Mount in ChromeOS Files",
+        "Name",
+        "Type",
+        "Size",
+        "Actions"
+      ]
+    },
+    {
+      "label": "console/light",
+      "title": {
+        "text": "Device console",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Device console",
+        "Connect a Flipper over USB to use the console.",
+        "Copy output",
+        "Fullscreen"
+      ]
+    },
+    {
+      "label": "remote/light",
+      "title": {
+        "text": "Remote control",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Remote control",
+        "Connect a Flipper to view its screen.",
+        "Fullscreen",
+        "Save screenshot",
+        "Unlock Flipper",
+        "Arrow keys, Enter and Escape or Backspace · Hold for long press"
+      ]
+    },
+    {
+      "label": "nfc/light",
+      "title": {
+        "text": "NFC utilities",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "NFC utilities",
+        "Crack MFKey32 nonces",
+        "Read the Flipper log at",
+        "/ext/nfc/.mfkey32.log",
+        "or import it manually.",
+        "Load from Flipper",
+        "Import log",
+        "Recover keys",
+        "No nonce log loaded.",
+        "Edit NFC dump",
+        "Open dump",
+        "Validate",
+        "Save to Flipper",
+        "Emulate"
+      ]
+    },
+    {
+      "label": "pulse/light",
+      "title": {
+        "text": "Pulse plotter",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Pulse plotter",
+        "Open .sub",
+        "Fit",
+        "Import a Flipper Sub-GHz RAW file to inspect its pulse train."
+      ]
+    },
+    {
+      "label": "infrared/light",
+      "title": {
+        "text": "Infrared remotes",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Infrared remotes",
+        "Open .ir",
+        "Save to Flipper",
+        "Browse Flipper IRDB",
+        "Download edited .ir",
+        "Library search",
+        "Library",
+        "Load a local file or browse the official library.",
+        "Remote buttons"
+      ]
+    },
+    {
+      "label": "apps/light",
+      "title": {
+        "text": "Apps",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 284,
+        "top": 106,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Apps",
+        "All apps",
+        "Installed",
+        "Load catalog",
+        "Load the official catalog to browse apps."
+      ]
+    },
+    {
+      "label": "dashboard/dark",
+      "title": {
+        "text": "Flipper Zero",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Flipper Zero",
+        "Connect a Flipper Zero over USB or Bluetooth to begin.",
+        "Connect a Flipper to view its screen.",
+        "Play alert",
+        "Mount in Files",
+        "Device Info",
+        "Advanced details",
+        "Firmware",
+        "—",
+        "Build date",
+        "—",
+        "SD card",
+        "—",
+        "Hardware",
+        "—",
+        "Radio",
+        "—",
+        "Battery",
+        "—",
+        "Firmware Update",
+        "Connect a Flipper to install firmware.",
+        "Selected release:",
+        "Stable (recommended) · Unavailable",
+        "Check for updates",
+        "Install firmware",
+        "Install from file",
+        "Inspect local bundle",
+        "Advanced options",
+        "Update channel",
+        "Release",
+        "Automatically reconnect USB devices",
+        "Reconnects previously authorized USB devices. Bluetooth connections are not reco",
+        "Activity",
+        "Clear"
+      ]
+    },
+    {
+      "label": "files/dark",
+      "title": {
+        "text": "Flipper files",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Flipper files",
+        "Refresh",
+        "Parent",
+        "Upload",
+        "Sync folder locally",
+        "Cached files",
+        "Mount in ChromeOS Files",
+        "Name",
+        "Type",
+        "Size",
+        "Actions"
+      ]
+    },
+    {
+      "label": "console/dark",
+      "title": {
+        "text": "Device console",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Device console",
+        "Connect a Flipper over USB to use the console.",
+        "Copy output",
+        "Fullscreen"
+      ]
+    },
+    {
+      "label": "remote/dark",
+      "title": {
+        "text": "Remote control",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Remote control",
+        "Connect a Flipper to view its screen.",
+        "Fullscreen",
+        "Save screenshot",
+        "Unlock Flipper",
+        "Arrow keys, Enter and Escape or Backspace · Hold for long press"
+      ]
+    },
+    {
+      "label": "nfc/dark",
+      "title": {
+        "text": "NFC utilities",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "NFC utilities",
+        "Crack MFKey32 nonces",
+        "Read the Flipper log at",
+        "/ext/nfc/.mfkey32.log",
+        "or import it manually.",
+        "Load from Flipper",
+        "Import log",
+        "Recover keys",
+        "No nonce log loaded.",
+        "Edit NFC dump",
+        "Open dump",
+        "Validate",
+        "Save to Flipper",
+        "Emulate"
+      ]
+    },
+    {
+      "label": "pulse/dark",
+      "title": {
+        "text": "Pulse plotter",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Pulse plotter",
+        "Open .sub",
+        "Fit",
+        "Import a Flipper Sub-GHz RAW file to inspect its pulse train."
+      ]
+    },
+    {
+      "label": "infrared/dark",
+      "title": {
+        "text": "Infrared remotes",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 104,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Infrared remotes",
+        "Open .ir",
+        "Save to Flipper",
+        "Browse Flipper IRDB",
+        "Download edited .ir",
+        "Library search",
+        "Library",
+        "Load a local file or browse the official library.",
+        "Remote buttons"
+      ]
+    },
+    {
+      "label": "apps/dark",
+      "title": {
+        "text": "Apps",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 284,
+        "top": 106,
+        "margin": "0px 0px 10px"
+      },
+      "visibleTextSample": [
+        "Apps",
+        "All apps",
+        "Installed",
+        "Load catalog",
+        "Load the official catalog to browse apps."
+      ]
+    }
+  ],
+  "popups": [
+    {
+      "view": "console",
+      "scheme": "light",
+      "title": {
+        "text": "Device console",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(168, 73, 11)",
+        "left": 16,
+        "top": 88,
+        "margin": "0px 0px 10px"
+      },
+      "visibleText": [
+        "Device console",
+        "Connect a Flipper over USB to use the console.",
+        "Copy output",
+        "Fullscreen"
+      ]
+    },
+    {
+      "view": "console",
+      "scheme": "dark",
+      "title": {
+        "text": "Device console",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 16,
+        "top": 88,
+        "margin": "0px 0px 10px"
+      },
+      "visibleText": [
+        "Device console",
+        "Connect a Flipper over USB to use the console.",
+        "Copy output",
+        "Fullscreen"
+      ]
+    },
+    {
+      "view": "remote",
+      "scheme": "light",
+      "title": {
+        "text": "Remote control",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 16,
+        "top": 88,
+        "margin": "16px 16px 0px"
+      },
+      "visibleText": [
+        "Remote control",
+        "Connect a Flipper to view its screen.",
+        "Fullscreen",
+        "Save screenshot",
+        "Unlock Flipper",
+        "Arrow keys, Enter and Escape or Backspace · Hold for long press"
+      ]
+    },
+    {
+      "view": "remote",
+      "scheme": "dark",
+      "title": {
+        "text": "Remote control",
+        "tag": "h1",
+        "size": "19px",
+        "weight": "650",
+        "color": "rgb(255, 180, 125)",
+        "left": 16,
+        "top": 88,
+        "margin": "16px 16px 0px"
+      },
+      "visibleText": [
+        "Remote control",
+        "Connect a Flipper to view its screen.",
+        "Fullscreen",
+        "Save screenshot",
+        "Unlock Flipper",
+        "Arrow keys, Enter and Escape or Backspace · Hold for long press"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "name": "dashboard",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "files",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "th-has-data-cells"
+      ]
+    },
+    {
+      "name": "console",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "remote",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "nfc",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "pulse",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "infrared",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "apps",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "dashboard",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "files",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast",
+        "th-has-data-cells"
+      ]
+    },
+    {
+      "name": "console",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "remote",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "nfc",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "pulse",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "infrared",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "apps",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "popup-console",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "popup-console",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "popup-remote",
+      "scheme": "light",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "popup-remote",
+      "scheme": "dark",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ]
+}

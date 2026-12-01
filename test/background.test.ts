@@ -25,7 +25,7 @@ test("concurrent requests wait for the offscreen host to finish starting", async
     configurable: true,
     value: {
       runtime: {
-        getContexts: async () => created ? [{ documentUrl: "chrome-extension://test/offscreen.html" }] : [],
+        getContexts: async () => created ? [{ documentUrl: "chrome-extension://test/dist/offscreen.html" }] : [],
         sendMessage: async (message: FlipperRequest) => {
           messages.push(message)
           if (message.method === "connection.setAutoReconnect") settingUpdated()

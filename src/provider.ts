@@ -129,11 +129,11 @@ export class FlipperProvider {
         void this.handle(options, success, error, () => this.unmount(options.fileSystemId))
     )
     chrome.fileSystemProvider.onConfigureRequested.addListener((_options, success) => {
-      void chrome.tabs.create({ url: chrome.runtime.getURL("app.html") })
+      void chrome.tabs.create({ url: chrome.runtime.getURL("dist/app.html") })
       success()
     })
     chrome.fileSystemProvider.onMountRequested.addListener((success, error) => {
-      void chrome.tabs.create({ url: chrome.runtime.getURL("app.html") })
+      void chrome.tabs.create({ url: chrome.runtime.getURL("dist/app.html") })
         .then(() => success(), () => error("FAILED"))
     })
   }
@@ -219,7 +219,7 @@ export class FlipperProvider {
     const record = {
       id,
       root,
-      displayName: `${state.device?.name ?? "Flipper Zero"} ${root === "/ext" ? "SD card" : "Internal"}`
+      displayName: `Flipper ${state.device?.name ?? "Flipper Zero"}`
     }
     this.mounts.set(id, record)
     const active = await chrome.fileSystemProvider.getAll()

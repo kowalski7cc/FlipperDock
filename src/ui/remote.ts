@@ -35,35 +35,6 @@ export class RemoteView {
   private restart = false
 
   constructor(private readonly bridge: FlipperBridge, private readonly container: HTMLElement, private readonly compact = false) {
-    container.innerHTML = `
-      ${this.compact ? "" : '<div class="section-heading"><div><p class="eyebrow">Live device control</p><h1>Remote Control</h1></div></div>'}
-      <div class="remote-stage" tabindex="${this.compact ? "0" : "-1"}" role="group" aria-label="Remote Control keyboard input">
-        <div class="remote-topline">
-          <p id="remote-status" role="status" aria-live="polite"></p>
-          <button id="remote-fullscreen" class="button" aria-pressed="false">Fullscreen</button>
-        </div>
-        <p id="remote-fullscreen-notice" role="status" aria-live="polite" hidden></p>
-        <div class="remote-device">
-          <div class="remote-screen-area"><div class="remote-screen"><canvas id="remote-canvas" width="128" height="64" aria-label="Live Flipper screen"></canvas></div></div>
-          <div class="remote-controls">
-            <div class="remote-dpad" role="group" aria-label="Directional controls">
-              <button data-key="0" class="remote-up" aria-label="Up"><span></span></button>
-              <button data-key="3" class="remote-left" aria-label="Left"><span></span></button>
-              <button data-key="4" class="remote-ok" aria-label="OK"></button>
-              <button data-key="2" class="remote-right" aria-label="Right"><span></span></button>
-              <button data-key="1" class="remote-down" aria-label="Down"><span></span></button>
-            </div>
-            <button data-key="5" class="remote-back" aria-label="Back"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 11 8 21l11 10v-6h10c5 0 8 3 8 7s-3 7-8 7H18"/></svg></button>
-          </div>
-        </div>
-        <div class="remote-actions">
-          <button id="remote-screenshot" class="button" disabled>Save screenshot</button>
-          <button id="remote-unlock" class="button" disabled>Unlock Flipper</button>
-          <button id="remote-retry" class="button" hidden>Retry stream</button>
-        </div>
-        <p class="remote-hint">Arrow keys, Enter and Escape or Backspace · Hold for long press</p>
-      </div>
-    `
     this.canvas = container.querySelector<HTMLCanvasElement>("#remote-canvas")!
     this.status = container.querySelector<HTMLElement>("#remote-status")!
     this.screenshot = container.querySelector<HTMLButtonElement>("#remote-screenshot")!

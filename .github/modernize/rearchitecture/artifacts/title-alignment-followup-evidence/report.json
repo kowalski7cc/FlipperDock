@@ -1,0 +1,480 @@
+{
+  "views": [
+    {
+      "key": "dashboard",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Flipper Zero",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Device Info",
+        "Firmware Update",
+        "Activity"
+      ]
+    },
+    {
+      "key": "files",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Flipper files",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "console",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Device console",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "remote",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Remote control",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "nfc",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "NFC utilities",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Crack MFKey32 nonces",
+        "Edit NFC dump"
+      ]
+    },
+    {
+      "key": "pulse",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Pulse plotter",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "infrared",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Infrared remotes",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Library",
+        "Remote buttons"
+      ]
+    },
+    {
+      "key": "apps",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Apps",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "dashboard",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Flipper Zero",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Device Info",
+        "Firmware Update",
+        "Activity"
+      ]
+    },
+    {
+      "key": "files",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Flipper files",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "console",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Device console",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "remote",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Remote control",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "nfc",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "NFC utilities",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Crack MFKey32 nonces",
+        "Edit NFC dump"
+      ]
+    },
+    {
+      "key": "pulse",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Pulse plotter",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "key": "infrared",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Infrared remotes",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": [
+        "Library",
+        "Remote buttons"
+      ]
+    },
+    {
+      "key": "apps",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Apps",
+      "x": 284,
+      "y": 104,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    }
+  ],
+  "popups": [
+    {
+      "view": "console",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Device console",
+      "x": 16,
+      "y": 88,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(168, 73, 11)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "view": "console",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Device console",
+      "x": 16,
+      "y": 88,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "0px 0px 10px",
+      "sections": []
+    },
+    {
+      "view": "remote",
+      "scheme": "light",
+      "count": 1,
+      "matches": 1,
+      "text": "Remote control",
+      "x": 16,
+      "y": 88,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "16px 16px 0px",
+      "sections": []
+    },
+    {
+      "view": "remote",
+      "scheme": "dark",
+      "count": 1,
+      "matches": 1,
+      "text": "Remote control",
+      "x": 16,
+      "y": 88,
+      "fontSize": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "color": "rgb(255, 180, 125)",
+      "margin": "16px 16px 0px",
+      "sections": []
+    }
+  ],
+  "screenshotReview": [
+    {
+      "kind": "previous",
+      "name": "app-dashboard-light.png",
+      "bytes": 109681
+    },
+    {
+      "kind": "previous",
+      "name": "app-files-light.png",
+      "bytes": 39249
+    },
+    {
+      "kind": "previous",
+      "name": "app-console-light.png",
+      "bytes": 35946
+    },
+    {
+      "kind": "previous",
+      "name": "app-remote-light.png",
+      "bytes": 75132
+    },
+    {
+      "kind": "previous",
+      "name": "app-nfc-light.png",
+      "bytes": 53142
+    },
+    {
+      "kind": "previous",
+      "name": "app-pulse-light.png",
+      "bytes": 36767
+    },
+    {
+      "kind": "previous",
+      "name": "app-infrared-light.png",
+      "bytes": 45842
+    },
+    {
+      "kind": "previous",
+      "name": "app-apps-light.png",
+      "bytes": 36292
+    },
+    {
+      "kind": "previous",
+      "name": "app-dashboard-dark.png",
+      "bytes": 108162
+    },
+    {
+      "kind": "previous",
+      "name": "app-nfc-dark.png",
+      "bytes": 52350
+    },
+    {
+      "kind": "previous",
+      "name": "popup-console-light.png",
+      "bytes": 28879
+    },
+    {
+      "kind": "previous",
+      "name": "popup-console-dark.png",
+      "bytes": 28760
+    },
+    {
+      "kind": "previous",
+      "name": "popup-remote-light.png",
+      "bytes": 65611
+    },
+    {
+      "kind": "previous",
+      "name": "popup-remote-dark.png",
+      "bytes": 65670
+    },
+    {
+      "kind": "current",
+      "name": "app-dashboard-light.png",
+      "bytes": 109681
+    },
+    {
+      "kind": "current",
+      "name": "app-files-light.png",
+      "bytes": 39249
+    },
+    {
+      "kind": "current",
+      "name": "app-console-light.png",
+      "bytes": 35946
+    },
+    {
+      "kind": "current",
+      "name": "app-remote-light.png",
+      "bytes": 75132
+    },
+    {
+      "kind": "current",
+      "name": "app-nfc-light.png",
+      "bytes": 53142
+    },
+    {
+      "kind": "current",
+      "name": "app-pulse-light.png",
+      "bytes": 36767
+    },
+    {
+      "kind": "current",
+      "name": "app-infrared-light.png",
+      "bytes": 45842
+    },
+    {
+      "kind": "current",
+      "name": "app-apps-light.png",
+      "bytes": 36249
+    },
+    {
+      "kind": "current",
+      "name": "app-dashboard-dark.png",
+      "bytes": 108162
+    },
+    {
+      "kind": "current",
+      "name": "app-nfc-dark.png",
+      "bytes": 52350
+    },
+    {
+      "kind": "current",
+      "name": "popup-console-light.png",
+      "bytes": 28879
+    },
+    {
+      "kind": "current",
+      "name": "popup-console-dark.png",
+      "bytes": 28760
+    },
+    {
+      "kind": "current",
+      "name": "popup-remote-light.png",
+      "bytes": 65611
+    },
+    {
+      "kind": "current",
+      "name": "popup-remote-dark.png",
+      "bytes": 65670
+    }
+  ],
+  "artwork": {
+    "light": {
+      "device": "url(\"chrome-extension://dmfepgbkddjgangcmlpehfjokhhfkdkp/dist/assets/flipper-white-CrvtfBya.svg\")",
+      "screen": "url(\"chrome-extension://dmfepgbkddjgangcmlpehfjokhhfkdkp/dist/assets/flipper-screen-default-CRMgqITk.svg\")",
+      "removedBlobCount": 0
+    },
+    "dark": {
+      "device": "url(\"chrome-extension://dmfepgbkddjgangcmlpehfjokhhfkdkp/dist/assets/flipper-white-CrvtfBya.svg\")",
+      "screen": "url(\"chrome-extension://dmfepgbkddjgangcmlpehfjokhhfkdkp/dist/assets/flipper-screen-default-CRMgqITk.svg\")",
+      "removedBlobCount": 0
+    }
+  }
+}

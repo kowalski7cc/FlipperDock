@@ -24,7 +24,7 @@ export function crackMfkey(
   timeoutMs = 15_000
 ): Promise<string> {
   return new Promise((resolve, reject) => {
-    const worker = new Worker(chrome.runtime.getURL("dist/mfkey.js"))
+    const worker = new Worker(chrome.runtime.getURL("dist/mfkey.js"), { type: "module" })
     const timer = setTimeout(() => {
       worker.terminate()
       reject(new Error("mfkey32 timed out"))

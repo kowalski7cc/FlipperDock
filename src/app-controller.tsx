@@ -1,3 +1,4 @@
+import { createRoot, type Root } from "react-dom/client"
 import { cacheBytes, clearCache, listCachedFiles } from "./data/cache"
 import {
   extractBundleForInspection,
@@ -32,12 +33,20 @@ import { ConsoleView } from "./ui/console"
 import { RemoteView } from "./ui/remote"
 import { OverviewScreen } from "./ui/overview-screen"
 import { AppsView } from "./ui/apps"
+import { DeviceDetailSections, FileRows, InfraredLibraryButtons, InfraredSignalButtons } from "./ui/components/view-components"
+import type { DeviceDetailSection, FileAction } from "./ui/components/view-components"
 
 const bridge = new FlipperBridge()
 let connection: ConnectionState = { status: "disconnected" }
 let currentPath = "/ext"
 let currentFiles: FlipperFile[] = []
 let infraredSignals: InfraredSignal[] = []
+let infraredName = "Remote"
+let infraredLibraryEntries: string[] = []
+let fileRowsRoot: Root | undefined
+let infraredButtonsRoot: Root | undefined
+let infraredLibraryRoot: Root | undefined
+let detailsRoot: Root | undefined
 const initializedViews = new Set<string>()
 let consoleView: ConsoleView | undefined
 let remoteView: RemoteView | undefined
@@ -162,12 +171,12 @@ function clearDevice(): void {
   byId("overview-illustration").dataset.color = "white"
   const dialog = byId<HTMLDialogElement>("device-details-dialog")
   if (dialog.open) dialog.close()
-  byId("device-details-content").replaceChildren()
+  detailsRoot?.render(null)
   byId("device-summary").textContent =
     "Connect a Flipper Zero over USB or Bluetooth to begin."
   currentPath = "/ext"
   currentFiles = []
-  document.getElementById("files-list")?.replaceChildren()
+  renderFiles([])
   const screen = document.getElementById("remote-canvas") as HTMLCanvasElement | null
   screen?.getContext("2d")?.clearRect(0, 0, screen.width, screen.height)
 }
@@ -220,11 +229,10 @@ async function connect(manual = false): Promise<void> {
 }
 
 function setupNavigation(): void {
-  document.querySelectorAll<HTMLButtonElement>(".nav-item").forEach((item) => {
-    item.addEventListener("click", async () => {
+  window.addEventListener("flipperdock:navigate", async (event) => {
       const revision = ++navigationRevision
-      const view = item.dataset.view
-      if (!view) return
+      const view = (event as CustomEvent<unknown>).detail
+      if (typeof view !== "string" || !views.has(view)) return
       if (currentView === "dashboard" && view !== "dashboard") {
         await overviewScreen.hide()
       }
@@ -239,18 +247,13 @@ function setupNavigation(): void {
       }
       if (revision !== navigationRevision) return
       currentView = view
-      document.querySelectorAll<HTMLButtonElement>(".nav-item").forEach((nav) => {
-        nav.classList.toggle("active", nav.dataset.view === view)
-      })
-      document.querySelectorAll<HTMLElement>(".view").forEach((view) => {
-        view.hidden = view.id !== `view-${item.dataset.view}`
-        view.classList.toggle("active", !view.hidden)
-      })
+      window.dispatchEvent(new CustomEvent("flipperdock:view-change", { detail: view }))
       if (!initializedViews.has(view)) {
         initializedViews.add(view)
         await initializeView(view)
       }
       if (revision !== navigationRevision) return
+      if (view === "files") void refreshFiles()
       if (view === "console") void consoleView?.show()
       else if (view === "remote") void remoteView?.show()
       else {
@@ -258,9 +261,10 @@ function setupNavigation(): void {
         if (view === "dashboard" && !firmwareBusy) void overviewScreen.show().catch(() => undefined)
         byId("content").focus()
       }
-    })
   })
 }
+
+const views = new Set(["dashboard", "files", "console", "remote", "nfc", "pulse", "infrared", "apps"])
 
 async function initializeView(view: string): Promise<void> {
   const initializers: Record<string, () => Promise<void>> = {
@@ -276,22 +280,7 @@ async function initializeView(view: string): Promise<void> {
 }
 
 async function setupFilesView(): Promise<void> {
-  byId("view-files").innerHTML = `
-    <div class="section-heading"><div><p class="eyebrow">Storage</p><h1>Flipper files</h1></div></div>
-    <div class="toolbar">
-      <button id="files-refresh" class="button">Refresh</button>
-      <button id="files-up" class="button">Parent</button>
-      <label class="button">Upload<input id="files-upload" type="file" multiple hidden></label>
-      <button id="files-sync" class="button">Sync folder locally</button>
-      <button id="files-cache" class="button">Cached files</button>
-      <button id="files-mount" class="button">Mount in ChromeOS Files</button>
-    </div>
-    <div class="pathbar"><input id="files-path" aria-label="Current Flipper path" value="/ext"></div>
-    <article class="card">
-      <table class="file-table"><thead><tr><th>Name</th><th>Type</th><th>Size</th><th>Actions</th></tr></thead>
-      <tbody id="files-list"></tbody></table>
-    </article>
-  `
+  fileRowsRoot ??= createRoot(byId<HTMLTableSectionElement>("files-list"))
   button("files-refresh").addEventListener("click", () => void refreshFiles())
   button("files-up").addEventListener("click", () => {
     const parts = currentPath.split("/").filter(Boolean)
@@ -309,7 +298,6 @@ async function setupFilesView(): Promise<void> {
     currentPath = normalizeRoot((event.target as HTMLInputElement).value)
     void refreshFiles()
   })
-  await refreshFiles()
 }
 
 async function refreshFiles(): Promise<void> {
@@ -327,32 +315,20 @@ async function refreshFiles(): Promise<void> {
 }
 
 function renderFiles(files: FlipperFile[]): void {
-  const body = byId<HTMLTableSectionElement>("files-list")
-  body.replaceChildren()
-  for (const file of files) {
-    const row = document.createElement("tr")
-    row.className = "file-row"
-    const actions = file.type === "file"
-      ? `<button class="button button--small" data-action="download">Download</button>
-         <button class="button button--small" data-action="share">Share</button>
-         <button class="button button--small" data-action="run">Run</button>`
-      : ""
-    row.innerHTML = `<td>${escapeHtml(file.type === "directory" ? "📁 " : "📄 ")}${escapeHtml(file.name)}</td>
-      <td>${file.type}</td><td>${file.type === "file" ? formatBytes(file.size) : "—"}</td><td>${actions}
-      <button class="button button--small" data-action="rename">Rename</button>
-      <button class="button button--small" data-action="delete">Delete</button></td>`
-    row.addEventListener("click", async (event) => {
-      const action = (event.target as HTMLElement).closest<HTMLButtonElement>("button")?.dataset.action
-      if (action) {
-        event.stopPropagation()
-        await fileAction(file, action)
-      } else if (file.type === "directory") {
+  const body = document.getElementById("files-list") as HTMLTableSectionElement | null
+  if (!body) return
+  fileRowsRoot ??= createRoot(body)
+  fileRowsRoot.render(
+    <FileRows
+      files={files}
+      formatBytes={formatBytes}
+      onAction={(file, action: FileAction) => void fileAction(file, action)}
+      onOpen={(file) => {
         currentPath = file.path
-        await refreshFiles()
-      }
-    })
-    body.append(row)
-  }
+        void refreshFiles()
+      }}
+    />
+  )
 }
 
 async function fileAction(file: FlipperFile, action: string): Promise<void> {
@@ -474,30 +450,6 @@ async function setupRemoteView(): Promise<void> {
 }
 
 async function setupNfcView(): Promise<void> {
-  byId("view-nfc").innerHTML = `
-    <p class="eyebrow">NFC utilities</p><h1>Keys and dumps</h1>
-    <div class="panel-grid">
-      <section class="card">
-        <h2>Crack MFKey32 nonces</h2>
-        <p>Read the Flipper log at <code>/ext/nfc/.mfkey32.log</code> or import it manually.</p>
-        <div class="toolbar">
-          <button id="nfc-load-log" class="button">Load from Flipper</button>
-          <label class="button">Import log<input id="nfc-log-file" type="file" hidden></label>
-          <button id="nfc-crack" class="button button--primary">Recover keys</button>
-        </div>
-        <pre id="nfc-status" class="terminal">No nonce log loaded.</pre>
-      </section>
-      <section class="card">
-        <h2>Edit NFC dump</h2>
-        <div class="toolbar">
-          <label class="button">Open dump<input id="nfc-dump-file" type="file" accept=".nfc,.mfc" hidden></label>
-          <button id="nfc-validate" class="button">Validate</button>
-          <button id="nfc-save" class="button button--primary">Save to Flipper</button>
-          <button id="nfc-emulate" class="button">Emulate</button>
-        </div>
-        <textarea id="nfc-editor" class="hex-editor" spellcheck="false" aria-label="NFC dump editor"></textarea>
-      </section>
-    </div>`
   let entries = parseMfkeyLog("")
   let dumpName = ""
   const loadLog = (text: string) => {
@@ -589,14 +541,6 @@ async function setupNfcView(): Promise<void> {
 }
 
 async function setupPulseView(): Promise<void> {
-  byId("view-pulse").innerHTML = `
-    <p class="eyebrow">Sub-GHz capture analysis</p><h1>Pulse plotter</h1>
-    <div class="toolbar">
-      <label class="button">Open .sub<input id="pulse-file" type="file" accept=".sub" hidden></label>
-      <button id="pulse-fit" class="button">Fit</button>
-    </div>
-    <div class="card"><div class="plot"><canvas id="pulse-canvas"></canvas></div>
-    <p id="pulse-meta">Import a Flipper Sub-GHz RAW file to inspect its pulse train.</p></div>`
   let capture: ReturnType<typeof parsePulseFile> | undefined
   byId<HTMLInputElement>("pulse-file").addEventListener("change", async (event) => {
     const file = (event.target as HTMLInputElement).files?.[0]
@@ -612,71 +556,58 @@ async function setupPulseView(): Promise<void> {
 }
 
 async function setupInfraredView(): Promise<void> {
-  byId("view-infrared").innerHTML = `
-    <p class="eyebrow">Infrared remotes</p><h1>Remote library and blaster</h1>
-    <div class="toolbar">
-      <label class="button">Open .ir<input id="ir-file" type="file" accept=".ir" hidden></label>
-      <button id="ir-save" class="button">Save to Flipper</button>
-      <button id="ir-library" class="button button--primary">Browse Flipper IRDB</button>
-      <button id="ir-download-current" class="button">Download edited .ir</button>
-    </div>
-    <label class="stack-label">Library search<input id="ir-search" placeholder="TV/Sony/..."></label>
-    <div class="panel-grid">
-      <section class="card"><h2>Library</h2><div id="ir-library-list" class="activity-log"><p>Load a local file or browse the official library.</p></div></section>
-      <section class="card"><h2 id="ir-title">Remote buttons</h2><div id="ir-buttons" class="grid-cards"></div></section>
-    </div>`
-  let name = "Remote"
-  const render = () => {
-    byId("ir-title").textContent = name
-    const container = byId("ir-buttons")
-    container.replaceChildren()
-    for (const signal of infraredSignals) {
-      const control = document.createElement("button")
-      control.className = "remote-button"
-      control.textContent = signal.name
-      control.addEventListener("click", async () => {
-        requireConnection()
-        const path = `/ext/infrared/${safeFileName(name)}.ir`
-        await bridge.call("storage.write", {
-          path,
-          data: Array.from(
-            new TextEncoder().encode(
-              serializeInfraredFile([signal], `${name}-${signal.name}`)
-            )
-          )
-        })
-        await bridge.call("app.start", { name: "Infrared", args: "RPC" })
-        await new Promise((resolve) => setTimeout(resolve, 250))
-        await bridge.call("app.load", { path })
-      })
-      container.append(control)
-    }
-  }
+  infraredButtonsRoot ??= createRoot(byId("ir-buttons"))
+  infraredLibraryRoot ??= createRoot(byId("ir-library-list"))
   byId<HTMLInputElement>("ir-file").addEventListener("change", async (event) => {
     const file = (event.target as HTMLInputElement).files?.[0]
     if (!file) return
-    name = file.name.replace(/\.ir$/i, "")
+    infraredName = file.name.replace(/\.ir$/i, "")
     infraredSignals = parseInfraredFile(await file.text())
-    render()
+    byId("ir-title").textContent = infraredName
+    renderInfraredButtons()
   })
   button("ir-save").addEventListener("click", async () => {
     requireConnection()
     await bridge.call("storage.mkdir", { path: "/ext/infrared" }).catch(() => undefined)
     await bridge.call("storage.write", {
-      path: `/ext/infrared/${safeFileName(name)}.ir`,
+      path: `/ext/infrared/${safeFileName(infraredName)}.ir`,
       data: Array.from(
-        new TextEncoder().encode(serializeInfraredFile(infraredSignals, name))
+        new TextEncoder().encode(serializeInfraredFile(infraredSignals, infraredName))
       )
     })
     showToast("Infrared remote saved to the Flipper")
   })
   button("ir-download-current").addEventListener("click", () => {
     saveDownload(
-      new Blob([serializeInfraredFile(infraredSignals, name)], { type: "text/plain" }),
-      `${safeFileName(name)}.ir`
+      new Blob([serializeInfraredFile(infraredSignals, infraredName)], { type: "text/plain" }),
+      `${safeFileName(infraredName)}.ir`
     )
   })
   button("ir-library").addEventListener("click", () => void loadInfraredLibrary())
+}
+
+function renderInfraredButtons(): void {
+  infraredButtonsRoot?.render(
+    <InfraredSignalButtons signals={infraredSignals} onSelect={(signal) => void sendInfraredSignal(signal, infraredName, false)} />
+  )
+}
+
+async function sendInfraredSignal(signal: InfraredSignal, remoteName: string, fromLibrary: boolean): Promise<void> {
+  requireConnection()
+  const path = fromLibrary
+    ? `/ext/infrared/${safeFileName(remoteName)}-${safeFileName(signal.name)}.ir`
+    : `/ext/infrared/${safeFileName(remoteName)}.ir`
+  if (fromLibrary) await bridge.call("storage.mkdir", { path: "/ext/infrared" }).catch(() => undefined)
+  await bridge.call("storage.write", {
+    path,
+    data: Array.from(new TextEncoder().encode(serializeInfraredFile(
+      [signal],
+      fromLibrary ? remoteName : `${remoteName}-${signal.name}`
+    )))
+  })
+  await bridge.call("app.start", { name: "Infrared", args: "RPC" })
+  await new Promise((resolve) => setTimeout(resolve, 250))
+  await bridge.call("app.load", { path })
 }
 
 async function loadInfraredLibrary(): Promise<void> {
@@ -687,9 +618,7 @@ async function loadInfraredLibrary(): Promise<void> {
   )
   if (!response.ok) throw new Error(`IRDB returned ${response.status}`)
   const data = (await response.json()) as { tree: Array<{ path: string; type: string }> }
-  const list = byId("ir-library-list")
-  list.replaceChildren()
-  const entries = data.tree
+  infraredLibraryEntries = data.tree
     .filter((entry) => entry.type === "blob" && entry.path.endsWith(".ir"))
     .filter((entry) =>
       entry.path.toLowerCase().includes(
@@ -697,48 +626,27 @@ async function loadInfraredLibrary(): Promise<void> {
       )
     )
     .slice(0, 250)
-  for (const entry of entries) {
-    const control = document.createElement("button")
-    control.className = "button"
-    control.textContent = entry.path
-    control.addEventListener("click", async () => {
-      const raw = await fetch(
-        `https://raw.githubusercontent.com/flipperdevices/Flipper-IRDB/main/${encodeURI(entry.path)}`
-      )
-      if (!raw.ok) throw new Error(`Unable to open ${entry.path}`)
-      infraredSignals = parseInfraredFile(await raw.text())
-      byId("ir-title").textContent = entry.path.split("/").pop() ?? entry.path
-      const container = byId("ir-buttons")
-      container.replaceChildren()
-      for (const signal of infraredSignals) {
-        const button = document.createElement("button")
-        button.className = "remote-button"
-        button.textContent = signal.name
-        button.addEventListener("click", async () => {
-          requireConnection()
-          const remoteName = entry.path.split("/").pop()?.replace(/\.ir$/i, "") ?? "Remote"
-          const path = `/ext/infrared/${safeFileName(remoteName)}-${safeFileName(signal.name)}.ir`
-          await bridge.call("storage.mkdir", { path: "/ext/infrared" }).catch(() => undefined)
-          await bridge.call("storage.write", {
-            path,
-            data: Array.from(
-              new TextEncoder().encode(serializeInfraredFile([signal], remoteName))
-            )
-          })
-          await bridge.call("app.start", { name: "Infrared", args: "RPC" })
-          await new Promise((resolve) => setTimeout(resolve, 250))
-          await bridge.call("app.load", { path })
-        })
-        container.append(button)
-      }
-    })
-    list.append(control)
-  }
-  if (!entries.length) list.textContent = "No library entries match that search."
+    .map((entry) => entry.path)
+  infraredLibraryRoot?.render(
+    <InfraredLibraryButtons entries={infraredLibraryEntries} onSelect={(path) => void openInfraredLibraryEntry(path)} />
+  )
+}
+
+async function openInfraredLibraryEntry(path: string): Promise<void> {
+  const raw = await fetch(
+    `https://raw.githubusercontent.com/flipperdevices/Flipper-IRDB/main/${encodeURI(path)}`
+  )
+  if (!raw.ok) throw new Error(`Unable to open ${path}`)
+  infraredSignals = parseInfraredFile(await raw.text())
+  infraredName = path.split("/").pop()?.replace(/\.ir$/i, "") ?? "Remote"
+  byId("ir-title").textContent = infraredName
+  infraredButtonsRoot?.render(
+    <InfraredSignalButtons signals={infraredSignals} onSelect={(signal) => void sendInfraredSignal(signal, infraredName, true)} />
+  )
 }
 
 async function setupAppsView(): Promise<void> {
-  appsView = new AppsView(bridge, byId("view-apps"), (message, error) => {
+  appsView = new AppsView(bridge, byId("apps-react-root"), (message, error) => {
     showToast(message, error ? "error" : "info")
     log(message)
   }, () => document.querySelector<HTMLButtonElement>("[data-view='remote']")?.click(), showLoadingToast)
@@ -916,12 +824,6 @@ function formatBytes(value: number): string {
   return `${amount.toFixed(amount >= 10 ? 0 : 1)} ${unit}`
 }
 
-function escapeHtml(value: string): string {
-  const div = document.createElement("div")
-  div.textContent = value
-  return div.innerHTML
-}
-
 button("connect-button").addEventListener("click", () => void safe(connect, "Connection failed"))
 button("manual-connect-button").addEventListener("click", () => void safe(() => connect(true), "Connection failed"))
 button("alert-button").addEventListener("click", () =>
@@ -938,43 +840,27 @@ button("overview-screen-button").addEventListener("click", () =>
 button("device-details-button").addEventListener("click", () => {
   const device = requireConnection()
   const content = byId("device-details-content")
-  content.replaceChildren()
-  const sections: Array<[string, Array<[string, string]>]> = [
-    ["Flipper Device", [["Name", device.name], ["Transport", device.transport]]],
-    ["Firmware", []],
-    ["Radio Stack", []],
-    ["Storage", (device.storage ?? []).map((root) =>
+  const sections: DeviceDetailSection[] = [
+    { title: "Flipper Device", values: [["Name", device.name], ["Transport", device.transport]] },
+    { title: "Firmware", values: [] },
+    { title: "Radio Stack", values: [] },
+    { title: "Storage", values: (device.storage ?? []).map((root) =>
       [root.label, `${formatBytes(root.total - root.free)} used / ${formatBytes(root.total)}`]
-    )],
-    ["Power", Object.entries(device.power ?? {})],
-    ["Other", []]
+    ) },
+    { title: "Power", values: Object.entries(device.power ?? {}) },
+    { title: "Other", values: [] }
   ]
   if (device.protobufVersion) {
-    sections[1]![1].push(["Protobuf version", `${device.protobufVersion.major}.${device.protobufVersion.minor}`])
+    sections[1]!.values.push(["Protobuf version", `${device.protobufVersion.major}.${device.protobufVersion.minor}`])
   }
   for (const [key, value] of Object.entries(device.hardware ?? {}).sort(([a], [b]) => a.localeCompare(b))) {
     if (key === "hardware_name" || key === "dev_name") continue
     const index = key.startsWith("firmware_") ? 1 : key.startsWith("radio_") ? 2 :
       key.startsWith("hardware_") ? 0 : 5
-    sections[index]![1].push([key.replace(/_/g, " "), value])
+    sections[index]!.values.push([key, value])
   }
-  for (const [title, values] of sections) {
-    if (!values.length) continue
-    const heading = document.createElement("h3")
-    heading.textContent = title
-    const list = document.createElement("dl")
-    list.className = "info-list"
-    for (const [label, value] of values) {
-      const row = document.createElement("div")
-      const term = document.createElement("dt")
-      const description = document.createElement("dd")
-      term.textContent = label.replace(/_/g, " ")
-      description.textContent = value
-      row.append(term, description)
-      list.append(row)
-    }
-    content.append(heading, list)
-  }
+  detailsRoot ??= createRoot(content)
+  detailsRoot.render(<DeviceDetailSections sections={sections} />)
   byId<HTMLDialogElement>("device-details-dialog").showModal()
 })
 

@@ -17,7 +17,7 @@ if (!container || !status || !label || !message || !transport || !connectButton 
 const kind = new URLSearchParams(location.search).get("view")
 if (kind !== "remote" && kind !== "console") throw new Error("Invalid popup view")
 document.body.dataset.view = kind
-document.title = kind === "remote" ? "FlipperDock Remote Control" : "FlipperDock Console"
+document.title = kind === "remote" ? "Remote control" : "Device console"
 
 const bridge = new FlipperBridge()
 const view = kind === "remote" ? new RemoteView(bridge, container, true) : new ConsoleView(bridge, container, true)
