@@ -130,6 +130,7 @@ function updateConnection(next: ConnectionState): void {
   const wasConnected = connection.status === "connected"
   connection = next
   byId("overview-illustration").dataset.connected = String(next.status === "connected")
+  button("overview-screen-button").disabled = next.status !== "connected"
   if (next.status !== "connected") firmwareAwaitingReboot = false
   consoleView?.connectionChanged(next)
   remoteView?.connectionChanged(next)
@@ -834,9 +835,11 @@ button("alert-button").addEventListener("click", () =>
 )
 button("mount-button").addEventListener("click", () => void mountFiles())
 button("clear-log-button").addEventListener("click", () => byId("activity-log").replaceChildren())
-button("overview-screen-button").addEventListener("click", () =>
-  document.querySelector<HTMLButtonElement>("[data-view='remote']")?.click()
-)
+button("overview-screen-button").addEventListener("click", () => {
+  if (connection.status === "connected") {
+    document.querySelector<HTMLButtonElement>("[data-view='remote']")?.click()
+  }
+})
 button("device-details-button").addEventListener("click", () => {
   const device = requireConnection()
   const content = byId("device-details-content")

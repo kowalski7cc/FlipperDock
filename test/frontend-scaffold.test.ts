@@ -79,3 +79,13 @@ test("pages render one page title without eyebrow duplicates or the overview blo
   assert.match(shell, /<h1 className="page-title">NFC utilities<\/h1>/)
   assert.match(styles, /\.apps-heading\s*\{[^}]*align-items:\s*flex-start;/)
 })
+
+test("overview screen navigation is available only while connected", async () => {
+  const [shell, controller] = await Promise.all([
+    readFile(new URL("../src/ui/components/app-shell.tsx", import.meta.url), "utf8"),
+    readFile(new URL("../src/app-controller.tsx", import.meta.url), "utf8")
+  ])
+  assert.match(shell, /<button id="overview-screen-button"[^>]*\sdisabled>/)
+  assert.match(controller, /button\("overview-screen-button"\)\.disabled = next\.status !== "connected"/)
+  assert.match(controller, /button\("overview-screen-button"\)\.addEventListener\("click", \(\) => \{\s*if \(connection\.status === "connected"\)/)
+})

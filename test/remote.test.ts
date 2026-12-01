@@ -120,6 +120,50 @@ test("overview releases a pending stream start before navigation completes", asy
   }
 })
 
+test("overview clears its status after a frame but still reports stream errors", async () => {
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  let emit: (event: string, detail: unknown) => void = () => {}
+  const port = {
+    onMessage: { addListener: (listener: (message: unknown) => void) => queueMicrotask(() => listener({ ready: true })) },
+    onDisconnect: { addListener: () => undefined },
+    disconnect: () => undefined
+  }
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: { runtime: { connect: () => port } }
+  })
+  const bridge = {
+    onEvent: (listener: typeof emit) => { emit = listener },
+    call: async () => undefined
+  } as unknown as FlipperBridge
+  const canvas = {
+    width: 128,
+    height: 64,
+    getContext: () => ({
+      createImageData: (width: number, height: number) => ({ data: new Uint8ClampedArray(width * height * 4) }),
+      putImageData: () => undefined,
+      clearRect: () => undefined
+    })
+  } as unknown as HTMLCanvasElement
+  const status = { textContent: "" } as HTMLElement
+  const retry = { hidden: true, addEventListener: () => undefined } as unknown as HTMLButtonElement
+  try {
+    const preview = new OverviewScreen(bridge, canvas, status, retry)
+    preview.connectionChanged({ status: "connected" })
+    await preview.show()
+    assert.match(status.textContent!, /Waiting for the first screen frame/)
+    emit("screen-frame", { data: Array<number>(1024).fill(0), orientation: "HORIZONTAL" })
+    assert.equal(status.textContent, "")
+    emit("screen-error", "Stream failed")
+    assert.equal(status.textContent, "Stream failed")
+    assert.equal(retry.hidden, false)
+    await preview.hide()
+  } finally {
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
+  }
+})
+
 test("screen decoding handles pixel packing and all orientations", () => {
   const bytes = Array<number>(1024).fill(0)
   bytes[0] = 1

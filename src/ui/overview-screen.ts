@@ -39,7 +39,7 @@ export class OverviewScreen {
           this.hasFrame = true
           if (this.timer) clearTimeout(this.timer)
           this.timer = undefined
-          this.status.textContent = "Live screen · Open Remote"
+          this.status.textContent = ""
           this.retryButton.hidden = true
         } catch (error) {
           this.fail(error)

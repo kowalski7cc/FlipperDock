@@ -61,7 +61,7 @@ function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
       <div className="overview-device">
         <p id="device-summary">Connect a Flipper Zero over USB or Bluetooth to begin.</p>
         <div id="overview-illustration" className="overview-illustration" data-color="white" data-connected="false">
-          <button id="overview-screen-button" className="overview-screen-button" type="button" aria-label="Open Remote Control">
+          <button id="overview-screen-button" className="overview-screen-button" type="button" aria-label="Open Remote Control" disabled>
             <canvas id="overview-canvas" width="128" height="64" aria-hidden="true" />
           </button>
         </div>
