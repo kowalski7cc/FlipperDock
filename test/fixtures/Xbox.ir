@@ -1,0 +1,128 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Xbox
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 64 9B 00 00
+# 
+name: Square
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 6E 91 00 00
+# 
+name: Row
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 6F 90 00 00
+# 
+name: Up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1E E1 00 00
+# 
+name: Enter
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 22 DD 00 00
+# 
+name: Down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1F E0 00 00
+# 
+name: Left
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 20 DF 00 00
+# 
+name: Right
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 21 DE 00 00
+# 
+name: Back
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 23 DC 00 00
+# 
+name: Guide
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 26 D9 00 00
+# 
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 10 EF 00 00
+# 
+name: Mute
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 0E F1 00 00
+# 
+name: Vol_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 11 EE 00 00
+# 
+name: Ch_up
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 12 ED 00 00
+# 
+name: Ch_down
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 13 EC 00 00
+# 
+name: Rewind
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 15 EA 00 00
+# 
+name: Play_pause
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 70 8F 00 00
+# 
+name: Stop
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 19 E6 00 00
+# 
+name: Fast_forward
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 14 EB 00 00
+# 
+name: Previous
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1B E4 00 00
+# 
+name: Next
+type: parsed
+protocol: NECext
+address: 80 D8 00 00
+command: 1A E5 00 00

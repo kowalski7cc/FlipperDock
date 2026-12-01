@@ -367,3 +367,30 @@ dialog progress { width: 100%; margin: 14px 0 20px; accent-color: var(--orange);
   button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline-color: highlight; }
   .nav-item.active { outline: 2px solid highlight; }
 }
+
+/* Archive */
+@keyframes ar-rise { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes ar-pop { 0% { transform: scale(.6); } 55% { transform: scale(1.28); } 100% { transform: scale(1); } }
+@keyframes ar-spin { to { transform: rotate(360deg); } }
+@keyframes ar-tick { from { transform: translateY(-40%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ar-pane-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ar-ring { 0% { box-shadow: 0 0 0 0 rgba(0,0,0,.28); } 100% { box-shadow: 0 0 0 18px rgba(0,0,0,0); } }
+@keyframes ar-shimmer { to { background-position: -200% 0; } }
+@keyframes ar-sent { 0% { box-shadow: 0 0 0 0 rgba(255,155,83,.7); } 100% { box-shadow: 0 0 0 12px rgba(255,155,83,0); } }
+.ar-card { animation: ar-rise .38s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--i, 0) * 22ms); }
+.ar-rise { animation: ar-rise .32s cubic-bezier(.2,.8,.2,1) both; }
+.ar-pop { display: inline-grid; animation: ar-pop .36s cubic-bezier(.3,1.6,.5,1); }
+.ar-spin { display: inline-grid; animation: ar-spin 1s linear infinite; }
+.ar-tick { display: inline-block; animation: ar-tick .25s ease-out; }
+.ar-emulate--active { animation: ar-ring 1.4s ease-out infinite; }
+.ar-skeleton { background: linear-gradient(100deg, var(--sidebar) 30%, var(--hover) 50%, var(--sidebar) 70%) 0 0 / 200% 100%; animation: ar-shimmer 1.4s linear infinite; }
+.ar-key { border: 0; cursor: pointer; }
+.ar-key--sent { animation: ar-sent .45s ease-out; background-color: var(--orange) !important; color: #171717 !important; }
+.ar-chips { scrollbar-width: none; }
+.ar-detail--open { animation: ar-pane-in .26s cubic-bezier(.2,.8,.2,1); }
+.ar-dialog[open] { animation: ar-rise .26s cubic-bezier(.2,.8,.2,1); }
+@media (max-width: 1023px) { .ar-detail { padding-top: env(safe-area-inset-top); } }
+@media (prefers-reduced-motion: reduce) {
+  .ar-card, .ar-rise, .ar-pop, .ar-tick, .ar-detail--open, .ar-dialog[open], .ar-emulate--active, .ar-key--sent, .ar-skeleton { animation: none !important; }
+  .ar-spin { animation-duration: 2.4s; }
+}

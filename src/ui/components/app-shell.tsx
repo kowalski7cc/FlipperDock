@@ -2,6 +2,7 @@ import { cloneElement, isValidElement, useEffect, useState, type ReactElement, t
 
 const views = [
   ["dashboard", "Overview"],
+  ["archive", "Archive"],
   ["files", "Files"],
   ["console", "Console"],
   ["remote", "Remote"],
@@ -259,6 +260,10 @@ function PulseView({ hidden, className }: ViewProps): React.JSX.Element {
   )
 }
 
+function ArchiveView({ hidden, className }: ViewProps): React.JSX.Element {
+  return <section id="view-archive" className={className} hidden={hidden}><div id="archive-react-root" /></section>
+}
+
 function InfraredView({ hidden, className }: ViewProps): React.JSX.Element {
   return <section id="view-infrared" className={className} hidden={hidden}><div id="infrared-react-root" /></section>
 }
@@ -275,6 +280,7 @@ function PageContent({ activeView }: { activeView: string }): React.JSX.Element 
     remote: <section id="view-remote" className="view" hidden><RemotePanel /></section>,
     nfc: <NfcView />,
     pulse: <PulseView />,
+    archive: <ArchiveView />,
     infrared: <InfraredView />,
     apps: <AppsView />
   }

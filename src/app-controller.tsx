@@ -25,6 +25,7 @@ import {
 } from "./tools/nfc"
 import { drawPulsePlot, parsePulseFile } from "./tools/pulse"
 import { FlipperBridge } from "./ui/bridge"
+import { ArchiveScreen } from "./ui/archive/archive-screen"
 import { InfraredScreen } from "./ui/infrared"
 import { ConsoleView } from "./ui/console"
 import { RemoteView } from "./ui/remote"
@@ -39,6 +40,7 @@ let currentPath = "/ext"
 let currentFiles: FlipperFile[] = []
 let fileRowsRoot: Root | undefined
 let infraredRoot: Root | undefined
+let archiveRoot: Root | undefined
 let detailsRoot: Root | undefined
 const initializedViews = new Set<string>()
 let consoleView: ConsoleView | undefined
@@ -122,6 +124,7 @@ function updateConnection(next: ConnectionState): void {
   const wasConnected = connection.status === "connected"
   connection = next
   renderInfrared()
+  renderArchive()
   byId("overview-illustration").dataset.connected = String(next.status === "connected")
   button("overview-screen-button").disabled = next.status !== "connected"
   if (next.status !== "connected") firmwareAwaitingReboot = false
@@ -259,7 +262,7 @@ function setupNavigation(): void {
   })
 }
 
-const views = new Set(["dashboard", "files", "console", "remote", "nfc", "pulse", "infrared", "apps"])
+const views = new Set(["dashboard", "files", "console", "remote", "nfc", "pulse", "archive", "infrared", "apps"])
 
 async function initializeView(view: string): Promise<void> {
   const initializers: Record<string, () => Promise<void>> = {
@@ -268,6 +271,7 @@ async function initializeView(view: string): Promise<void> {
     remote: setupRemoteView,
     nfc: setupNfcView,
     pulse: setupPulseView,
+    archive: setupArchiveView,
     infrared: setupInfraredView,
     apps: setupAppsView
   }
@@ -548,6 +552,15 @@ async function setupPulseView(): Promise<void> {
   button("pulse-fit").addEventListener("click", () => {
     if (capture) drawPulsePlot(byId<HTMLCanvasElement>("pulse-canvas"), capture)
   })
+}
+
+async function setupArchiveView(): Promise<void> {
+  archiveRoot ??= createRoot(byId("archive-react-root"))
+  renderArchive()
+}
+
+function renderArchive(): void {
+  archiveRoot?.render(<ArchiveScreen bridge={bridge} connection={connection} download={saveDownload} />)
 }
 
 async function setupInfraredView(): Promise<void> {

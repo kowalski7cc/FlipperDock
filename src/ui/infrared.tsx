@@ -4,6 +4,7 @@ import { errorMessage } from "../shared/errors"
 import type { ConnectionState } from "../shared/types"
 import { parseInfraredDocument, serializeInfraredDocument, type InfraredDocument, type InfraredSignal } from "../tools/infrared"
 import type { FlipperBridge } from "./bridge"
+import { InfraredButtons, signalsInvalid } from "./components/infrared-buttons"
 
 type Level = { kind: "categories" | "brands" | "infrareds"; title: string; parent?: number }
 const root: Level = { kind: "categories", title: "Categories" }
@@ -28,8 +29,7 @@ export function InfraredScreen({ bridge, connection, download }: {
   const revision = useRef(0)
   const busyRef = useRef(false)
   const connected = connection.status === "connected" && !!connection.device
-  const invalid = !document?.signals.length || document.signals.some((signal) => !signal.name.trim() || /[\r\n]/.test(signal.name)) ||
-    new Set(document.signals.map((signal) => signal.name.trim())).size !== document.signals.length
+  const invalid = !document || signalsInvalid(document.signals)
 
   useEffect(() => {
     const handler = (event: BeforeUnloadEvent) => {
@@ -118,17 +118,6 @@ export function InfraredScreen({ bridge, connection, download }: {
     setStatus("")
   }
 
-  function moveSignal(index: number, offset: number): void {
-    if (!document) return
-    const next = [...document.signals]
-    const selected = next[index]
-    const other = next[index + offset]
-    if (!selected || !other) return
-    next[index] = other
-    next[index + offset] = selected
-    updateSignals(next)
-  }
-
   const safeName = name.replace(/[^A-Za-z0-9_.-]/g, "_") || "Remote"
   const filtered = items.filter((item) => item.name.toLowerCase().includes(query.toLowerCase()))
   return (
@@ -163,21 +152,18 @@ export function InfraredScreen({ bridge, connection, download }: {
               <p className="infrared-hint">{editing ? "Rename, remove, or move buttons. Changes remain local until saved." : connected ? "Select a button to send it from your Flipper." : "Connect a Flipper to send signals or save this remote."}</p>
               {error && <p role="alert" className="infrared-error">{error}</p>}
               {status && <p role="status">{status}</p>}
-              <div className="infrared-buttons">
-                {document.signals.map((signal, index) => editing ?
-                  <div className="infrared-edit-row" key={index}>
-                    <label className="sr-only" htmlFor={`ir-name-${index}`}>Button {index + 1} name</label>
-                    <input id={`ir-name-${index}`} value={signal.name} disabled={loading || busy} onChange={(event) => updateSignals(document.signals.map((item, i) => i === index ? { ...item, name: event.target.value } : item))} />
-                    <button className="button button--small" type="button" aria-label={`Move ${signal.name} up`} disabled={loading || busy || index === 0} onClick={() => moveSignal(index, -1)}>↑</button>
-                    <button className="button button--small" type="button" aria-label={`Move ${signal.name} down`} disabled={loading || busy || index === document.signals.length - 1} onClick={() => moveSignal(index, 1)}>↓</button>
-                    <button className="button button--small" type="button" disabled={loading || busy} onClick={() => updateSignals(document.signals.filter((_, i) => i !== index))} aria-label={`Delete ${signal.name}`}>Delete</button>
-                  </div> :
-                  <button className="infrared-send" type="button" key={index} disabled={!connected || busy || loading || invalid} onClick={() => void run(async () => {
-                    if (!connection.device) throw new Error("Connect a Flipper first")
-                    await withInfraredActivity(() => sendInfrared(bridge, connection.device!, serializeInfraredDocument(document), index, signal.name))
-                    setStatus(`Sent ${signal.name}.`)
-                  })}>{signal.name}</button>)}
-              </div>
+              <InfraredButtons
+                signals={document.signals}
+                editing={editing}
+                busy={loading || busy}
+                disabled={!connected || busy || loading || invalid}
+                onChange={updateSignals}
+                onSend={(signal, index) => void run(async () => {
+                  if (!connection.device) throw new Error("Connect a Flipper first")
+                  await withInfraredActivity(() => sendInfrared(bridge, connection.device!, serializeInfraredDocument(document), index, signal.name))
+                  setStatus(`Sent ${signal.name}.`)
+                })}
+              />
               {invalid && <p className="infrared-error">A remote needs at least one button with a unique, non-empty name.</p>}
               <div className="infrared-actions">
                 <button className="button button--primary" type="button" disabled={!connected || busy || loading || invalid} onClick={() => void run(async () => {
