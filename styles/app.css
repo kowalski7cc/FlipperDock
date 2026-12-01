@@ -82,21 +82,34 @@ h2, h3, p { margin-top: 0; }
 .overview-screen-button canvas { display: block; max-width: 100%; max-height: 100%; width: auto; height: 100%; image-rendering: pixelated; }
 .overview-illustration[data-connected="false"] .overview-screen-button canvas { visibility: hidden; }
 .overview-illustration[data-connected="false"]::after { position: absolute; inset: 0; content: ""; pointer-events: none; background: center / contain no-repeat url("flipper-screen-default.svg"); }
-.overview-actions, .firmware-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.overview-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.firmware-panel { display: flex; flex-direction: column; gap: 14px; text-align: left; }
+.firmware-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.firmware-header h2 { margin: 0; }
+.firmware-pill { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,130,1,.14); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.firmware-status { margin: 0; color: var(--muted); }
+.firmware-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.firmware-actions .button { justify-content: center; padding: 12px 16px; border-radius: 12px; }
+.firmware-file { display: grid; gap: 6px; padding: 14px; border: 2px dashed var(--line); border-radius: 12px; color: var(--muted); font-size: 13px; transition: border-color .2s, background .2s; }
+.firmware-file:hover, .firmware-file:focus-within { border-color: #ff8201; background: rgba(255,130,1,.06); }
+.firmware-advanced summary { cursor: pointer; font-weight: 600; }
+.firmware-advanced label { display: grid; gap: 5px; margin-top: 10px; }
+.firmware-advanced .button { margin-top: 12px; }
+.firmware-progress { display: grid; gap: 8px; }
+.firmware-progress__bar { height: 14px; overflow: hidden; border-radius: 999px; background: var(--line); }
+.firmware-progress__fill { height: 100%; width: 0; border-radius: inherit; background: linear-gradient(135deg, rgba(255,255,255,.28) 25%, transparent 25% 50%, rgba(255,255,255,.28) 50% 75%, transparent 75%) 0 0 / 28px 28px, #ff8201; box-shadow: 0 0 12px rgba(255,130,1,.5); transition: width .3s ease; animation: firmware-stripes 1s linear infinite; }
+.firmware-progress--indeterminate .firmware-progress__fill { width: 100% !important; }
+.firmware-progress__meta { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 12px; }
+.firmware-progress__meta span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@keyframes firmware-stripes { to { background-position: 28px 0, 0 0; } }
+@media (prefers-reduced-motion: reduce) { .firmware-progress__fill { animation: none; transition: none; } }
+.firmware-output { max-height: 160px; margin: 0; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; color: var(--muted); }
+.firmware-output:empty { display: none; }
 .overview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 960px; margin: 28px auto 18px; }
 .info-list { margin: 12px 0 0; }
 .info-list div { display: flex; justify-content: space-between; gap: 20px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .info-list dt { color: var(--muted); }
 .info-list dd { margin: 0; overflow-wrap: anywhere; text-align: right; }
-.firmware-panel { text-align: center; }
-.firmware-panel h2 { text-align: left; }
-.firmware-file { display: block; margin: 18px 0 8px; color: var(--muted); }
-.firmware-file input { display: block; width: 100%; margin-top: 6px; }
-.firmware-advanced { margin-top: 18px; text-align: left; }
-.firmware-advanced summary { cursor: pointer; font-weight: 600; }
-.firmware-advanced label { display: grid; gap: 5px; margin-top: 10px; }
-.firmware-output { max-height: 200px; overflow: auto; text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; }
-.firmware-output:empty { display: none; }
 #device-details-content { min-height: 0; max-height: 65vh; overflow: auto; }
 #device-details-content h3 { margin: 22px 0 4px; }
 button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }

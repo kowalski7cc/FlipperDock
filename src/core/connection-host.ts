@@ -609,6 +609,12 @@ export class ConnectionHost {
       case "screen.input":
         await api.sendInput(Number(params.key), Number(params.type ?? 1))
         return true
+      case "display.show":
+        await api.startVirtualDisplay(Uint8Array.from(params.data as number[]))
+        return true
+      case "display.stop":
+        await api.stopVirtualDisplay()
+        return true
       case "screen.unlock":
         await api.unlockDesktop()
         return true

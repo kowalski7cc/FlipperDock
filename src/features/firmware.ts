@@ -1,5 +1,6 @@
 import type { DeviceInfo } from "../shared/types"
 import type { FlipperBridge } from "../ui/bridge"
+import { UPDATE_FRAME_BASE64 } from "./update-frame"
 import { sha256, unpackGzipTar, type ArchiveEntry } from "./archive"
 
 export interface FirmwareChannel {
@@ -99,6 +100,30 @@ export async function installFirmware(
     }
   }
   const entries = await unpackGzipTar(archive)
+  await showUpdateImage(bridge)
+  try {
+    await stageAndStart(bridge, entries, device, onProgress)
+  } catch (error) {
+    await bridge.call("display.stop").catch(() => undefined)
+    throw error
+  }
+}
+
+async function showUpdateImage(bridge: FlipperBridge): Promise<void> {
+  try {
+    const frame = Uint8Array.from(atob(UPDATE_FRAME_BASE64), (char) => char.charCodeAt(0))
+    await bridge.call("display.show", { data: Array.from(frame) })
+  } catch {
+    // The placeholder is cosmetic; the update must not depend on it.
+  }
+}
+
+async function stageAndStart(
+  bridge: FlipperBridge,
+  entries: ArchiveEntry[],
+  device: DeviceInfo,
+  onProgress?: (completed: number, total: number, label: string) => void
+): Promise<void> {
   const target = device.firmware?.target
   if (!target) throw new Error("The Flipper target is unknown")
   const root = entries.find((entry) =>

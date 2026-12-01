@@ -1,3 +1,4 @@
+import updatingImageUrl from "./assets/flipper-screen-updating.png"
 import { createRoot, type Root } from "react-dom/client"
 import { cacheBytes, clearCache, listCachedFiles } from "./data/cache"
 import {
@@ -155,6 +156,7 @@ function updateConnection(next: ConnectionState): void {
   else clearDevice()
   renderFirmware()
   if (!wasConnected && next.status === "connected") {
+    if (!firmwareBusy) hideFirmwareProgress()
     void autoCheckFirmware()
     if (currentView === "dashboard" && !firmwareBusy) {
       void overviewScreen.show().catch(() => undefined)
@@ -758,6 +760,8 @@ function setupFirmware(): void {
         throw new Error("The Flipper connection changed before the update started")
       }
       byId("firmware-output").textContent = "Staging update…\n"
+      setFirmwareProgress(0, 1, "Preparing update…")
+      await overviewScreen.showPlaceholder(updatingImageUrl, "Updating firmware…").catch(() => undefined)
       await bridge.withFirmwareActivity(() => {
         if (connectionRevision !== revision || connection.status !== "connected") {
           throw new Error("The Flipper connection changed before the update started")
@@ -768,12 +772,15 @@ function setupFirmware(): void {
           device,
           local ? undefined : remote?.sha256,
           (completed, total, label) => {
+            setFirmwareProgress(completed, total, label)
+            overviewScreen.setStatus(`Updating firmware… ${completed}/${total}`)
             byId("firmware-output").textContent =
               `${completed}/${total} ${label}\n` + byId("firmware-output").textContent
           }
         )
       })
       started = true
+      setFirmwareProgress(1, 1, "Rebooting into update mode…", true)
       firmwareAwaitingReboot = connection.status === "connected" && connectionRevision === revision
       const autoReconnect = byId<HTMLInputElement>("auto-reconnect").checked
       showToast(autoReconnect
@@ -781,6 +788,7 @@ function setupFirmware(): void {
         : "Firmware update started. Reconnect manually after reboot.")
     } finally {
       firmwareBusy = false
+      if (!started) hideFirmwareProgress()
       renderFirmware()
       if ((!started || connectionRevision !== revision) && currentView === "dashboard" && connection.status === "connected") {
         void overviewScreen.show().catch(() => undefined)
@@ -788,6 +796,21 @@ function setupFirmware(): void {
     }
   }, "Unable to install firmware"))
   void autoCheckFirmware()
+}
+
+function setFirmwareProgress(completed: number, total: number, label: string, indeterminate = false): void {
+  const percent = Math.round((completed / Math.max(total, 1)) * 100)
+  const panel = byId("firmware-progress")
+  panel.hidden = false
+  panel.classList.toggle("firmware-progress--indeterminate", indeterminate)
+  byId("firmware-progress-fill").style.width = `${percent}%`
+  byId("firmware-progress-label").textContent = label
+  byId("firmware-progress-percent").textContent = indeterminate ? "" : `${percent}%`
+  panel.querySelector("[role='progressbar']")?.setAttribute("aria-valuenow", String(percent))
+}
+
+function hideFirmwareProgress(): void {
+  byId("firmware-progress").hidden = true
 }
 
 function saveDownload(blob: Blob, name: string): void {

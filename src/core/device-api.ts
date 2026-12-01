@@ -252,6 +252,14 @@ export class DeviceApi {
     await this.rpc.request("guiStopScreenStreamRequest", {})
   }
 
+  async startVirtualDisplay(frame: Uint8Array): Promise<void> {
+    await this.rpc.request("guiStartVirtualDisplayRequest", { firstFrame: { data: frame } })
+  }
+
+  async stopVirtualDisplay(): Promise<void> {
+    await this.rpc.request("guiStopVirtualDisplayRequest", {})
+  }
+
   async unlockDesktop(): Promise<void> {
     await this.rpc.request("desktopUnlockRequest", {})
   }

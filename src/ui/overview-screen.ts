@@ -54,6 +54,25 @@ export class OverviewScreen {
     return this.schedule()
   }
 
+  async showPlaceholder(url: string, text: string): Promise<void> {
+    const image = new Image()
+    image.src = url
+    await image.decode()
+    this.canvas.width = 128
+    this.canvas.height = 64
+    const context = this.canvas.getContext("2d")
+    if (!context) return
+    context.imageSmoothingEnabled = false
+    context.drawImage(image, 0, 0, 128, 64)
+    this.hasFrame = true
+    this.status.textContent = text
+    this.retryButton.hidden = true
+  }
+
+  setStatus(text: string): void {
+    this.status.textContent = text
+  }
+
   hide(): Promise<void> {
     this.visible = false
     return this.schedule()

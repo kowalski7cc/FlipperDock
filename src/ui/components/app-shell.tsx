@@ -88,15 +88,28 @@ function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
           </dl>
         </section>
         <section id="firmware-section" className="card firmware-panel" tabIndex={-1} aria-labelledby="firmware-title">
-          <h2 id="firmware-title">Firmware Update</h2>
-          <p id="firmware-status" role="status" aria-live="polite">Check for firmware updates.</p>
-          <p>Selected release: <strong id="firmware-selected">Not loaded</strong></p>
-          <div className="firmware-actions flex flex-wrap items-center justify-center gap-2">
+          <header className="firmware-header">
+            <h2 id="firmware-title">Firmware Update</h2>
+            <span className="firmware-pill" id="firmware-selected">Not loaded</span>
+          </header>
+          <p id="firmware-status" className="firmware-status" role="status" aria-live="polite">Check for firmware updates.</p>
+          <div id="firmware-progress" className="firmware-progress" hidden>
+            <div className="firmware-progress__bar" role="progressbar" aria-labelledby="firmware-progress-label" aria-valuemin={0} aria-valuemax={100} aria-valuenow={0}>
+              <div id="firmware-progress-fill" className="firmware-progress__fill" />
+            </div>
+            <div className="firmware-progress__meta">
+              <span id="firmware-progress-label">Preparing…</span>
+              <span id="firmware-progress-percent">0%</span>
+            </div>
+          </div>
+          <div className="firmware-actions">
             <button id="firmware-refresh" className="button" type="button">Check for updates</button>
             <button id="firmware-install" className="button button--primary" type="button" disabled>Install firmware</button>
           </div>
-          <label className="firmware-file">Install from file <input id="firmware-file" type="file" accept=".tgz,.tar.gz" /></label>
-          <button id="firmware-inspect" className="button button--small" type="button">Inspect local bundle</button>
+          <label className="firmware-file">
+            <span>Install from file</span>
+            <input id="firmware-file" type="file" accept=".tgz,.tar.gz" />
+          </label>
           <details className="firmware-advanced">
             <summary>Advanced options</summary>
             <label>Update channel<select id="firmware-channel">
@@ -105,6 +118,7 @@ function OverviewView({ hidden, className }: ViewProps): React.JSX.Element {
               <option value="development">Development (unstable)</option>
             </select></label>
             <label>Release<select id="firmware-version" /></label>
+            <button id="firmware-inspect" className="button button--small" type="button">Inspect local bundle</button>
           </details>
           <pre id="firmware-output" className="firmware-output" aria-live="polite" />
         </section>
