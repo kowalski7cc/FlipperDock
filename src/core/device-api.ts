@@ -244,6 +244,18 @@ export class DeviceApi {
     await this.rpc.request("appButtonPressReleaseRequest", { index: button })
   }
 
+  async appPress(selection: { index?: number; args?: string }, release: boolean): Promise<void> {
+    await this.rpc.request(release ? "appButtonPressReleaseRequest" : "appButtonPressRequest", selection)
+  }
+
+  async appRelease(): Promise<void> {
+    await this.rpc.request("appButtonReleaseRequest", {})
+  }
+
+  async appExit(): Promise<void> {
+    await this.rpc.request("appExitRequest", {})
+  }
+
   async startScreenStream(): Promise<void> {
     await this.rpc.request("guiStartScreenStreamRequest", {})
   }

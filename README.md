@@ -40,7 +40,7 @@ Mount results and errors appear as notifications.
 - File browser, upload/download, rename/delete, local IndexedDB synchronization, Web Share, and ChromeOS Files mounting.
 - Live screen stream and keyboard/device controls.
 - MFKey32 nonce recovery, user dictionary updates, NFC dump validation/editing, and emulation.
-- Sub-GHz raw pulse plotting and IRDB remote browsing, editing, saving, and transmission.
+- Sub-GHz raw pulse plotting and infrared remote browsing through Flipper's official category/brand catalog, button editing, saving, and transmission.
 - Official firmware catalog installation from server or local `.tgz`, plus the official Flipper application catalog.
 
 The Apps page supports catalog search, categories, sorting, and installed-app
@@ -68,7 +68,7 @@ Local archives remain available without update-server access.
 
 GitHub API, raw GitHub, app-catalog, and firmware-update hosts are required
 permissions; if Chrome withholds access, the related feature requests it when
-used. IRDB and CDN hosts remain optional and are requested only when needed.
+used. The infrared catalog uses `infrared.flipperzero.one`; access depends on the extension's host permissions.
 Hardware operations require a physical Flipper Zero and cannot be simulated by
 the unit tests.
 
@@ -118,4 +118,4 @@ the unit tests.
 
 ## Privacy
 
-FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Required network permissions cover the GitHub API, raw GitHub, official Flipper catalog, and firmware-update hosts. IRDB and CDN access remain optional.
+FlipperDock stores settings, transfer state, and opt-in synchronized files locally in `chrome.storage` and IndexedDB. It does not upload synchronized files. Network permissions cover the GitHub API, raw GitHub, official Flipper catalog, infrared catalog, firmware-update, and CDN hosts as specified in the extension manifest.

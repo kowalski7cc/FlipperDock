@@ -52,6 +52,13 @@ release:
 7. NFC `.mfkey32.log` recovery and user dictionary upload, text dump edit/save,
    invalid dump rejection, and NFC emulation start/stop.
 8. At least one IR, NFC, Sub-GHz, and iButton payload load/emulation.
+   For infrared, browse a category, brand, and remote; send multiple buttons
+   over USB and Bluetooth on current and older supported firmware. Confirm
+   actual transmission, app exit, temporary-file cleanup, and that existing
+   remotes are unchanged. Test disconnects during write, send, and cleanup;
+   verify errors and any remaining temporary file are reported. Import a raw
+   remote, rename/reorder/delete buttons, download and save it, and verify
+   raw duty cycle and other fields survive. Confirm replacement prompts.
 9. Pulse plot import using Flipper RAW files from multiple firmware versions.
 10. Official firmware update, local `.tgz` update, corrupted checksum/archive
     rejection, target mismatch, reboot/reconnect, and no open-stream conflicts.

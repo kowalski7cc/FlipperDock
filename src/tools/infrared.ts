@@ -6,11 +6,12 @@ export interface InfraredSignal {
   command: string
   frequency?: number
   data?: number[]
+  source?: string
 }
 
 export function parseInfraredFile(text: string): InfraredSignal[] {
   const blocks = text
-    .split(/\r?\n(?=name:)/)
+    .split(/\r?\n(?=name:)/i)
     .map((block) => block.trim())
     .filter(Boolean)
   const signals: InfraredSignal[] = []
@@ -33,13 +34,17 @@ export function parseInfraredFile(text: string): InfraredSignal[] {
       address: fields.get("address") ?? "",
       command: fields.get("command") ?? "",
       frequency: fields.has("frequency") ? Number(fields.get("frequency")) : undefined,
-      data
+      data,
+      source: block
     })
   }
   return signals
 }
 
 export function serializeInfraredSignal(signal: InfraredSignal): string {
+  if (signal.source) {
+    return signal.source.replace(/^name:.*$/im, () => `name: ${signal.name}`)
+  }
   const lines = [
     "name: " + signal.name,
     "type: " + signal.type,
@@ -50,6 +55,29 @@ export function serializeInfraredSignal(signal: InfraredSignal): string {
     signal.data?.length ? "data: " + signal.data.join(" ") : ""
   ]
   return lines.filter(Boolean).join("\n")
+}
+
+export interface InfraredDocument {
+  header: string
+  signals: InfraredSignal[]
+}
+
+export function parseInfraredDocument(text: string): InfraredDocument {
+  const normalized = text.replace(/\r\n/g, "\n")
+  if (!/^Filetype:\s*IR signals file\s*$/im.test(normalized) || !/^Version:\s*1\s*$/im.test(normalized)) {
+    throw new Error("Not a supported Flipper infrared file")
+  }
+  const first = normalized.search(/^name:/im)
+  if (first < 0) throw new Error("This infrared file has no buttons")
+  const signals = parseInfraredFile(normalized)
+  if (!signals.length || signals.some((signal) => !signal.name.trim() || !["raw", "parsed"].includes(signal.type.toLowerCase()))) {
+    throw new Error("This infrared file contains an invalid button")
+  }
+  return { header: normalized.slice(0, first), signals }
+}
+
+export function serializeInfraredDocument(document: InfraredDocument): string {
+  return document.header + document.signals.map(serializeInfraredSignal).join("\n") + "\n"
 }
 
 export function serializeInfraredFile(signals: InfraredSignal[], name: string): string {

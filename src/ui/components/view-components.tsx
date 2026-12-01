@@ -1,5 +1,4 @@
 import type { FlipperFile } from "../../shared/types"
-import type { InfraredSignal } from "../../tools/infrared"
 
 export type FileAction = "download" | "share" | "run" | "rename" | "delete"
 export type DeviceDetailSection = {
@@ -62,41 +61,6 @@ export function FileRows({
             <button className="button button--small" type="button" aria-label={`Delete ${file.name}`} onClick={() => onAction(file, "delete")}>Delete</button>
           </td>
         </tr>
-      ))}
-    </>
-  )
-}
-
-export function InfraredSignalButtons({
-  signals,
-  onSelect
-}: {
-  signals: InfraredSignal[]
-  onSelect: (signal: InfraredSignal) => void
-}): React.JSX.Element {
-  return (
-    <>
-      {signals.map((signal, index) => (
-        <button className="remote-button" type="button" key={`${signal.name}-${index}`} onClick={() => onSelect(signal)}>
-          {signal.name}
-        </button>
-      ))}
-    </>
-  )
-}
-
-export function InfraredLibraryButtons({
-  entries,
-  onSelect
-}: {
-  entries: string[]
-  onSelect: (path: string) => void
-}): React.JSX.Element {
-  if (!entries.length) return <p>No library entries match that search.</p>
-  return (
-    <>
-      {entries.map((path) => (
-        <button className="button" type="button" key={path} onClick={() => onSelect(path)}>{path}</button>
       ))}
     </>
   )

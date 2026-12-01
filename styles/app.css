@@ -151,6 +151,24 @@ pre.terminal { min-height: 480px; padding: 18px; overflow: auto; border-radius: 
 .form-grid input, .form-grid textarea, .form-grid select, .stack-label input, .stack-label textarea { width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
 .canvas-wrap { display: grid; place-items: center; min-height: 420px; overflow: auto; border-radius: 14px; background: #171717; }
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fill,minmax(190px,1fr)); gap: 14px; }
+.infrared-heading, .infrared-remote-heading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.infrared-heading p, .infrared-remote-heading p, .infrared-hint, .infrared-catalog > p, .infrared-remote > p { color: var(--muted); }
+.infrared-open { display: inline-flex; align-items: center; cursor: pointer; }
+.infrared-open:focus-within { outline: 3px solid var(--orange); outline-offset: 3px; }
+.infrared-layout { display: grid; grid-template-columns: minmax(240px, 340px) minmax(0, 1fr); gap: 18px; align-items: start; }
+.infrared-layout h2 { font-size: 18px; }
+.infrared-breadcrumb { margin: 14px 0; overflow-wrap: anywhere; font-size: 13px; }
+.infrared-list { max-height: 55vh; margin-top: 12px; overflow: auto; }
+.infrared-list-item { display: flex; justify-content: space-between; gap: 12px; width: 100%; padding: 12px 4px; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--ink); text-align: left; overflow-wrap: anywhere; }
+.infrared-list-item:hover { background: var(--soft-accent); }
+.infrared-buttons { display: grid; gap: 10px; }
+.infrared-send { min-height: 52px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--soft-accent); color: var(--ink); text-align: left; font-weight: 650; overflow-wrap: anywhere; }
+.infrared-send:hover:not(:disabled) { border-color: var(--orange); }
+.infrared-edit-row { display: flex; gap: 8px; align-items: center; }
+.infrared-edit-row input { min-width: 0; flex: 1; padding: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+.infrared-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.infrared-error { color: #c33b36 !important; overflow-wrap: anywhere; }
+@media (max-width: 800px) { .infrared-layout { grid-template-columns: 1fr; } }
 .apps-heading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 16px; }
 .apps-tabs, .apps-toolbar, .apps-row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .apps-toolbar { margin: 18px 0; }

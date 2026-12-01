@@ -606,6 +606,19 @@ export class ConnectionHost {
       case "app.button":
         await api.appButton(Number(params.button))
         return true
+      case "app.press":
+      case "app.pressRelease":
+        await api.appPress(
+          typeof params.index === "number" ? { index: params.index } : { args: String(params.args) },
+          method === "app.pressRelease"
+        )
+        return true
+      case "app.release":
+        await api.appRelease()
+        return true
+      case "app.exit":
+        await api.appExit()
+        return true
       case "screen.input":
         await api.sendInput(Number(params.key), Number(params.type ?? 1))
         return true

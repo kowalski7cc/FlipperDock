@@ -24,29 +24,21 @@ import {
   validateNfcDump
 } from "./tools/nfc"
 import { drawPulsePlot, parsePulseFile } from "./tools/pulse"
-import {
-  parseInfraredFile,
-  serializeInfraredFile,
-  type InfraredSignal
-} from "./tools/infrared"
 import { FlipperBridge } from "./ui/bridge"
+import { InfraredScreen } from "./ui/infrared"
 import { ConsoleView } from "./ui/console"
 import { RemoteView } from "./ui/remote"
 import { OverviewScreen } from "./ui/overview-screen"
 import { AppsView } from "./ui/apps"
-import { DeviceDetailSections, FileRows, InfraredLibraryButtons, InfraredSignalButtons } from "./ui/components/view-components"
+import { DeviceDetailSections, FileRows } from "./ui/components/view-components"
 import type { DeviceDetailSection, FileAction } from "./ui/components/view-components"
 
 const bridge = new FlipperBridge()
 let connection: ConnectionState = { status: "disconnected" }
 let currentPath = "/ext"
 let currentFiles: FlipperFile[] = []
-let infraredSignals: InfraredSignal[] = []
-let infraredName = "Remote"
-let infraredLibraryEntries: string[] = []
 let fileRowsRoot: Root | undefined
-let infraredButtonsRoot: Root | undefined
-let infraredLibraryRoot: Root | undefined
+let infraredRoot: Root | undefined
 let detailsRoot: Root | undefined
 const initializedViews = new Set<string>()
 let consoleView: ConsoleView | undefined
@@ -129,6 +121,7 @@ async function safe<T>(action: () => Promise<T>, fallback: string): Promise<T | 
 function updateConnection(next: ConnectionState): void {
   const wasConnected = connection.status === "connected"
   connection = next
+  renderInfrared()
   byId("overview-illustration").dataset.connected = String(next.status === "connected")
   button("overview-screen-button").disabled = next.status !== "connected"
   if (next.status !== "connected") firmwareAwaitingReboot = false
@@ -558,93 +551,12 @@ async function setupPulseView(): Promise<void> {
 }
 
 async function setupInfraredView(): Promise<void> {
-  infraredButtonsRoot ??= createRoot(byId("ir-buttons"))
-  infraredLibraryRoot ??= createRoot(byId("ir-library-list"))
-  byId<HTMLInputElement>("ir-file").addEventListener("change", async (event) => {
-    const file = (event.target as HTMLInputElement).files?.[0]
-    if (!file) return
-    infraredName = file.name.replace(/\.ir$/i, "")
-    infraredSignals = parseInfraredFile(await file.text())
-    byId("ir-title").textContent = infraredName
-    renderInfraredButtons()
-  })
-  button("ir-save").addEventListener("click", async () => {
-    requireConnection()
-    await bridge.call("storage.mkdir", { path: "/ext/infrared" }).catch(() => undefined)
-    await bridge.call("storage.write", {
-      path: `/ext/infrared/${safeFileName(infraredName)}.ir`,
-      data: Array.from(
-        new TextEncoder().encode(serializeInfraredFile(infraredSignals, infraredName))
-      )
-    })
-    showToast("Infrared remote saved to the Flipper")
-  })
-  button("ir-download-current").addEventListener("click", () => {
-    saveDownload(
-      new Blob([serializeInfraredFile(infraredSignals, infraredName)], { type: "text/plain" }),
-      `${safeFileName(infraredName)}.ir`
-    )
-  })
-  button("ir-library").addEventListener("click", () => void loadInfraredLibrary())
+  infraredRoot ??= createRoot(byId("infrared-react-root"))
+  renderInfrared()
 }
 
-function renderInfraredButtons(): void {
-  infraredButtonsRoot?.render(
-    <InfraredSignalButtons signals={infraredSignals} onSelect={(signal) => void sendInfraredSignal(signal, infraredName, false)} />
-  )
-}
-
-async function sendInfraredSignal(signal: InfraredSignal, remoteName: string, fromLibrary: boolean): Promise<void> {
-  requireConnection()
-  const path = fromLibrary
-    ? `/ext/infrared/${safeFileName(remoteName)}-${safeFileName(signal.name)}.ir`
-    : `/ext/infrared/${safeFileName(remoteName)}.ir`
-  if (fromLibrary) await bridge.call("storage.mkdir", { path: "/ext/infrared" }).catch(() => undefined)
-  await bridge.call("storage.write", {
-    path,
-    data: Array.from(new TextEncoder().encode(serializeInfraredFile(
-      [signal],
-      fromLibrary ? remoteName : `${remoteName}-${signal.name}`
-    )))
-  })
-  await bridge.call("app.start", { name: "Infrared", args: "RPC" })
-  await new Promise((resolve) => setTimeout(resolve, 250))
-  await bridge.call("app.load", { path })
-}
-
-async function loadInfraredLibrary(): Promise<void> {
-  await bridge.requireHostPermission("https://api.github.com/*")
-  await bridge.requireHostPermission("https://raw.githubusercontent.com/*")
-  const response = await fetch(
-    "https://api.github.com/repos/flipperdevices/Flipper-IRDB/git/trees/main?recursive=1"
-  )
-  if (!response.ok) throw new Error(`IRDB returned ${response.status}`)
-  const data = (await response.json()) as { tree: Array<{ path: string; type: string }> }
-  infraredLibraryEntries = data.tree
-    .filter((entry) => entry.type === "blob" && entry.path.endsWith(".ir"))
-    .filter((entry) =>
-      entry.path.toLowerCase().includes(
-        byId<HTMLInputElement>("ir-search").value.toLowerCase()
-      )
-    )
-    .slice(0, 250)
-    .map((entry) => entry.path)
-  infraredLibraryRoot?.render(
-    <InfraredLibraryButtons entries={infraredLibraryEntries} onSelect={(path) => void openInfraredLibraryEntry(path)} />
-  )
-}
-
-async function openInfraredLibraryEntry(path: string): Promise<void> {
-  const raw = await fetch(
-    `https://raw.githubusercontent.com/flipperdevices/Flipper-IRDB/main/${encodeURI(path)}`
-  )
-  if (!raw.ok) throw new Error(`Unable to open ${path}`)
-  infraredSignals = parseInfraredFile(await raw.text())
-  infraredName = path.split("/").pop()?.replace(/\.ir$/i, "") ?? "Remote"
-  byId("ir-title").textContent = infraredName
-  infraredButtonsRoot?.render(
-    <InfraredSignalButtons signals={infraredSignals} onSelect={(signal) => void sendInfraredSignal(signal, infraredName, true)} />
-  )
+function renderInfrared(): void {
+  infraredRoot?.render(<InfraredScreen bridge={bridge} connection={connection} download={saveDownload} />)
 }
 
 async function setupAppsView(): Promise<void> {
@@ -829,10 +741,6 @@ function normalizeRoot(path: string): string {
     : normalized === "/ext" || normalized.startsWith("/ext/")
       ? normalized
       : "/ext"
-}
-
-function safeFileName(name: string): string {
-  return name.replace(/[^A-Za-z0-9_.-]/g, "_")
 }
 
 function formatBytes(value: number): string {

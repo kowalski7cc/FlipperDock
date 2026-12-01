@@ -260,22 +260,7 @@ function PulseView({ hidden, className }: ViewProps): React.JSX.Element {
 }
 
 function InfraredView({ hidden, className }: ViewProps): React.JSX.Element {
-  return (
-    <section id="view-infrared" className={className} hidden={hidden}>
-      <h1 className="page-title">Infrared remotes</h1>
-      <div className="toolbar flex flex-wrap items-center gap-2">
-        <label className="button">Open .ir<input id="ir-file" type="file" accept=".ir" hidden /></label>
-        <button id="ir-save" className="button" type="button">Save to Flipper</button>
-        <button id="ir-library" className="button button--primary" type="button">Browse Flipper IRDB</button>
-        <button id="ir-download-current" className="button" type="button">Download edited .ir</button>
-      </div>
-      <label className="stack-label">Library search<input id="ir-search" placeholder="TV/Sony/..." /></label>
-      <div className="panel-grid grid gap-4">
-        <section className="card"><h2>Library</h2><div id="ir-library-list" className="activity-log"><p>Load a local file or browse the official library.</p></div></section>
-        <section className="card"><h2 id="ir-title">Remote buttons</h2><div id="ir-buttons" className="grid-cards" /></section>
-      </div>
-    </section>
-  )
+  return <section id="view-infrared" className={className} hidden={hidden}><div id="infrared-react-root" /></section>
 }
 
 function AppsView({ hidden, className }: ViewProps): React.JSX.Element {
