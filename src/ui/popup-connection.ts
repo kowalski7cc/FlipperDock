@@ -24,7 +24,7 @@ export function setupPopupConnection(
   function renderControls(): void {
     elements.connect.disabled = !ready || busy
     elements.connect.textContent = connection.status === "connected" ? "Disconnect"
-      : connection.status === "connecting" ? "Cancel" : "Connect"
+      : connection.status === "connecting" && !connection.reconnecting ? "Cancel" : "Connect"
     elements.manual.hidden = connection.status !== "connecting" || !connection.reconnecting
     elements.manual.disabled = busy
     elements.transport.disabled = !ready || busy
@@ -55,13 +55,10 @@ export function setupPopupConnection(
     renderControls()
     showMessage("")
     const currentRevision = revision
-    const action = !manual && (connection.status === "connected" || connection.status === "connecting")
+    const action = !manual && (connection.status === "connected" ||
+      (connection.status === "connecting" && !connection.reconnecting))
       ? bridge.call<ConnectionState>("connection.disconnect")
-      : bridge.connect(elements.transport.value as TransportKind)
-    if ((manual || connection.status === "disconnected" || connection.status === "error") &&
-        elements.transport.value === "bluetooth") {
-      showMessage("Select your Flipper and confirm the pairing code shown by ChromeOS and the Flipper.")
-    }
+      : bridge.connect(elements.transport.value as TransportKind, manual)
     void action.then((state) => {
       if (currentRevision === revision) updateConnection(state)
     }).catch((error: unknown) => {

@@ -142,7 +142,8 @@ function updateConnection(next: ConnectionState): void {
   element.setAttribute("aria-label", label)
   element.title = label
   button("connect-button").textContent =
-    next.status === "connected" ? "Disconnect" : next.status === "connecting" ? "Cancel" : "Connect"
+    next.status === "connected" ? "Disconnect"
+      : next.status === "connecting" && !next.reconnecting ? "Cancel" : "Connect"
   button("manual-connect-button").hidden =
     next.status !== "connecting" || !next.reconnecting
   button("alert-button").disabled = next.status !== "connected"
@@ -211,18 +212,13 @@ function renderDevice(device: DeviceInfo): void {
 }
 
 async function connect(manual = false): Promise<void> {
-  if (!manual && (connection.status === "connected" || connection.status === "connecting")) {
+  if (!manual && (connection.status === "connected" ||
+      (connection.status === "connecting" && !connection.reconnecting))) {
     await bridge.call("connection.disconnect")
     return
   }
   const transport = byId<HTMLSelectElement>("transport-select").value as TransportKind
-  if (transport === "bluetooth") {
-    showToast(
-      "Select your Flipper in the chooser. Keep it awake: the next step should display the same numeric pairing code on ChromeOS and on the Flipper.",
-      "info"
-    )
-  }
-  const state = await bridge.connect(transport)
+  const state = await bridge.connect(transport, manual)
   log(`Connected to ${state.device?.name ?? "Flipper Zero"}`)
 }
 

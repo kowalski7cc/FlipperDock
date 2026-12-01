@@ -35,8 +35,8 @@ test("popup toolbar tracks shared state and manages connection actions", async (
       calls.push(method)
       return method === "connection.state" ? initial : { status: "disconnected" }
     },
-    connect: async (kind: TransportKind) => {
-      calls.push(`connect:${kind}`)
+    connect: async (kind: TransportKind, manual = false) => {
+      calls.push(`connect:${kind}:${manual}`)
       if (fail) throw new Error("pairing denied")
       return { status: "connected", transport: kind, device: { name: "Test", transport: kind } }
     }
@@ -56,15 +56,21 @@ test("popup toolbar tracks shared state and manages connection actions", async (
     await initialized
     assert.equal(label.textContent, "Waiting for USB")
     assert.equal(status.dataset.state, "connecting")
-    assert.equal(connect.textContent, "Cancel")
+    assert.equal(connect.textContent, "Connect")
     assert.equal(manual.hidden, false)
-    manual.click()
+    connect.click()
     await new Promise((resolve) => setTimeout(resolve, 0))
-    assert.equal(calls.at(-1), "connect:serial")
+    assert.equal(calls.at(-1), "connect:serial:false")
     assert.equal(label.textContent, "Test · USB")
     assert.equal(status.dataset.state, "connected")
     assert.equal(connect.textContent, "Disconnect")
     assert.equal(transport.disabled, false)
+    emit("connection-state", { status: "connecting", reconnecting: true, message: "Waiting for USB" })
+    assert.equal(connect.textContent, "Connect")
+    manual.click()
+    await new Promise((resolve) => setTimeout(resolve, 0))
+    assert.equal(calls.at(-1), "connect:serial:true")
+    assert.equal(label.textContent, "Test · USB")
     connect.click()
     await new Promise((resolve) => setTimeout(resolve, 0))
     assert.equal(calls.at(-1), "connection.disconnect")
@@ -74,11 +80,11 @@ test("popup toolbar tracks shared state and manages connection actions", async (
     fail = true
     connect.click()
     await new Promise((resolve) => setTimeout(resolve, 0))
-    assert.equal(calls.at(-1), "connect:bluetooth")
+    assert.equal(calls.at(-1), "connect:bluetooth:false")
     assert.equal(message.textContent, "pairing denied")
     assert.equal(message.hidden, false)
     assert.equal(connect.disabled, false)
-    assert.deepEqual(states, ["connecting", "connected", "disconnected"])
+    assert.deepEqual(states, ["connecting", "connected", "connecting", "connected", "disconnected"])
   } finally {
     if (originalWindow) Object.defineProperty(globalThis, "window", originalWindow)
     else Reflect.deleteProperty(globalThis, "window")
@@ -87,9 +93,14 @@ test("popup toolbar tracks shared state and manages connection actions", async (
 
 test("shared pairing starts from the user gesture before awaiting reconnect pause", async () => {
   const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator")
   Object.defineProperty(globalThis, "chrome", {
     configurable: true,
     value: { runtime: { onMessage: { addListener: () => undefined } } }
+  })
+  Object.defineProperty(globalThis, "navigator", {
+    configurable: true,
+    value: { serial: { getPorts: async () => [] } }
   })
   const calls: string[] = []
   let finishPause: () => void = () => {}
@@ -107,6 +118,7 @@ test("shared pairing starts from the user gesture before awaiting reconnect paus
   }
   try {
     const connecting = new TestBridge().connect("serial")
+    await new Promise((resolve) => setTimeout(resolve, 0))
     assert.deepEqual(calls, ["connection.pauseAutoReconnect:{}", "pair:serial"])
     finishPause()
     assert.deepEqual(await connecting, { status: "connected" })
@@ -115,5 +127,92 @@ test("shared pairing starts from the user gesture before awaiting reconnect paus
     finishPause()
     if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
     else Reflect.deleteProperty(globalThis, "chrome")
+    if (originalNavigator) Object.defineProperty(globalThis, "navigator", originalNavigator)
+    else Reflect.deleteProperty(globalThis, "navigator")
+  }
+})
+
+test("connect reuses an authorized Flipper USB port before requesting a new one", async () => {
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator")
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: { runtime: { onMessage: { addListener: () => undefined } } }
+  })
+  Object.defineProperty(globalThis, "navigator", {
+    configurable: true,
+    value: {
+      serial: {
+        getPorts: async () => [{
+          getInfo: () => ({ usbVendorId: 0x0483, usbProductId: 0x5740 })
+        }]
+      }
+    }
+  })
+  const calls: string[] = []
+  class TestBridge extends FlipperBridge {
+    override async call<T>(method: string, params: Record<string, unknown> = {}): Promise<T> {
+      calls.push(`${method}:${JSON.stringify(params)}`)
+      return { status: "connected" } as T
+    }
+    override async pairSerial(): Promise<number> {
+      calls.push("pair:serial")
+      return 3
+    }
+  }
+  try {
+    await new TestBridge().connect("serial")
+    assert.deepEqual(calls, [
+      "connection.pauseAutoReconnect:{}",
+      'connection.connect:{"transport":"serial","selectedDevice":0}'
+    ])
+  } finally {
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
+    if (originalNavigator) Object.defineProperty(globalThis, "navigator", originalNavigator)
+    else Reflect.deleteProperty(globalThis, "navigator")
+  }
+})
+
+test("connect reuses a remembered authorized Bluetooth device before requesting a new one", async () => {
+  const originalChrome = Object.getOwnPropertyDescriptor(globalThis, "chrome")
+  const originalNavigator = Object.getOwnPropertyDescriptor(globalThis, "navigator")
+  Object.defineProperty(globalThis, "chrome", {
+    configurable: true,
+    value: {
+      runtime: { onMessage: { addListener: () => undefined } },
+      storage: { local: { get: async () => ({ "flipperdock.bluetoothDevices": ["known"] }) } }
+    }
+  })
+  Object.defineProperty(globalThis, "navigator", {
+    configurable: true,
+    value: {
+      bluetooth: {
+        getDevices: async () => [{ id: "known" }, { id: "unrelated" }]
+      }
+    }
+  })
+  const calls: string[] = []
+  class TestBridge extends FlipperBridge {
+    override async call<T>(method: string, params: Record<string, unknown> = {}): Promise<T> {
+      calls.push(`${method}:${JSON.stringify(params)}`)
+      return { status: "connected" } as T
+    }
+    override async pairBluetooth(): Promise<string> {
+      calls.push("pair:bluetooth")
+      return "new"
+    }
+  }
+  try {
+    await new TestBridge().connect("bluetooth")
+    assert.deepEqual(calls, [
+      "connection.pauseAutoReconnect:{}",
+      'connection.connect:{"transport":"bluetooth","selectedDevice":"known"}'
+    ])
+  } finally {
+    if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
+    else Reflect.deleteProperty(globalThis, "chrome")
+    if (originalNavigator) Object.defineProperty(globalThis, "navigator", originalNavigator)
+    else Reflect.deleteProperty(globalThis, "navigator")
   }
 })

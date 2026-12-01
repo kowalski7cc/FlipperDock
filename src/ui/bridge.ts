@@ -1,4 +1,5 @@
 import { errorMessage, FlipperError } from "../shared/errors"
+import { REMEMBERED_BLUETOOTH_KEY } from "../shared/settings"
 import { withDeviceActivity } from "../shared/device-activity"
 import {
   isFlipperEvent,
@@ -47,11 +48,41 @@ export class FlipperBridge {
     return () => this.eventListeners.delete(listener)
   }
 
-  async connect(transport: TransportKind): Promise<ConnectionState> {
+  async connect(transport: TransportKind, manual = false): Promise<ConnectionState> {
+    if (!manual && (transport === "serial" ? "serial" in navigator : "bluetooth" in navigator)) {
+      const selectedDevice = await this.findAuthorizedDevice(transport)
+      if (selectedDevice !== undefined) {
+        await this.call("connection.pauseAutoReconnect")
+        return this.call<ConnectionState>("connection.connect", { transport, selectedDevice })
+      }
+    }
+
     const pause = this.call("connection.pauseAutoReconnect")
     const pairing = transport === "serial" ? this.pairSerial() : this.pairBluetooth()
     const [, selectedDevice] = await Promise.all([pause, pairing])
     return this.call<ConnectionState>("connection.connect", { transport, selectedDevice })
+  }
+
+  private async findAuthorizedDevice(transport: TransportKind): Promise<string | number | undefined> {
+    if (transport === "serial") {
+      if (!("serial" in navigator)) return undefined
+      const ports = (await navigator.serial.getPorts()).filter((port) => {
+        const info = port.getInfo()
+        return info.usbVendorId === 0x0483 && info.usbProductId === 0x5740
+      })
+      return ports.length ? 0 : undefined
+    }
+
+    if (!("bluetooth" in navigator)) return undefined
+    const [devices, stored] = await Promise.all([
+      navigator.bluetooth.getDevices(),
+      chrome.storage.local.get(REMEMBERED_BLUETOOTH_KEY)
+    ])
+    const remembered: unknown = stored[REMEMBERED_BLUETOOTH_KEY]
+    const ids = Array.isArray(remembered)
+      ? remembered.filter((id): id is string => typeof id === "string")
+      : []
+    return devices.find((device) => ids.includes(device.id))?.id
   }
 
   withDeviceActivity<T>(action: () => Promise<T>): Promise<T> {
@@ -106,6 +137,10 @@ export class FlipperBridge {
         "UNSUPPORTED"
       )
     }
+    showBluetoothPairingMessage(
+      "Flipper Zero",
+      "Select your Flipper in the chooser. Keep it awake and confirm the same numeric code on ChromeOS and the Flipper."
+    )
     const selected = await navigator.bluetooth.requestDevice({
       filters: [
         { namePrefix: "Flipper" },
