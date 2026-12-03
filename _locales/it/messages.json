@@ -23,7 +23,7 @@
     "message": "Console"
   },
   "navRemote": {
-    "message": "Telecomando"
+    "message": "Controllo remoto"
   },
   "navNfc": {
     "message": "Strumenti NFC"
@@ -35,7 +35,7 @@
     "message": "Infrarossi"
   },
   "navApps": {
-    "message": "App"
+    "message": "Catalogo app"
   },
   "fileTypeFile": {
     "message": "file"
@@ -2255,7 +2255,7 @@
     "description": "Text in src/ui/components/app-shell.tsx"
   },
   "ui_nfc_utilities_20ef7fe6": {
-    "message": "Utility NFC",
+    "message": "Strumenti NFC",
     "description": "Text in src/ui/components/app-shell.tsx"
   },
   "ui_crack_mfkey32_nonces_55bf7ea6": {
@@ -2347,7 +2347,7 @@
     "description": "Text in src/ui/components/app-shell.tsx"
   },
   "ui_apps_aa72552a": {
-    "message": "App",
+    "message": "Catalogo app",
     "description": "Text in src/ui/components/apps-screen.tsx"
   },
   "ui_app_lists_104a6953": {
