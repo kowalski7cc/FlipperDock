@@ -36,11 +36,15 @@ developer diagnostics are not translated. See
 
 Web Serial, Web Bluetooth, and WebUSB prompts require a user gesture and a supported Chromium-based browser. ChromeOS storage mounting uses the `fileSystemProvider` extension API.
 
-Right-click the FlipperDock toolbar icon to open Remote Control or Console in a
-separate window. Repeating an action focuses its existing window. On ChromeOS,
+Right-click the FlipperDock toolbar icon to connect or disconnect, or open Remote
+Control or Console in a separate window. The connection action uses the last
+connected transport (USB by default). Previously authorized devices connect
+without opening the app; if authorization is needed, a browser window opens and
+you must click Connect to choose a device. Repeating a window action focuses
+its existing window. On ChromeOS,
 the same menu can mount the connected Flipper in Files, preferring the SD card
-and falling back to internal storage. The popup toolbar can connect or
-disconnect a device; all windows use the same shared connection.
+and falling back to internal storage. Remote Control and Console use the
+shared connection managed from the toolbar menu or the main page.
 Mount results and errors appear as notifications.
 
 ## Features

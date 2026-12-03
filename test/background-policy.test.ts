@@ -73,7 +73,7 @@ test("background preferences, remembered Bluetooth and ChromeOS auto-mount follo
         }
       },
       fileSystemProvider: provider,
-      contextMenus: { onClicked: listener },
+      contextMenus: { onClicked: listener, update: (_id: string, _options: unknown, callback: () => void) => callback() },
       action: { onClicked: listener },
       notifications: { create: async () => "notification" }
     }

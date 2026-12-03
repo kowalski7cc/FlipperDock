@@ -1,6 +1,7 @@
 import { ConnectionHost } from "./core/connection-host"
 import { errorMessage } from "./shared/errors"
 import { message as i18nText } from "./shared/i18n"
+import { findAuthorizedDevice } from "./shared/authorized-device"
 import {
   isFlipperRequest,
   type FlipperResponse
@@ -92,6 +93,19 @@ host.onEvent((event) => {
 
 chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
   if (!isFlipperRequest(message) || message.target !== "offscreen") return false
+  if (message.method === "connection.findAuthorizedDevice") {
+    const { transport, bluetoothIds } = message.params ?? {}
+    if ((transport !== "serial" && transport !== "bluetooth") ||
+        !Array.isArray(bluetoothIds) || !bluetoothIds.every((id) => typeof id === "string")) {
+      sendResponse({ channel: "flipper-response", id: message.id, error: i18nText("offscreenInvalidReconnectConfig") } satisfies FlipperResponse)
+      return false
+    }
+    void findAuthorizedDevice(transport, bluetoothIds).then(
+      (result) => sendResponse({ channel: "flipper-response", id: message.id, result: result ?? null } satisfies FlipperResponse),
+      (error: unknown) => sendResponse({ channel: "flipper-response", id: message.id, error: errorMessage(error) } satisfies FlipperResponse)
+    )
+    return true
+  }
   if (message.method === "connection.configureReconnect") {
     const { enabled, paused, preferred, bluetoothIds, background } = message.params ?? {}
     if (typeof enabled !== "boolean" || typeof paused !== "boolean" ||

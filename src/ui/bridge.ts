@@ -1,6 +1,7 @@
 import { errorMessage, FlipperError } from "../shared/errors"
 import { message } from "../shared/i18n"
 import { REMEMBERED_BLUETOOTH_KEY } from "../shared/settings"
+import { findAuthorizedDevice } from "../shared/authorized-device"
 import { withDeviceActivity } from "../shared/device-activity"
 import {
   isFlipperEvent,
@@ -65,25 +66,13 @@ export class FlipperBridge {
   }
 
   private async findAuthorizedDevice(transport: TransportKind): Promise<string | number | undefined> {
-    if (transport === "serial") {
-      if (!("serial" in navigator)) return undefined
-      const ports = (await navigator.serial.getPorts()).filter((port) => {
-        const info = port.getInfo()
-        return info.usbVendorId === 0x0483 && info.usbProductId === 0x5740
-      })
-      return ports.length ? 0 : undefined
-    }
-
-    if (!("bluetooth" in navigator)) return undefined
-    const [devices, stored] = await Promise.all([
-      navigator.bluetooth.getDevices(),
-      chrome.storage.local.get(REMEMBERED_BLUETOOTH_KEY)
-    ])
+    if (transport === "serial") return findAuthorizedDevice(transport, [])
+    const stored = await chrome.storage.local.get(REMEMBERED_BLUETOOTH_KEY)
     const remembered: unknown = stored[REMEMBERED_BLUETOOTH_KEY]
     const ids = Array.isArray(remembered)
       ? remembered.filter((id): id is string => typeof id === "string")
       : []
-    return devices.find((device) => ids.includes(device.id))?.id
+    return findAuthorizedDevice(transport, ids)
   }
 
   withDeviceActivity<T>(action: () => Promise<T>): Promise<T> {

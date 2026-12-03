@@ -400,6 +400,8 @@
   "actionTitle": {
     "message": "Open FlipperDock"
   },
+  "menuConnectionFailed": { "message": "Unable to change connection: $ERROR$", "placeholders": { "error": { "content": "$1" } } },
+  "menuPairingInstructions": { "message": "Click Connect to choose and authorize your Flipper." },
   "menuOpenRemote": {
     "message": "Open Remote Control in window"
   },

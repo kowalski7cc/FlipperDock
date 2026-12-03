@@ -6,7 +6,7 @@ import { localizeDocument, message } from "./shared/i18n"
 import "../styles/app.css"
 
 const requestedView = new URLSearchParams(location.search).get("view")
-if (requestedView !== "remote" && requestedView !== "console") {
+if (requestedView !== "remote" && requestedView !== "console" && requestedView !== "connect") {
   throw new Error("Invalid popup view")
 }
 const view = requestedView
@@ -14,7 +14,7 @@ const view = requestedView
 function Popup(): React.JSX.Element {
   useEffect(() => {
     const stopPresence = trackUiPresence()
-    document.title = message(view === "remote" ? "remoteControlTitle" : "deviceConsoleTitle")
+    document.title = message(view === "remote" ? "remoteControlTitle" : view === "console" ? "deviceConsoleTitle" : "connect")
     void import("./popup-controller").catch((error: unknown) => {
       console.error("Unable to start the Flipper popup", error)
     })

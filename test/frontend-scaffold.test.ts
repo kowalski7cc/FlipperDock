@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises"
 import test from "node:test"
 import { createElement } from "react"
 import { renderToStaticMarkup } from "react-dom/server"
-import { AppShell } from "../src/ui/components/app-shell"
+import { AppShell, PopupShell } from "../src/ui/components/app-shell"
 import { withEnglishMessages } from "./i18n-mock"
 
 test("Vite build preserves the extension entry names and Chrome minimum", async () => {
@@ -55,6 +55,18 @@ test("React page shells expose the compact popup titles and system preferences",
   assert.match(styles, /prefers-color-scheme:\s*dark/)
   assert.match(styles, /prefers-reduced-motion:\s*reduce/)
   assert.match(nfcTool, /new Worker\([\s\S]*type:\s*"module"/)
+})
+
+test("remote and console popups omit the connection navbar while pairing retains it", () => {
+  for (const view of ["remote", "console"] as const) {
+    const markup = withEnglishMessages(() => renderToStaticMarkup(createElement(PopupShell, { view })))
+    assert.doesNotMatch(markup, /popup-toolbar|popup-connect|popup-transport/)
+    assert.match(markup, /id="popup-view"/)
+  }
+  const pairing = withEnglishMessages(() => renderToStaticMarkup(createElement(PopupShell, { view: "connect" })))
+  assert.match(pairing, /popup-toolbar/)
+  assert.match(pairing, /id="popup-connect"/)
+  assert.match(pairing, /id="popup-transport"/)
 })
 
 test("console fit measures a bounded flex box with padding on xterm", async () => {

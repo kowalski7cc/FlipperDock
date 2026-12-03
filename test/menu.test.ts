@@ -1,7 +1,7 @@
 import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import test from "node:test"
-import { handleMenuClick, mountFromMenu, openViewWindow, registerMenu } from "../src/menu"
+import { handleMenuClick, mountFromMenu, openViewWindow, registerMenu, updateConnectionMenu } from "../src/menu"
 import type { DeviceInfo, StorageRoot } from "../src/shared/types"
 
 const root = (path: "/ext" | "/int"): StorageRoot => ({
@@ -19,6 +19,7 @@ test("menu registration, popup focus, and mount feedback", async () => {
   const entries: Array<{ id: string; title: string; contexts: string[] }> = []
   const windows: Array<{ id: number; state: string; tabs: Array<{ url: string }> }> = []
   const updates: Array<{ id: number; focused: boolean; state?: string }> = []
+  const windowTypes: string[] = []
   const notifications: string[] = []
   let session: Record<string, unknown> = {}
   let failCreate = false
@@ -46,17 +47,24 @@ test("menu registration, popup focus, and mount feedback", async () => {
         set: async (value: Record<string, unknown>) => { session = { ...session, ...value } }
       } },
       contextMenus: {
-        removeAll: async () => { entries.length = 0 },
+        removeAll: (callback: () => void) => { entries.length = 0; callback() },
         create: (entry: { id: string; title: string; contexts: string[] }, callback: () => void) => {
           entries.push(entry)
+          callback()
+        },
+        update: (id: string, update: { title: string }, callback: () => void) => {
+          const entry = entries.find((item) => item.id === id)
+          assert.ok(entry)
+          entry.title = update.title
           callback()
         }
       },
       windows: {
         getAll: async () => windows,
-        create: async ({ url }: { url: string }) => {
+        create: async ({ url, type }: { url: string; type: string }) => {
           await new Promise((resolve) => setTimeout(resolve, 0))
           if (failCreate) throw new Error("window denied")
+          windowTypes.push(type)
           const window = { id: windows.length + 1, state: "normal", tabs: [{ url }] }
           windows.push(window)
           return window
@@ -72,12 +80,18 @@ test("menu registration, popup focus, and mount feedback", async () => {
   })
   try {
     await registerMenu()
-    assert.deepEqual(entries.map((entry) => entry.id), ["remote", "console"])
-    assert.deepEqual(entries.map((entry) => entry.title), ["Open Remote Control in window", "Open Console in window"])
+    assert.deepEqual(entries.map((entry) => entry.id), ["connection", "remote", "console"])
+    assert.deepEqual(entries.map((entry) => entry.title), ["Connect", "Open Remote Control in window", "Open Console in window"])
+    await updateConnectionMenu({ status: "connected" })
+    assert.equal(entries[0]?.title, "Disconnect")
+    await updateConnectionMenu({ status: "connecting" })
+    assert.equal(entries[0]?.title, "Cancel")
+    await updateConnectionMenu({ status: "connecting", reconnecting: true })
+    assert.equal(entries[0]?.title, "Connect")
     assert.ok(entries.every((entry) => entry.contexts.join() === "action"))
     platform = "cros"
     await registerMenu()
-    assert.deepEqual(entries.map((entry) => entry.id), ["remote", "console", "mount"])
+    assert.deepEqual(entries.map((entry) => entry.id), ["connection", "remote", "console", "mount"])
 
     await Promise.all([openViewWindow("remote"), openViewWindow("remote")])
     assert.equal(windows.length, 1)
@@ -113,22 +127,30 @@ test("menu registration, popup focus, and mount feedback", async () => {
       throw new Error("provider unavailable")
     }), /provider unavailable/)
 
-    handleMenuClick("mount", async () => ({ status: "disconnected" }))
+    handleMenuClick("mount", async () => ({ status: "disconnected" }), async () => {})
     await new Promise((resolve) => setTimeout(resolve, 0))
     assert.match(notifications.at(-1) ?? "", /Unable to mount storage: Connect a Flipper/)
     storage = [root("/ext")]
-    handleMenuClick("mount", invoke)
+    handleMenuClick("mount", invoke, async () => {})
     await new Promise((resolve) => setTimeout(resolve, 0))
     assert.match(notifications.at(-1) ?? "", /Mounted Test storage/)
     windows.length = 0
     session = {}
     failCreate = true
-    handleMenuClick("remote", invoke)
+    handleMenuClick("remote", invoke, async () => {})
     await new Promise((resolve) => setTimeout(resolve, 5))
     assert.match(notifications.at(-1) ?? "", /Unable to open window: window denied/)
     failCreate = false
     await openViewWindow("remote")
     assert.equal(windows.length, 1)
+    await openViewWindow("connect", "bluetooth")
+    assert.equal(windows.length, 2)
+    assert.equal(windowTypes.at(-1), "normal")
+    assert.equal((session["flipperdock.pairingTransport"] as { transport: string }).transport, "bluetooth")
+    await openViewWindow("connect", "serial")
+    assert.equal(windows.length, 2)
+    assert.equal((session["flipperdock.pairingTransport"] as { transport: string }).transport, "serial")
+    assert.deepEqual(updates.at(-1), { id: 2, focused: true })
   } finally {
     if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
     else Reflect.deleteProperty(globalThis, "chrome")

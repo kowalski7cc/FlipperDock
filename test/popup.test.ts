@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { readFileSync } from "node:fs"
 import test from "node:test"
 import { FlipperBridge } from "../src/ui/bridge"
-import { setupPopupConnection } from "../src/ui/popup-connection"
+import { observePopupConnection, setupPopupConnection } from "../src/ui/popup-connection"
 import type { ConnectionState, TransportKind } from "../src/shared/types"
 
 class Element extends EventTarget {
@@ -15,6 +15,33 @@ class Element extends EventTarget {
   click(): void { this.dispatchEvent(new Event("click")) }
   setAttribute(): void {}
 }
+
+test("popup views observe shared connection changes without a toolbar", async () => {
+  let emit: (event: string, detail: unknown) => void = () => {}
+  let finishState: (state: ConnectionState) => void = () => {}
+  const initial = new Promise<ConnectionState>((resolve) => { finishState = resolve })
+  const bridge = {
+    onEvent: (listener: typeof emit) => { emit = listener; return () => {} },
+    call: async () => initial
+  } as unknown as Pick<FlipperBridge, "call" | "onEvent">
+  const states: string[] = []
+  const errors: unknown[] = []
+  const ready = observePopupConnection(bridge, (state) => states.push(state.status), (error) => errors.push(error))
+  emit("connection-state", { status: "connected" })
+  finishState({ status: "disconnected" })
+  await ready
+  emit("connection-state", { status: "disconnected" })
+  assert.deepEqual(states, ["connected", "disconnected"])
+  assert.equal(errors.length, 0)
+
+  const failure = new Error("state unavailable")
+  const failedBridge = {
+    onEvent: () => () => {},
+    call: async () => { throw failure }
+  } as unknown as Pick<FlipperBridge, "call" | "onEvent">
+  await observePopupConnection(failedBridge, () => {}, (error) => errors.push(error))
+  assert.deepEqual(errors, [failure])
+})
 
 test("popup toolbar tracks shared state and manages connection actions", async () => {
   const originalWindow = Object.getOwnPropertyDescriptor(globalThis, "window")
@@ -108,6 +135,40 @@ test("popup toolbar tracks shared state and manages connection actions", async (
     else Reflect.deleteProperty(globalThis, "window")
     if (originalChrome) Object.defineProperty(globalThis, "chrome", originalChrome)
     else Reflect.deleteProperty(globalThis, "chrome")
+  }
+})
+
+test("pairing window starts the device chooser directly from the Connect click", async () => {
+  const originalWindow = Object.getOwnPropertyDescriptor(globalThis, "window")
+  Object.defineProperty(globalThis, "window", { configurable: true, value: new EventTarget() })
+  const status = new Element()
+  const label = new Element()
+  const message = new Element()
+  const transport = new Element()
+  transport.value = "bluetooth"
+  const connect = new Element()
+  const manual = new Element()
+  const attempts: Array<{ transport: TransportKind; manual: boolean }> = []
+  const bridge = {
+    onEvent: () => () => {},
+    call: async () => ({ status: "disconnected" }),
+    connect: async (kind: TransportKind, choose = false) => {
+      attempts.push({ transport: kind, manual: choose })
+      return { status: "connected", transport: kind }
+    }
+  } as unknown as Pick<FlipperBridge, "call" | "connect" | "onEvent">
+  try {
+    await setupPopupConnection(bridge, {
+      status: status as unknown as HTMLElement, label: label as unknown as HTMLElement,
+      message: message as unknown as HTMLElement, transport: transport as unknown as HTMLSelectElement,
+      connect: connect as unknown as HTMLButtonElement, manual: manual as unknown as HTMLButtonElement
+    }, () => {}, true)
+    connect.click()
+    assert.deepEqual(attempts, [{ transport: "bluetooth", manual: true }])
+    await new Promise((resolve) => setTimeout(resolve, 0))
+  } finally {
+    if (originalWindow) Object.defineProperty(globalThis, "window", originalWindow)
+    else Reflect.deleteProperty(globalThis, "window")
   }
 })
 

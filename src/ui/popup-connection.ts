@@ -12,10 +12,30 @@ interface ToolbarElements {
   manual: HTMLButtonElement
 }
 
+export function observePopupConnection(
+  bridge: Pick<FlipperBridge, "call" | "onEvent">,
+  onConnection: (state: ConnectionState) => void,
+  onError: (error: unknown) => void
+): Promise<void> {
+  let revision = 0
+  bridge.onEvent((event, detail) => {
+    if (event !== "connection-state") return
+    revision++
+    onConnection(detail as ConnectionState)
+  })
+  const initialRevision = revision
+  return bridge.call<ConnectionState>("connection.state").then((state) => {
+    if (revision === initialRevision) onConnection(state)
+  }).catch((error: unknown) => {
+    if (revision === initialRevision) onError(error)
+  })
+}
+
 export function setupPopupConnection(
   bridge: Pick<FlipperBridge, "call" | "connect" | "onEvent">,
   elements: ToolbarElements,
-  onConnection: (state: ConnectionState) => void
+  onConnection: (state: ConnectionState) => void,
+  requirePairing = false
 ): Promise<void> {
   let revision = 0
   let connection: ConnectionState = { status: "disconnected" }
@@ -59,7 +79,7 @@ export function setupPopupConnection(
     const action = !manual && (connection.status === "connected" ||
       (connection.status === "connecting" && !connection.reconnecting))
       ? bridge.call<ConnectionState>("connection.disconnect")
-      : bridge.connect(elements.transport.value as TransportKind, manual)
+      : bridge.connect(elements.transport.value as TransportKind, manual || requirePairing)
     void action.then((state) => {
       if (currentRevision === revision) updateConnection(state)
     }).catch((error: unknown) => {
@@ -76,16 +96,10 @@ export function setupPopupConnection(
     const detail = (event as CustomEvent<{ message?: string }>).detail
     if (detail.message) showMessage(detail.message)
   })
-  bridge.onEvent((event, detail) => {
-    if (event !== "connection-state") return
+  return observePopupConnection(bridge, (state) => {
     revision++
-    updateConnection(detail as ConnectionState)
-  })
-  const initialRevision = revision
-  return bridge.call<ConnectionState>("connection.state").then((state) => {
-    if (revision === initialRevision) updateConnection(state)
-  }).catch((error: unknown) => {
-    if (revision !== initialRevision) return
+    updateConnection(state)
+  }, (error) => {
     const unavailable = message("connectionStatusUnavailable")
     elements.label.textContent = unavailable
     elements.status.dataset.state = "error"

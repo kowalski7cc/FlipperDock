@@ -391,20 +391,22 @@ export function AppShell(): React.JSX.Element {
   )
 }
 
-export function PopupShell({ view }: { view: "remote" | "console" }): React.JSX.Element {
-  const title = i18nText(view === "remote" ? "remoteControlTitle" : "deviceConsoleTitle")
+export function PopupShell({ view }: { view: "remote" | "console" | "connect" }): React.JSX.Element {
+  const title = i18nText(view === "remote" ? "remoteControlTitle" : view === "console" ? "deviceConsoleTitle" : "connect")
   return (
     <div className={`popup h-dvh min-h-screen ${view === "remote" ? "popup-remote" : "popup-console"}`} data-view={view}>
-      <header className="topbar popup-toolbar flex items-center gap-4">
-        <Brand />
-        <ConnectionStatus id="popup-connection" />
-        <ConnectionActions popup />
-      </header>
+      {view === "connect" && (
+        <header className="topbar popup-toolbar flex items-center gap-4">
+          <Brand />
+          <ConnectionStatus id="popup-connection" />
+          <ConnectionActions popup />
+        </header>
+      )}
       <main className="popup-content flex min-h-0 min-w-0 flex-1 flex-col overflow-auto">
         <h1 id="popup-title" className="sr-only">{title}</h1>
         <p id="popup-message" role="status" aria-live="polite" hidden />
         <div id="popup-view" className="min-h-0 min-w-0 flex-1">
-          {view === "remote" ? <RemotePanel compact /> : <ConsolePanel compact />}
+          {view === "remote" ? <RemotePanel compact /> : view === "console" ? <ConsolePanel compact /> : <p>{i18nText("menuPairingInstructions")}</p>}
         </div>
       </main>
     </div>
